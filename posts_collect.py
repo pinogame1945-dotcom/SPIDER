@@ -1,5 +1,5 @@
 """Bounded public professional timelines; no third-party quoted bodies."""
-import argparse, concurrent.futures, json, os, sqlite3, threading, time, urllib.error
+import argparse, concurrent.futures, json, os, re, sqlite3, threading, time, urllib.error
 from spider import get, HANDLE, now
 
 SCHEMA="""CREATE TABLE IF NOT EXISTS posts(
@@ -10,7 +10,8 @@ SCHEMA="""CREATE TABLE IF NOT EXISTS posts(
 CREATE TABLE IF NOT EXISTS post_scans(
  handle TEXT PRIMARY KEY, source_id TEXT, returned INTEGER NOT NULL,
  stored INTEGER NOT NULL, pages INTEGER NOT NULL, status TEXT NOT NULL,
- http_code INTEGER, observed_at TEXT NOT NULL);"""
+ http_code INTEGER, observed_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS post_interactions(post_id TEXT NOT NULL, kind TEXT NOT NULL, target_handle TEXT NOT NULL, PRIMARY KEY(post_id,kind,target_handle));"""
 def number(v):
     return v if isinstance(v,int) and not isinstance(v,bool) and v>=0 else None
 def post_row(t,uid,handle):
@@ -33,7 +34,27 @@ def post_row(t,uid,handle):
         int(repost),int(bool(t.get('in_reply_to_status_id_str'))),int(bool(t.get('is_quote_status'))),
         *[number(t.get(k)) for k in ('favorite_count','retweet_count','reply_count','quote_count','views_count','bookmark_count')],
         json.dumps(urls,ensure_ascii=False),now())
-def collect(handle,key,limit=100,max_pages=8,request=get):
+def interaction_rows(t,row):
+    # Metadata only; never retain third-party quoted/reposted bodies.
+    out=[]
+    def add(kind,target):
+        if isinstance(target,str) and HANDLE.fullmatch(target) and target.lower()!=row[2].lower():
+            out.append((row[0],kind,target.lower()))
+    def nested(key):
+        obj=t.get(key)
+        user=obj.get('user') if isinstance(obj,dict) else None
+        return user.get('screen_name') if isinstance(user,dict) and user.get('protected') is False else None
+    if row[5]:
+        target=nested('retweeted_status')
+        if not target:
+            body=t.get('full_text') or t.get('text') or ''
+            m=re.match(r'^RT @([A-Za-z0-9_]+):',body) if isinstance(body,str) else None
+            target=m.group(1) if m else None
+        add('repost',target)
+    if row[7]:add('quote',nested('quoted_status'))
+    if row[6]:add('reply',t.get('in_reply_to_screen_name'))
+    return out
+def collect(handle,key,limit=100,max_pages=8,request=get,interactions=None):
     uid=None;returned=pages=0;rows={};cursor=None;seen=set();status='page_limit';code=None
     try:
         p=request('/twitter/user/'+handle,key)
@@ -47,7 +68,9 @@ def collect(handle,key,limit=100,max_pages=8,request=get):
             pages+=1;returned+=len(ts)
             for t in ts:
                 row=post_row(t,uid,handle)
-                if row and len(rows)<limit:rows.setdefault(row[0],row)
+                if row and len(rows)<limit and row[0] not in rows:
+                    rows[row[0]]=row
+                    if interactions is not None:interactions.extend(interaction_rows(t,row))
             nxt=res.get('next_cursor')
             if not nxt:status='end_of_list';break
             if not isinstance(nxt,str):raise ValueError('Invalid cursor')
@@ -62,7 +85,7 @@ def main():
     args=ap.parse_args();key=os.environ.get('SOCIALDATA_API_KEY')
     if not key:ap.error('API key required')
     handles=list(dict.fromkeys(x.strip() for x in open(args.handles,encoding='utf-8') if x.strip()))
-    if not 1<=len(handles)<=15 or any(not HANDLE.fullmatch(h) for h in handles):ap.error('Invalid handle list')
+    if not 1<=len(handles)<=20 or any(not HANDLE.fullmatch(h) for h in handles):ap.error('Invalid handle list')
     lock=threading.Lock();stop=threading.Event();next_time=0.0
     def request(path,k,cursor=None):
         nonlocal next_time
@@ -78,12 +101,14 @@ def main():
             raise
     db=sqlite3.connect(args.db);db.executescript(SCHEMA)
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        futures=[pool.submit(collect,h,key,100,8,request) for h in handles]
+        metadata={h:[] for h in handles}
+        futures=[pool.submit(collect,h,key,100,8,request,metadata[h]) for h in handles]
         for f in concurrent.futures.as_completed(futures):
             scan,rows=f.result()
             with db:
                 db.executemany('INSERT OR IGNORE INTO posts VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',rows)
                 db.execute('INSERT OR REPLACE INTO post_scans VALUES (?,?,?,?,?,?,?,?)',scan)
+                db.executemany('INSERT OR IGNORE INTO post_interactions VALUES (?,?,?)',metadata[scan[0]])
             print(json.dumps(dict(zip(['handle','returned','stored','pages','status','http_code','observed_at'],(scan[0],*scan[2:]))),ensure_ascii=False),flush=True)
     db.close()
 if __name__=='__main__':main()
