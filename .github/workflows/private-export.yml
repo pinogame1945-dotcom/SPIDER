@@ -14,17 +14,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Collect up to ten pages
+      - name: Collect with explicit bounded page caps
         env:
           SOCIALDATA_API_KEY: ${{ secrets.SOCIALDATA_API_KEY }}
         run: |
           set -eu
           umask 077
           failed=0
-          while IFS= read -r handle || [ -n "$handle" ]; do
+          while read -r handle cap || [ -n "$handle" ]; do
             [ -n "$handle" ] || continue
             printf 'SPIDER_TARGET %s\n' "$handle"
-            if ! python spider.py --db "$RUNNER_TEMP/spider.sqlite3" collect "$handle" --pages 10; then
+            if ! python spider.py --db "$RUNNER_TEMP/spider.sqlite3" collect "$handle" --pages "${cap:-10}"; then
               failed=1
             fi
           done < requests/collect.txt
