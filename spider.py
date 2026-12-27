@@ -10,6 +10,7 @@ import os
 import re
 import sqlite3
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -180,6 +181,8 @@ def main():
         key=os.environ.get("SOCIALDATA_API_KEY")
         if not key: ap.error("Set SOCIALDATA_API_KEY")
         try: collect(db,a.handle,key,a.pages)
+        except urllib.error.HTTPError as exc:
+            print(f"Collection stopped: HTTP {exc.code}",file=sys.stderr);return 1
         except (ValueError,OSError) as exc:
             print("Collection stopped: "+type(exc).__name__,file=sys.stderr);return 1
     else: report(db,a.out)
