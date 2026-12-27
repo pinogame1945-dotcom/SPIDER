@@ -6,6 +6,9 @@ on:
         description: Public professional account handle
         required: true
         type: string
+  push:
+    branches: [main]
+    paths: ['requests/probe.txt']
 permissions:
   contents: read
 jobs:
@@ -21,4 +24,9 @@ jobs:
         env:
           SOCIALDATA_API_KEY: ${{ secrets.SOCIALDATA_API_KEY }}
           SPIDER_HANDLE: ${{ inputs.handle }}
-        run: python spider.py --db "$RUNNER_TEMP/spider.sqlite3" collect "$SPIDER_HANDLE" --pages 1
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "push" ]; then
+            SPIDER_HANDLE="$(cat requests/probe.txt)"
+          fi
+          python spider.py --db "$RUNNER_TEMP/spider.sqlite3" collect "$SPIDER_HANDLE" --pages 1
