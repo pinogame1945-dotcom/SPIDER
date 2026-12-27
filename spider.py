@@ -71,8 +71,8 @@ def profile(db, obj):
 
 def collect(db, handle, key, pages=1, request=get):
     handle = handle.removeprefix("@")
-    if not HANDLE.fullmatch(handle) or not 1 <= pages <= 10:
-        raise ValueError("Invalid handle or page cap (1-10)")
+    if not HANDLE.fullmatch(handle) or not 1 <= pages <= 20:
+        raise ValueError("Invalid handle or page cap (1-20)")
     target = request("/twitter/user/" + handle, key)
     if str(target.get("screen_name", "")).lower() != handle.lower():
         raise ValueError("Profile identity mismatch")
@@ -172,7 +172,7 @@ def main():
     sub=ap.add_subparsers(dest="cmd",required=True)
     c=sub.add_parser("collect")
     c.add_argument("handle")
-    c.add_argument("--pages",type=int,default=1,choices=range(1,11))
+    c.add_argument("--pages",type=int,default=1,choices=range(1,21))
     r=sub.add_parser("report")
     r.add_argument("--out",default="private/report")
     a=ap.parse_args()
