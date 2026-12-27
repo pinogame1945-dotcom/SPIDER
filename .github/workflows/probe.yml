@@ -1,0 +1,24 @@
+name: SocialData API probe (paid)
+on:
+  workflow_dispatch:
+    inputs:
+      handle:
+        description: Public professional account handle
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test one page (may incur API charges)
+        env:
+          SOCIALDATA_API_KEY: ${{ secrets.SOCIALDATA_API_KEY }}
+          SPIDER_HANDLE: ${{ inputs.handle }}
+        run: python spider.py --db "$RUNNER_TEMP/spider.sqlite3" collect "$SPIDER_HANDLE" --pages 1
