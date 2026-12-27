@@ -8,7 +8,7 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,7 +20,15 @@ jobs:
         run: |
           set -eu
           umask 077
-          python spider.py --db "$RUNNER_TEMP/spider.sqlite3" collect "$(cat requests/collect.txt)" --pages 10
+          failed=0
+          while IFS= read -r handle || [ -n "$handle" ]; do
+            [ -n "$handle" ] || continue
+            printf 'SPIDER_TARGET %s\n' "$handle"
+            if ! python spider.py --db "$RUNNER_TEMP/spider.sqlite3" collect "$handle" --pages 10; then
+              failed=1
+            fi
+          done < requests/collect.txt
+          exit "$failed"
       - name: Encrypt local result for private retrieval
         if: always()
         run: |
