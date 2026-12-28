@@ -30,10 +30,22 @@ JSONには出典、取得時刻、前回取得時刻、キーワード、リス�
 
 ## GitHub Actions
 
-`Trend probe (manual, free sources)` はPRでネットワーク不要の単体テストのみ実行する。デフォルトブランチへ導入後は手動ディスパッチで単一ソースの疎通確認も可能。標準runnerを使用し、有料API、定期実行、外部への投稿、データブランチ更新は未設定。手動実行のログは取得件数のみ。
+`Trend probe (manual, free sources)` はPRでネットワーク不要の単体テストのみ実行する。デフォルトブランチへ導入後は手動ディスパッチで単一ソースの疎通確認も可能。標準runnerを使用し、有料API、この手動ワークフローには定期実行、外部への投稿、データブランチ更新は設定しない。手動実行のログは取得件数のみ。
 
 Yahoo!については自動収集に関するサービス側の利用条件を確認する必要があるため、定期運用には組み込まない。Googleトレンド公式ヘルプ: https://support.google.com/trends/answer/3076011?hl=ja
 
 ## 今後
 
-定期実行の承認後、Google RSSなど利用可能なソースを対象に、公開用の最小限JSON、鮮度チェック、履歴保持方針、PLUTUSとの連携を別途追加する。
+対応ソースの追加、外部への配信、精度評価は運用状況を確認して進める。
+
+## 定期運用・Dot連携
+
+`SPIDER public trend collection` は標準GitHub-hosted runnerで日本のGoogle Trends公式RSSを毎時06・21・36・51分（15分間隔、UTC/JST共通の分）に収集。成功時のみ専用の公開 `trend-data` ブランチへ解析結果をコミットする。GitHub Actionsの混雑で遅延することがある。
+
+- 最新: `trend-data:trends/latest/google.json`
+- 履歴: `trend-data:trends/history/google/YYYY-MM-DD.jsonl`（UTC日付、現行ツリー14日間）
+- 最新JSON: https://raw.githubusercontent.com/pinogame1945-dotcom/SPIDER/trend-data/trends/latest/google.json
+
+Dotは最新の取得時刻と直近4回程度の成功観測を参照する。60分以上古い結果は集客判断に利用しない。前回との差分は同じソース内の順位/フィード順序のみを比較する。
+
+Yahoo!の単発テストは手動ワークフローに分離し、定期ワークフローには含めない。公式RSS以外の自動収集可否は別途確認する。手動Yahoo!テストの結果は公開データブランチに書き込まない。
