@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T20:13:25Z",
-  "previous_observed_at": "2026-12-28T19:53:57Z",
-  "topic_count": 24,
+  "observed_at": "2026-12-28T20:25:47Z",
+  "previous_observed_at": "2026-12-28T20:13:25Z",
+  "topic_count": 27,
   "topics": [
     {
       "keyword": "HYPE5",
@@ -34,36 +34,36 @@
       "keyword": "キューバが悪い",
       "list": "ranking",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "エディエル・ポンセ",
       "list": "ranking",
       "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "外交努力",
       "list": "ranking",
       "position": 6,
-      "previous_position": 7,
-      "position_delta": 1,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ポゴ",
       "list": "ranking",
       "position": 7,
-      "previous_position": 4,
-      "position_delta": -3,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "今夜は5人で占います",
+      "keyword": "ボクらの太陽",
       "list": "ranking",
       "position": 8,
       "previous_position": 9,
@@ -71,25 +71,41 @@
       "status": "continuing"
     },
     {
-      "keyword": "ボクらの太陽",
+      "keyword": "今夜は5人で占います",
       "list": "ranking",
       "position": 9,
-      "previous_position": 12,
-      "position_delta": 3,
+      "previous_position": 8,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "ユニオン成功",
+      "keyword": "爆発オチなんてサイテー",
       "list": "ranking",
       "position": 10,
-      "previous_position": 10,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "外交関係を断絶",
       "list": "ranking",
       "position": 11,
+      "previous_position": 11,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "レディー・ガガ",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ふく(29)",
+      "list": "ranking",
+      "position": 13,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -97,45 +113,29 @@
     {
       "keyword": "完全無欠☆アイドル",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 14,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ポゴスタック",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 15,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "POGO",
-      "list": "ranking",
       "position": 14,
-      "previous_position": 13,
-      "position_delta": -1,
+      "previous_position": 12,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ユニオン成功",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 10,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
       "keyword": "配信見てくれた人ありがとう",
       "list": "ranking",
-      "position": 15,
-      "previous_position": 20,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "クソ客",
-      "list": "ranking",
       "position": 16,
-      "previous_position": 18,
-      "position_delta": 2,
+      "previous_position": 15,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "朝の4時よ",
+      "keyword": "エンバペ",
       "list": "ranking",
       "position": 17,
       "previous_position": null,
@@ -143,23 +143,23 @@
       "status": "new"
     },
     {
-      "keyword": "総くん",
+      "keyword": "朝の4時よ",
       "list": "ranking",
       "position": 18,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 17,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "やりん",
+      "keyword": "クソ客",
       "list": "ranking",
       "position": 19,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 16,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
-      "keyword": "カキ大量死",
+      "keyword": "エミリン",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "外交関係を断絶",
+      "keyword": "レディー・ガガ",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,15 +175,15 @@
       "status": "new"
     },
     {
-      "keyword": "完全無欠☆アイドル",
+      "keyword": "ふく(29)",
       "list": "rising",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "総くん",
+      "keyword": "エミリン",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,12 +191,36 @@
       "status": "new"
     },
     {
-      "keyword": "朝の4時よ",
+      "keyword": "爆発オチなんてサイテー",
       "list": "rising",
       "position": 4,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "エンバペ",
+      "list": "rising",
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "外交関係を断絶",
+      "list": "rising",
+      "position": 6,
+      "previous_position": 1,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "完全無欠☆アイドル",
+      "list": "rising",
+      "position": 7,
+      "previous_position": 2,
+      "position_delta": -5,
+      "status": "continuing"
     }
   ]
 }
