@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T22:13:14Z",
-  "previous_observed_at": "2026-12-28T21:54:16Z",
-  "topic_count": 28,
+  "observed_at": "2026-12-28T22:24:43Z",
+  "previous_observed_at": "2026-12-28T22:13:14Z",
+  "topic_count": 26,
   "topics": [
     {
       "keyword": "ふ(2)く(9)",
@@ -23,19 +23,19 @@
       "status": "continuing"
     },
     {
-      "keyword": "目隠しマリオ",
+      "keyword": "色彩感覚テスト",
       "list": "ranking",
       "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "キューバが悪い",
+      "keyword": "目隠しマリオ",
       "list": "ranking",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
+      "previous_position": 3,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
@@ -47,119 +47,119 @@
       "status": "continuing"
     },
     {
-      "keyword": "外交努力",
+      "keyword": "キューバが悪い",
       "list": "ranking",
       "position": 6,
-      "previous_position": 6,
-      "position_delta": 0,
+      "previous_position": 4,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "外交断絶",
+      "keyword": "アメリカによるキューバ攻撃",
       "list": "ranking",
       "position": 7,
-      "previous_position": 9,
-      "position_delta": 2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "エディエル・ポンセ",
+      "keyword": "外交努力",
       "list": "ranking",
       "position": 8,
-      "previous_position": 8,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "楽しんでいきましょ",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 15,
-      "position_delta": 6,
+      "previous_position": 6,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "ルイベ漬け",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 11,
+      "position": 9,
+      "previous_position": 10,
       "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "今夜は5人で占います",
+      "keyword": "楽しんでいきましょ",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 10,
+      "position": 10,
+      "previous_position": 9,
       "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "佳子内親王",
+      "keyword": "外交断絶",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 7,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ボクらの太陽",
       "list": "ranking",
       "position": 12,
-      "previous_position": 14,
-      "position_delta": 2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "Jクラ",
+      "keyword": "エディエル・ポンセ",
       "list": "ranking",
       "position": 13,
-      "previous_position": 17,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "デローザン",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 16,
-      "position_delta": 2,
+      "previous_position": 8,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
       "keyword": "のんびりホリデーSuicaパス",
       "list": "ranking",
-      "position": 15,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 14,
+      "previous_position": 15,
+      "position_delta": 1,
+      "status": "continuing"
     },
     {
-      "keyword": "岸本加世子",
+      "keyword": "佳子内親王",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 12,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "今夜は5人で占います",
       "list": "ranking",
       "position": 16,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "山添理論",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "HYPE5",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 13,
+      "previous_position": 11,
       "position_delta": -5,
       "status": "continuing"
     },
     {
-      "keyword": "始発ダッシュ",
+      "keyword": "岸本加世子",
       "list": "ranking",
-      "position": 19,
-      "previous_position": 18,
+      "position": 17,
+      "previous_position": 16,
       "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "新木場駅",
+      "keyword": "MAGI-2",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "Jクラ",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": 13,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "AI×副業",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "山添理論",
+      "keyword": "アメリカによるキューバ攻撃",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "岸本加世子",
+      "keyword": "色彩感覚テスト",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "のんびりホリデーSuicaパス",
+      "keyword": "AI×副業",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,43 +191,27 @@
       "status": "new"
     },
     {
-      "keyword": "デローザン",
+      "keyword": "MAGI-2",
       "list": "rising",
       "position": 4,
-      "previous_position": 1,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "新木場駅",
-      "list": "rising",
-      "position": 5,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "佳子内親王",
+      "keyword": "岸本加世子",
       "list": "rising",
-      "position": 6,
+      "position": 5,
       "previous_position": 2,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "楽しんでいきましょ",
-      "list": "rising",
-      "position": 7,
-      "previous_position": 4,
       "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "ルイベ漬け",
+      "keyword": "のんびりホリデーSuicaパス",
       "list": "rising",
-      "position": 8,
+      "position": 6,
       "previous_position": 3,
-      "position_delta": -5,
+      "position_delta": -3,
       "status": "continuing"
     }
   ]
