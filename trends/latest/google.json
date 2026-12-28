@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T10:25:13Z",
-  "previous_observed_at": "2026-12-28T10:13:56Z",
+  "observed_at": "2026-12-28T10:39:30Z",
+  "previous_observed_at": "2026-12-28T10:25:13Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "レコード大賞",
+      "keyword": "坂本九",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 02:10:00 -0800",
+      "approx_traffic": "2000+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "仲野太賀",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "豪雪",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ムロツヨシ",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "検索ちゃん",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "bet",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ベネッセ 不正 アクセス",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "arema fc vs persita",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "レコード大賞",
+      "list": "feed",
+      "position": 9,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:10:00 -0800",
+      "previous_position": 1,
+      "position_delta": -8,
+      "status": "continuing"
     },
     {
       "keyword": "exit",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 02:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "大韓航空",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 02:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "アンガールズ田中",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 02:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "アンガールズ",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 02:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "吉田栄作",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 02:00:00 -0800",
-      "previous_position": 3,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ジャパンラグビー リーグワン ディビジョン1",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 02:00:00 -0800",
-      "previous_position": 4,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "仲川瑠夏",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:50:00 -0800",
-      "previous_position": 5,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "白銀山荘占拠",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:50:00 -0800",
-      "previous_position": 6,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "麻生太郎",
-      "list": "feed",
       "position": 10,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:50:00 -0800",
-      "previous_position": 7,
-      "position_delta": -3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:10:00 -0800",
+      "previous_position": 2,
+      "position_delta": -8,
       "status": "continuing"
     }
   ]
