@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T16:26:08Z",
-  "previous_observed_at": "2026-12-28T16:14:36Z",
-  "topic_count": 23,
+  "observed_at": "2026-12-28T16:39:18Z",
+  "previous_observed_at": "2026-12-28T16:26:08Z",
+  "topic_count": 30,
   "topics": [
     {
       "keyword": "セルフライナーノーツ",
@@ -15,95 +15,95 @@
       "status": "continuing"
     },
     {
-      "keyword": "大空警察26",
-      "list": "ranking",
-      "position": 2,
-      "previous_position": 3,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "平野紫耀",
-      "list": "ranking",
-      "position": 3,
-      "previous_position": 4,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
       "keyword": "地霊殿",
       "list": "ranking",
-      "position": 4,
-      "previous_position": 6,
+      "position": 2,
+      "previous_position": 4,
       "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "グリッドマン",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "西園寺ツアーズ",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 9,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "大空警察2026",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 8,
-      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "SANA",
       "list": "ranking",
-      "position": 8,
-      "previous_position": 11,
-      "position_delta": 3,
+      "position": 3,
+      "previous_position": 8,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
       "keyword": "攻撃されたら終わり",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 13,
-      "position_delta": 4,
+      "position": 4,
+      "previous_position": 9,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
-      "keyword": "真夏の果実",
+      "keyword": "大空警察2026",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 5,
-      "position_delta": -5,
+      "position": 5,
+      "previous_position": 7,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "カッコつけたい男たち",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": 13,
+      "position_delta": 7,
       "status": "continuing"
     },
     {
       "keyword": "船井湊人",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 12,
-      "position_delta": 1,
+      "position": 7,
+      "previous_position": 11,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
-      "keyword": "newszero",
+      "keyword": "Stick With You",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 14,
+      "position_delta": 6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "早瀬ノエル",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 16,
+      "position_delta": 7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ブッキー",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 17,
+      "position_delta": 7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "グリッドマン",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 5,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "閉じ込めサバイバル",
       "list": "ranking",
       "position": 12,
-      "previous_position": 20,
-      "position_delta": 8,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "カッコつけたい男たち",
+      "keyword": "16周年",
       "list": "ranking",
       "position": 13,
       "previous_position": null,
@@ -111,47 +111,47 @@
       "status": "new"
     },
     {
-      "keyword": "Stick With You",
+      "keyword": "平野紫耀",
       "list": "ranking",
       "position": 14,
-      "previous_position": 15,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "おやすみディズニー",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": 16,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "早瀬ノエル",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 14,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ブッキー",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 17,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "櫻坂チャンネル",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 10,
-      "position_delta": -8,
+      "previous_position": 3,
+      "position_delta": -11,
       "status": "continuing"
     },
     {
       "keyword": "陰ニモ日向ニモ",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 19,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "クレイジータクシー",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "にじバス",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "おやすみディズニー",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 15,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "限界OL霧切ギリ子",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,33 +159,89 @@
       "status": "new"
     },
     {
-      "keyword": "氷見先生",
+      "keyword": "誓いのキス",
       "list": "ranking",
       "position": 20,
-      "previous_position": 19,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "誓いのキス",
+      "list": "rising",
+      "position": 1,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "16周年",
+      "list": "rising",
+      "position": 2,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "SANA",
       "list": "rising",
-      "position": 1,
+      "position": 3,
       "previous_position": 1,
-      "position_delta": 0,
+      "position_delta": -2,
       "status": "continuing"
+    },
+    {
+      "keyword": "閉じ込めサバイバル",
+      "list": "rising",
+      "position": 4,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "にじバス",
+      "list": "rising",
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "限界OL霧切ギリ子",
+      "list": "rising",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "攻撃されたら終わり",
       "list": "rising",
-      "position": 2,
+      "position": 7,
       "previous_position": 2,
-      "position_delta": 0,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
       "keyword": "カッコつけたい男たち",
       "list": "rising",
-      "position": 3,
+      "position": 8,
+      "previous_position": 3,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "クレイジータクシー",
+      "list": "rising",
+      "position": 9,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ブッキー",
+      "list": "rising",
+      "position": 10,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
