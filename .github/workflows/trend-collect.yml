@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '6,21,36,51 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/trend-collect.yml']
 permissions:
   contents: write
 concurrency:
@@ -26,8 +29,15 @@ jobs:
         working-directory: code
         run: python3 -m unittest trends.test_collect -q
       - name: Collect official Google Trends RSS
+        id: google
+        continue-on-error: true
         run: python3 code/trends/collect.py --source google --output output/trends
+      - name: Collect Yahoo realtime trend keywords
+        id: yahoo
+        continue-on-error: true
+        run: python3 code/trends/collect.py --source yahoo --output output/trends
       - name: Retain 14 days of observations in the current tree
+        if: steps.google.outcome == 'success' || steps.yahoo.outcome == 'success'
         run: |
           python3 - <<'PY'
           from datetime import date, datetime, timedelta, timezone
@@ -42,6 +52,7 @@ jobs:
                   path.unlink()
           PY
       - name: Publish parsed observations only
+        if: steps.google.outcome == 'success' || steps.yahoo.outcome == 'success'
         working-directory: output
         run: |
           git config user.name "SPIDER trend observer"
@@ -51,3 +62,9 @@ jobs:
             git commit -m "Update public trend observations"
             git push origin HEAD:trend-data
           fi
+      - name: Report partial collection
+        if: steps.google.outcome != 'success' || steps.yahoo.outcome != 'success'
+        run: echo '::warning::One or more sources failed. Last successful snapshots are retained; no retry.'
+      - name: Fail when both sources fail
+        if: steps.google.outcome != 'success' && steps.yahoo.outcome != 'success'
+        run: exit 1
