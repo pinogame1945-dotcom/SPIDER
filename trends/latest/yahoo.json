@@ -2,80 +2,80 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T12:54:31Z",
-  "previous_observed_at": "2026-12-28T12:42:50Z",
-  "topic_count": 27,
+  "observed_at": "2026-12-28T13:15:40Z",
+  "previous_observed_at": "2026-12-28T12:54:31Z",
+  "topic_count": 28,
   "topics": [
+    {
+      "keyword": "グリッドマン",
+      "list": "ranking",
+      "position": 1,
+      "previous_position": 8,
+      "position_delta": 7,
+      "status": "continuing"
+    },
     {
       "keyword": "fhána",
       "list": "ranking",
-      "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ルリドラゴン",
-      "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ログイン不要",
-      "list": "ranking",
-      "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "timeleszとララララ",
-      "list": "ranking",
-      "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
+      "previous_position": 1,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "今年イチバン聴いた歌",
       "list": "ranking",
-      "position": 5,
+      "position": 3,
       "previous_position": 5,
-      "position_delta": 0,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "消えない花火",
+      "keyword": "ルリドラゴン",
       "list": "ranking",
-      "position": 6,
-      "previous_position": 6,
-      "position_delta": 0,
+      "position": 4,
+      "previous_position": 2,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "ターンX",
       "list": "ranking",
-      "position": 7,
+      "position": 5,
       "previous_position": 7,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "グリッドマン",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 16,
-      "position_delta": 8,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "五目並べ",
       "list": "ranking",
-      "position": 9,
+      "position": 6,
       "previous_position": 9,
-      "position_delta": 0,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "timeleszとララララ",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 4,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ログイン不要",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 3,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "「生きろ」",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 11,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
@@ -87,71 +87,71 @@
       "status": "continuing"
     },
     {
-      "keyword": "「生きろ」",
+      "keyword": "宮近海斗",
       "list": "ranking",
       "position": 11,
-      "previous_position": 13,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "川島如恵留",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 12,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "秋吉優花",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 14,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "キューバを攻撃",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 11,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "選抜メンバー",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": 15,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "モンストロ",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 19,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "国際法違反",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 17,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "キューバ国民",
-      "list": "ranking",
-      "position": 18,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
+      "keyword": "秋吉優花",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 13,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "キューバ国民",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 18,
+      "position_delta": 5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "真夏の果実",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "陰ニモ日向ニモ",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "フェイチャン",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "モンストロ",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": 16,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
       "keyword": "小野小町",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 19,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "藤牧京介",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,31 +159,31 @@
       "status": "new"
     },
     {
-      "keyword": "サーティーン",
+      "keyword": "ワンダリア横浜",
       "list": "ranking",
       "position": 20,
-      "previous_position": 18,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "fhána",
+      "keyword": "真夏の果実",
       "list": "rising",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ワンダリア横浜",
+      "list": "rising",
+      "position": 2,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "グリッドマン",
-      "list": "rising",
-      "position": 2,
-      "previous_position": 3,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "五目並べ",
       "list": "rising",
       "position": 3,
       "previous_position": 2,
@@ -191,33 +191,41 @@
       "status": "continuing"
     },
     {
-      "keyword": "timeleszとララララ",
+      "keyword": "藤牧京介",
       "list": "rising",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "「生きろ」",
+      "keyword": "五目並べ",
       "list": "rising",
       "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
+      "previous_position": 3,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "ターンX",
+      "keyword": "fhána",
       "list": "rising",
       "position": 6,
-      "previous_position": 6,
-      "position_delta": 0,
+      "previous_position": 1,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
-      "keyword": "小野小町",
+      "keyword": "フェイチャン",
       "list": "rising",
       "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "陰ニモ日向ニモ",
+      "list": "rising",
+      "position": 8,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
