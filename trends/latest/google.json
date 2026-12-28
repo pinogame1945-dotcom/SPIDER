@@ -2,16 +2,26 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T14:14:52Z",
-  "previous_observed_at": "2026-12-28T13:54:07Z",
+  "observed_at": "2026-12-28T14:26:17Z",
+  "previous_observed_at": "2026-12-28T14:14:52Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "狩野英孝",
+      "keyword": "ジャンポケ太田",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 06:00:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 06:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "お見送り芸人しんいち",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 06:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -19,91 +29,81 @@
     {
       "keyword": "有吉弘行",
       "list": "feed",
-      "position": 2,
+      "position": 3,
       "approx_traffic": "500+",
       "published_at_raw": "Mon, 28 Dec 2026 06:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "救急車",
       "list": "feed",
-      "position": 3,
+      "position": 4,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 06:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "降雪",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Mon, 28 Dec 2026 05:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "モハメド・サラー",
+      "keyword": "狩野英孝",
       "list": "feed",
       "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 05:40:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 06:00:00 -0800",
       "previous_position": 1,
       "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "めおと 日 和",
+      "keyword": "降雪",
       "list": "feed",
       "position": 6,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Mon, 28 Dec 2026 05:40:00 -0800",
+      "previous_position": 4,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "モハメド・サラー",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 05:40:00 -0800",
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "めおと 日 和",
+      "list": "feed",
+      "position": 8,
       "approx_traffic": "1000+",
       "published_at_raw": "Mon, 28 Dec 2026 05:40:00 -0800",
-      "previous_position": 2,
-      "position_delta": -4,
+      "previous_position": 6,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "芦田愛菜",
       "list": "feed",
-      "position": 7,
+      "position": 9,
       "approx_traffic": "5000+",
       "published_at_raw": "Mon, 28 Dec 2026 05:30:00 -0800",
-      "previous_position": 3,
-      "position_delta": -4,
+      "previous_position": 7,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "田村淳",
       "list": "feed",
-      "position": 8,
+      "position": 10,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 05:30:00 -0800",
-      "previous_position": 4,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "中国 eu",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 05:20:00 -0800",
-      "previous_position": 5,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ロッテ",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 05:20:00 -0800",
-      "previous_position": 6,
-      "position_delta": -4,
+      "previous_position": 8,
+      "position_delta": -2,
       "status": "continuing"
     }
   ]
