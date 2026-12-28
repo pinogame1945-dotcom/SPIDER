@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T18:27:43Z",
-  "previous_observed_at": "2026-12-28T18:16:16Z",
+  "observed_at": "2026-12-28T18:39:29Z",
+  "previous_observed_at": "2026-12-28T18:27:43Z",
   "topic_count": 10,
   "topics": [
     {
@@ -60,7 +60,7 @@
       "keyword": "恒松祐里",
       "list": "feed",
       "position": 6,
-      "approx_traffic": "100+",
+      "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 08:20:00 -0800",
       "previous_position": 6,
       "position_delta": 0,
