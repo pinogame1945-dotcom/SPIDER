@@ -2,100 +2,100 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T18:16:18Z",
-  "previous_observed_at": "2026-12-28T17:54:01Z",
-  "topic_count": 29,
+  "observed_at": "2026-12-28T18:27:44Z",
+  "previous_observed_at": "2026-12-28T18:16:18Z",
+  "topic_count": 30,
   "topics": [
     {
-      "keyword": "国連事務総長",
+      "keyword": "ユニオン利確",
       "list": "ranking",
       "position": 1,
-      "previous_position": 5,
-      "position_delta": 4,
+      "previous_position": 4,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
-      "keyword": "閉じ込めサバイバル",
+      "keyword": "国連事務総長",
       "list": "ranking",
       "position": 2,
-      "previous_position": 4,
-      "position_delta": 2,
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "HYPE5",
+      "list": "ranking",
+      "position": 3,
+      "previous_position": 8,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
       "keyword": "検索ちゃんプラス",
       "list": "ranking",
-      "position": 3,
-      "previous_position": 9,
-      "position_delta": 6,
+      "position": 4,
+      "previous_position": 3,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "ユニオン利確",
-      "list": "ranking",
-      "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "牧尾マシマシ",
+      "keyword": "閉じ込めサバイバル",
       "list": "ranking",
       "position": 5,
-      "previous_position": 18,
-      "position_delta": 13,
+      "previous_position": 2,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "トレンド1位",
       "list": "ranking",
       "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "にじバス",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 10,
-      "position_delta": 3,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "HYPE5",
+      "keyword": "オールザッツ漫才",
       "list": "ranking",
-      "position": 8,
+      "position": 7,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "カッコつけたい男たち",
+      "keyword": "珠代姉さん",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 7,
-      "position_delta": -2,
+      "position": 8,
+      "previous_position": 12,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
       "keyword": "深夜の馬鹿力",
       "list": "ranking",
+      "position": 9,
+      "previous_position": 10,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "にじバス",
+      "list": "ranking",
       "position": 10,
-      "previous_position": 15,
+      "previous_position": 7,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "Alien: Isolation",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 16,
       "position_delta": 5,
       "status": "continuing"
     },
     {
-      "keyword": "地霊殿",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 2,
-      "position_delta": -9,
-      "status": "continuing"
-    },
-    {
-      "keyword": "珠代姉さん",
+      "keyword": "ユニオン成功",
       "list": "ranking",
       "position": 12,
       "previous_position": null,
@@ -103,23 +103,23 @@
       "status": "new"
     },
     {
-      "keyword": "ジャンププラス",
+      "keyword": "カッコつけたい男たち",
       "list": "ranking",
       "position": 13,
-      "previous_position": 20,
-      "position_delta": 7,
+      "previous_position": 9,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "心を奪う",
+      "keyword": "ジャンププラス",
       "list": "ranking",
       "position": 14,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 13,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "まふまふ",
+      "keyword": "クソ客",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -127,7 +127,7 @@
       "status": "new"
     },
     {
-      "keyword": "Alien: Isolation",
+      "keyword": "上の方も見えてるよ",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -138,28 +138,28 @@
       "keyword": "カキ大量死",
       "list": "ranking",
       "position": 17,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "紗代子",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 11,
-      "position_delta": -7,
+      "previous_position": 17,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "自国防衛の権利ある",
+      "keyword": "ゾロアスター教",
       "list": "ranking",
-      "position": 19,
+      "position": 18,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "エプスタイン戦争",
+      "keyword": "地霊殿",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": 11,
+      "position_delta": -8,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ゼログラビティ",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -170,12 +170,12 @@
       "keyword": "ユニオン利確",
       "list": "rising",
       "position": 1,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "Alien: Isolation",
+      "keyword": "ゾロアスター教",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "トレンド1位",
+      "keyword": "ゼログラビティ",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,31 +191,31 @@
       "status": "new"
     },
     {
-      "keyword": "HYPE5",
+      "keyword": "Alien: Isolation",
       "list": "rising",
       "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
-      "keyword": "自国防衛の権利ある",
+      "keyword": "HYPE5",
       "list": "rising",
       "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "珠代姉さん",
+      "keyword": "トレンド1位",
       "list": "rising",
       "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
-      "keyword": "心を奪う",
+      "keyword": "ユニオン成功",
       "list": "rising",
       "position": 7,
       "previous_position": null,
@@ -223,7 +223,7 @@
       "status": "new"
     },
     {
-      "keyword": "牧尾マシマシ",
+      "keyword": "上の方も見えてるよ",
       "list": "rising",
       "position": 8,
       "previous_position": null,
@@ -231,12 +231,20 @@
       "status": "new"
     },
     {
-      "keyword": "カキ大量死",
+      "keyword": "クソ客",
       "list": "rising",
       "position": 9,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "珠代姉さん",
+      "list": "rising",
+      "position": 10,
+      "previous_position": 6,
+      "position_delta": -4,
+      "status": "continuing"
     }
   ]
 }
