@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T13:40:00Z",
-  "previous_observed_at": "2026-12-28T13:26:39Z",
+  "observed_at": "2026-12-28T13:54:07Z",
+  "previous_observed_at": "2026-12-28T13:40:00Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "芦田愛菜",
+      "keyword": "モハメド・サラー",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Mon, 28 Dec 2026 05:30:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 05:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "めおと 日 和",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 05:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "芦田愛菜",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Mon, 28 Dec 2026 05:30:00 -0800",
+      "previous_position": 1,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "田村淳",
       "list": "feed",
-      "position": 2,
+      "position": 4,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 05:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ロッテ",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 05:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "中国 eu",
       "list": "feed",
-      "position": 4,
+      "position": 5,
       "approx_traffic": "500+",
       "published_at_raw": "Mon, 28 Dec 2026 05:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ロッテ",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 05:20:00 -0800",
+      "previous_position": 3,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "松本人志",
       "list": "feed",
-      "position": 5,
+      "position": 7,
       "approx_traffic": "500+",
       "published_at_raw": "Mon, 28 Dec 2026 05:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "米津玄師",
       "list": "feed",
-      "position": 6,
+      "position": 8,
       "approx_traffic": "5000+",
       "published_at_raw": "Mon, 28 Dec 2026 05:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 6,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "プーチン",
       "list": "feed",
-      "position": 7,
-      "approx_traffic": "500+",
+      "position": 9,
+      "approx_traffic": "2000+",
       "published_at_raw": "Mon, 28 Dec 2026 05:10:00 -0800",
-      "previous_position": 2,
-      "position_delta": -5,
+      "previous_position": 7,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "とろサーモン久保田",
       "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 05:10:00 -0800",
-      "previous_position": 1,
-      "position_delta": -7,
-      "status": "continuing"
-    },
-    {
-      "keyword": "武豊 おい",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 05:10:00 -0800",
-      "previous_position": 4,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ロンドンハーツ",
-      "list": "feed",
       "position": 10,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 05:10:00 -0800",
-      "previous_position": 3,
-      "position_delta": -7,
+      "previous_position": 8,
+      "position_delta": -2,
       "status": "continuing"
     }
   ]

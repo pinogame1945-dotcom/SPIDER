@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T13:40:02Z",
-  "previous_observed_at": "2026-12-28T13:26:40Z",
-  "topic_count": 26,
+  "observed_at": "2026-12-28T13:54:08Z",
+  "previous_observed_at": "2026-12-28T13:40:02Z",
+  "topic_count": 27,
   "topics": [
     {
       "keyword": "グリッドマン",
@@ -55,15 +55,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "ログイン不要",
+      "keyword": "真夏の果実",
       "list": "ranking",
       "position": 7,
-      "previous_position": 8,
-      "position_delta": 1,
+      "previous_position": 9,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "ルリドラゴン",
+      "keyword": "ログイン不要",
       "list": "ranking",
       "position": 8,
       "previous_position": 7,
@@ -71,15 +71,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "真夏の果実",
+      "keyword": "キューバ国民",
       "list": "ranking",
       "position": 9,
-      "previous_position": 11,
-      "position_delta": 2,
+      "previous_position": 10,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "キューバ国民",
+      "keyword": "陰ニモ日向ニモ",
       "list": "ranking",
       "position": 10,
       "previous_position": 13,
@@ -87,47 +87,47 @@
       "status": "continuing"
     },
     {
-      "keyword": "政府職員",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 9,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "宮近海斗",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 10,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "陰ニモ日向ニモ",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 12,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
       "keyword": "やさしさに包まれたなら",
       "list": "ranking",
-      "position": 14,
-      "previous_position": 18,
-      "position_delta": 4,
+      "position": 11,
+      "previous_position": 14,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "進藤あまね",
       "list": "ranking",
-      "position": 15,
+      "position": 12,
+      "previous_position": 15,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "平野紫耀",
+      "list": "ranking",
+      "position": 13,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "大空警察2026",
+      "keyword": "政府職員",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 11,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ルリドラゴン",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 8,
+      "position_delta": -7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "櫻坂チャンネル",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -135,27 +135,27 @@
       "status": "new"
     },
     {
-      "keyword": "モンストロ",
+      "keyword": "グリッドマン ユニバース",
       "list": "ranking",
       "position": 17,
-      "previous_position": 17,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "増田貴久",
-      "list": "ranking",
-      "position": 18,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "フェイチャン",
+      "keyword": "大空警察2026",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 16,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "モンストロ",
       "list": "ranking",
       "position": 19,
-      "previous_position": 16,
-      "position_delta": -3,
+      "previous_position": 17,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
@@ -167,7 +167,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "進藤あまね",
+      "keyword": "平野紫耀",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,15 +175,15 @@
       "status": "new"
     },
     {
-      "keyword": "真夏の果実",
+      "keyword": "櫻坂チャンネル",
       "list": "rising",
       "position": 2,
-      "previous_position": 1,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "増田貴久",
+      "keyword": "グリッドマン ユニバース",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,28 +191,36 @@
       "status": "new"
     },
     {
-      "keyword": "やさしさに包まれたなら",
+      "keyword": "進藤あまね",
       "list": "rising",
       "position": 4,
-      "previous_position": 2,
-      "position_delta": -2,
+      "previous_position": 1,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "タイヨウのうた",
+      "keyword": "真夏の果実",
       "list": "rising",
       "position": 5,
-      "previous_position": 3,
+      "previous_position": 2,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "やさしさに包まれたなら",
+      "list": "rising",
+      "position": 6,
+      "previous_position": 4,
       "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "大空警察2026",
       "list": "rising",
-      "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 7,
+      "previous_position": 6,
+      "position_delta": -1,
+      "status": "continuing"
     }
   ]
 }
