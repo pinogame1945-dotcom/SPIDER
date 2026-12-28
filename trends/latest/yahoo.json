@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T18:53:45Z",
-  "previous_observed_at": "2026-12-28T18:39:30Z",
-  "topic_count": 32,
+  "observed_at": "2026-12-28T19:11:49Z",
+  "previous_observed_at": "2026-12-28T18:53:45Z",
+  "topic_count": 31,
   "topics": [
     {
       "keyword": "ユニオン利確",
@@ -26,54 +26,38 @@
       "keyword": "トレンド1位",
       "list": "ranking",
       "position": 3,
-      "previous_position": 4,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "国連事務総長",
-      "list": "ranking",
-      "position": 4,
       "previous_position": 3,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "検索ちゃんプラス",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 5,
       "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "牧尾マシマシ",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 6,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "イノタク",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "エディエル・ポンセ",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 13,
-      "position_delta": 5,
       "status": "continuing"
     },
     {
       "keyword": "ポゴ",
       "list": "ranking",
-      "position": 9,
+      "position": 4,
+      "previous_position": 9,
+      "position_delta": 5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "国連事務総長",
+      "list": "ranking",
+      "position": 5,
+      "previous_position": 4,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "エディエル・ポンセ",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": 8,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "キューバが悪い",
+      "list": "ranking",
+      "position": 7,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -81,21 +65,37 @@
     {
       "keyword": "ユニオン成功",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 12,
+      "position": 8,
+      "previous_position": 10,
       "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "魔界兄妹",
+      "keyword": "珠代姉さん",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 8,
-      "position_delta": -3,
+      "position": 9,
+      "previous_position": 12,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
-      "keyword": "珠代姉さん",
+      "keyword": "口プ",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 20,
+      "position_delta": 10,
+      "status": "continuing"
+    },
+    {
+      "keyword": "牧尾マシマシ",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 6,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "レディー・ガガ",
       "list": "ranking",
       "position": 12,
       "previous_position": null,
@@ -103,41 +103,9 @@
       "status": "new"
     },
     {
-      "keyword": "あなたが一位",
+      "keyword": "爆発オチなんてサイテー",
       "list": "ranking",
       "position": 13,
-      "previous_position": 11,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "Alien: Isolation",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 10,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "16周年",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "深夜の馬鹿力",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 7,
-      "position_delta": -9,
-      "status": "continuing"
-    },
-    {
-      "keyword": "エミリン",
-      "list": "ranking",
-      "position": 17,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -145,21 +113,53 @@
     {
       "keyword": "クソ客",
       "list": "ranking",
-      "position": 18,
-      "previous_position": 15,
+      "position": 14,
+      "previous_position": 18,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ゆらさん",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "あなたが一位",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 13,
       "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "外交努力",
+      "keyword": "Alien: Isolation",
       "list": "ranking",
-      "position": 19,
-      "previous_position": 20,
-      "position_delta": 1,
+      "position": 17,
+      "previous_position": 14,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "口プ",
+      "keyword": "ゴンホ",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "完全無欠☆アイドル",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "テレビ千鳥",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "ポゴ",
+      "keyword": "キューバが悪い",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,15 +175,15 @@
       "status": "new"
     },
     {
-      "keyword": "イノタク",
+      "keyword": "ポゴ",
       "list": "rising",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "エミリン",
+      "keyword": "ゆらさん",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,15 +191,15 @@
       "status": "new"
     },
     {
-      "keyword": "珠代姉さん",
+      "keyword": "口プ",
       "list": "rising",
       "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": 1,
+      "status": "continuing"
     },
     {
-      "keyword": "口プ",
+      "keyword": "レディー・ガガ",
       "list": "rising",
       "position": 5,
       "previous_position": null,
@@ -207,7 +207,7 @@
       "status": "new"
     },
     {
-      "keyword": "16周年",
+      "keyword": "ゴンホ",
       "list": "rising",
       "position": 6,
       "previous_position": null,
@@ -215,52 +215,44 @@
       "status": "new"
     },
     {
-      "keyword": "エディエル・ポンセ",
+      "keyword": "珠代姉さん",
       "list": "rising",
       "position": 7,
-      "previous_position": 2,
-      "position_delta": -5,
+      "previous_position": 4,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "外交努力",
+      "keyword": "完全無欠☆アイドル",
       "list": "rising",
       "position": 8,
-      "previous_position": 4,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "あなたが一位",
+      "keyword": "エディエル・ポンセ",
       "list": "rising",
       "position": 9,
-      "previous_position": 3,
-      "position_delta": -6,
+      "previous_position": 7,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "ユニオン利確",
+      "keyword": "テレビ千鳥",
       "list": "rising",
       "position": 10,
-      "previous_position": 5,
-      "position_delta": -5,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "魔界兄妹",
+      "keyword": "爆発オチなんてサイテー",
       "list": "rising",
       "position": 11,
-      "previous_position": 11,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "Alien: Isolation",
-      "list": "rising",
-      "position": 12,
-      "previous_position": 8,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
