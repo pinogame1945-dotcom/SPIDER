@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T12:33:19Z",
-  "previous_observed_at": "2026-12-28T12:19:10Z",
+  "observed_at": "2026-12-28T12:42:49Z",
+  "previous_observed_at": "2026-12-28T12:33:19Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "古畑任三郎",
+      "keyword": "和田アキ子",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:20:00 -0800",
+      "approx_traffic": "2000+",
+      "published_at_raw": "Mon, 28 Dec 2026 04:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "フットサル",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "10000+",
+      "published_at_raw": "Mon, 28 Dec 2026 04:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "松下洸平",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 04:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "札幌 大雪",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 04:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ジブリパーク",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 04:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "藤井 空 紅白",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 04:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "渡辺リサ",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 04:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "古畑任三郎",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Mon, 28 Dec 2026 04:20:00 -0800",
+      "previous_position": 1,
+      "position_delta": -7,
+      "status": "continuing"
     },
     {
       "keyword": "東武東上線",
       "list": "feed",
-      "position": 2,
+      "position": 9,
       "approx_traffic": "1000+",
       "published_at_raw": "Mon, 28 Dec 2026 04:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -7,
+      "status": "continuing"
     },
     {
       "keyword": "カカロニ",
       "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "土屋太鳳",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "クレイジージャーニー",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "エプスタイン",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:10:00 -0800",
-      "previous_position": 1,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "堤真一",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "仲間由紀恵",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:10:00 -0800",
-      "previous_position": 2,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "bias",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:00:00 -0800",
-      "previous_position": 3,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ドク",
-      "list": "feed",
       "position": 10,
       "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 04:00:00 -0800",
-      "previous_position": 4,
-      "position_delta": -6,
+      "published_at_raw": "Mon, 28 Dec 2026 04:20:00 -0800",
+      "previous_position": 3,
+      "position_delta": -7,
       "status": "continuing"
     }
   ]
