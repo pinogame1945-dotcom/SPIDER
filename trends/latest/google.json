@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T21:39:14Z",
-  "previous_observed_at": "2026-12-28T21:24:33Z",
+  "observed_at": "2026-12-28T21:54:15Z",
+  "previous_observed_at": "2026-12-28T21:39:14Z",
   "topic_count": 10,
   "topics": [
     {
@@ -12,18 +12,18 @@
       "position": 1,
       "approx_traffic": "100+",
       "published_at_raw": "Mon, 28 Dec 2026 13:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "実写",
       "list": "feed",
       "position": 2,
-      "approx_traffic": "500+",
+      "approx_traffic": "1000+",
       "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
-      "previous_position": 1,
-      "position_delta": -1,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -32,9 +32,9 @@
       "position": 3,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "イオン 薬屋のひとりごと",
@@ -42,18 +42,18 @@
       "position": 4,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 13:00:00 -0800",
-      "previous_position": 3,
-      "position_delta": -1,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "天気予報 年末年始 雪",
       "list": "feed",
       "position": 5,
-      "approx_traffic": "1000+",
+      "approx_traffic": "500+",
       "published_at_raw": "Mon, 28 Dec 2026 13:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": -3,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -62,8 +62,8 @@
       "position": 6,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 12:50:00 -0800",
-      "previous_position": 4,
-      "position_delta": -2,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -72,19 +72,19 @@
       "position": 7,
       "approx_traffic": "100+",
       "published_at_raw": "Mon, 28 Dec 2026 12:50:00 -0800",
-      "previous_position": 5,
-      "position_delta": -2,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "株主",
       "list": "feed",
       "position": 8,
-      "approx_traffic": "100+",
+      "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 12:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 8,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "児玉碧衣",
@@ -92,18 +92,18 @@
       "position": 9,
       "approx_traffic": "1000+",
       "published_at_raw": "Mon, 28 Dec 2026 12:30:00 -0800",
-      "previous_position": 6,
-      "position_delta": -3,
+      "previous_position": 9,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ジャパネットたかた",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "100+",
+      "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 12:20:00 -0800",
-      "previous_position": 7,
-      "position_delta": -3,
+      "previous_position": 10,
+      "position_delta": 0,
       "status": "continuing"
     }
   ]

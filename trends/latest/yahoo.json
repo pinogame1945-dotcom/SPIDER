@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T21:39:15Z",
-  "previous_observed_at": "2026-12-28T21:24:35Z",
-  "topic_count": 28,
+  "observed_at": "2026-12-28T21:54:16Z",
+  "previous_observed_at": "2026-12-28T21:39:15Z",
+  "topic_count": 27,
   "topics": [
     {
       "keyword": "ふ(2)く(9)",
@@ -18,20 +18,20 @@
       "keyword": "スーパーマリオ64",
       "list": "ranking",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "目隠しマリオ",
       "list": "ranking",
       "position": 3,
-      "previous_position": 7,
-      "position_delta": 4,
+      "previous_position": 3,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "ボクらの太陽",
+      "keyword": "キューバが悪い",
       "list": "ranking",
       "position": 4,
       "previous_position": 5,
@@ -39,31 +39,31 @@
       "status": "continuing"
     },
     {
-      "keyword": "キューバが悪い",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
       "keyword": "ふく(29)",
       "list": "ranking",
-      "position": 6,
-      "previous_position": 8,
-      "position_delta": 2,
+      "position": 5,
+      "previous_position": 6,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "外交努力",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 6,
-      "position_delta": -1,
+      "position": 6,
+      "previous_position": 7,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "外交関係を断絶",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 8,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "エディエル・ポンセ",
       "list": "ranking",
       "position": 8,
       "previous_position": 9,
@@ -71,47 +71,47 @@
       "status": "continuing"
     },
     {
-      "keyword": "エディエル・ポンセ",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 3,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "トレンド1位",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ゆらさん",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
       "keyword": "外交断絶",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 11,
-      "position_delta": -1,
+      "position": 9,
+      "previous_position": 12,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "今夜は5人で占います",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 10,
-      "position_delta": -3,
+      "position": 10,
+      "previous_position": 13,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "ルイベ漬け",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 14,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "トレンド1位",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 10,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "HYPE5",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "佳子内親王",
       "list": "ranking",
       "position": 14,
       "previous_position": 15,
@@ -119,9 +119,17 @@
       "status": "continuing"
     },
     {
-      "keyword": "佳子内親王",
+      "keyword": "楽しんでいきましょ",
       "list": "ranking",
       "position": 15,
+      "previous_position": 20,
+      "position_delta": 5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "デローザン",
+      "list": "ranking",
+      "position": 16,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -129,17 +137,9 @@
     {
       "keyword": "Jクラ",
       "list": "ranking",
-      "position": 16,
-      "previous_position": 17,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "の朝は早い",
-      "list": "ranking",
       "position": 17,
-      "previous_position": 19,
-      "position_delta": 2,
+      "previous_position": 16,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
@@ -151,15 +151,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "健康第一!",
+      "keyword": "の朝は早い",
       "list": "ranking",
       "position": 19,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 17,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
-      "keyword": "楽しんでいきましょ",
+      "keyword": "マクロン大統領",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "佳子内親王",
+      "keyword": "デローザン",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,59 +175,51 @@
       "status": "new"
     },
     {
-      "keyword": "トレンド1位",
+      "keyword": "佳子内親王",
       "list": "rising",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "ルイベ漬け",
       "list": "rising",
       "position": 3,
-      "previous_position": 1,
-      "position_delta": -2,
+      "previous_position": 3,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "楽しんでいきましょ",
+      "list": "rising",
+      "position": 4,
+      "previous_position": 5,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "トレンド1位",
+      "list": "rising",
+      "position": 5,
+      "previous_position": 2,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "スーパーマリオ64",
       "list": "rising",
-      "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "楽しんでいきましょ",
-      "list": "rising",
-      "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "健康第一!",
-      "list": "rising",
       "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "始発ダッシュ",
       "list": "rising",
       "position": 7,
-      "previous_position": 3,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "目隠しマリオ",
-      "list": "rising",
-      "position": 8,
-      "previous_position": 4,
-      "position_delta": -4,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     }
   ]
