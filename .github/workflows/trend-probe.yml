@@ -1,0 +1,31 @@
+name: Trend probe (manual, free sources)
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: One-shot source (no paid APIs)
+        required: true
+        type: choice
+        options:
+          - google
+          - yahoo
+        default: google
+  pull_request:
+    paths:
+      - 'trends/**'
+      - '.github/workflows/trend-probe.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit tests (offline)
+        run: python3 -m unittest trends.test_collect -v
+      - name: Manual one-shot probe
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          TREND_SOURCE: ${{ inputs.source }}
+        run: python3 -m trends.collect --source "$TREND_SOURCE"
