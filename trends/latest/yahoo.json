@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T22:54:08Z",
-  "previous_observed_at": "2026-12-28T22:40:56Z",
+  "observed_at": "2026-12-28T23:12:13Z",
+  "previous_observed_at": "2026-12-28T22:54:08Z",
   "topic_count": 25,
   "topics": [
     {
@@ -34,121 +34,121 @@
       "keyword": "キューバが悪い",
       "list": "ranking",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ふく(29)",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 7,
-      "position_delta": 2,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "目隠しマリオ",
       "list": "ranking",
-      "position": 6,
+      "position": 5,
       "previous_position": 6,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ルイベ漬け",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 9,
-      "position_delta": 2,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "楽しんでいきましょ",
       "list": "ranking",
+      "position": 6,
+      "previous_position": 8,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ふく(29)",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ルイベ漬け",
+      "list": "ranking",
       "position": 8,
-      "previous_position": 10,
+      "previous_position": 7,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "のんびりホリデーSuicaパス",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 11,
       "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "外交努力",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 8,
+      "position": 10,
+      "previous_position": 9,
       "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "色彩感覚テスト",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 4,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "のんびりホリデーSuicaパス",
+      "keyword": "外交関係を断絶",
       "list": "ranking",
       "position": 11,
-      "previous_position": 11,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "外交断絶",
+      "keyword": "マクロン大統領",
       "list": "ranking",
       "position": 12,
-      "previous_position": 12,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "宇多田さん",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 17,
-      "position_delta": 4,
+      "previous_position": 18,
+      "position_delta": 6,
       "status": "continuing"
     },
     {
       "keyword": "昭和50年代",
       "list": "ranking",
-      "position": 14,
-      "previous_position": 13,
-      "position_delta": -1,
+      "position": 13,
+      "previous_position": 14,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "伏見寅威",
       "list": "ranking",
-      "position": 15,
-      "previous_position": 16,
+      "position": 14,
+      "previous_position": 15,
       "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "エディエル・ポンセ",
+      "keyword": "Golden SixTONES",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "宇多田さん",
       "list": "ranking",
       "position": 16,
-      "previous_position": 15,
-      "position_delta": -1,
+      "previous_position": 13,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "Jクラ",
       "list": "ranking",
       "position": 17,
-      "previous_position": 20,
-      "position_delta": 3,
+      "previous_position": 17,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "マクロン大統領",
+      "keyword": "エディエル・ポンセ",
       "list": "ranking",
       "position": 18,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 16,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "佳子内親王",
@@ -159,20 +159,20 @@
       "status": "continuing"
     },
     {
-      "keyword": "ボクらの太陽",
+      "keyword": "新木場行き",
       "list": "ranking",
       "position": 20,
-      "previous_position": 14,
-      "position_delta": -6,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "昭和50年代",
+      "keyword": "外交関係を断絶",
       "list": "rising",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "伏見寅威",
@@ -183,27 +183,27 @@
       "status": "continuing"
     },
     {
-      "keyword": "宇多田さん",
+      "keyword": "昭和50年代",
       "list": "rising",
       "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
+      "previous_position": 1,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "アメリカによるキューバ攻撃",
+      "keyword": "Golden SixTONES",
       "list": "rising",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "色彩感覚テスト",
+      "keyword": "宇多田さん",
       "list": "rising",
       "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
+      "previous_position": 3,
+      "position_delta": -2,
       "status": "continuing"
     }
   ]
