@@ -2,16 +2,76 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T09:53:57Z",
-  "previous_observed_at": "2026-12-28T09:39:58Z",
+  "observed_at": "2026-12-28T10:13:56Z",
+  "previous_observed_at": "2026-12-28T09:53:57Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "久米宏",
+      "keyword": "アンガールズ",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:40:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "アンガールズ田中",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "吉田栄作",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ジャパンラグビー リーグワン ディビジョン1",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 02:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "仲川瑠夏",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 01:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "白銀山荘占拠",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 01:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "麻生太郎",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 01:50:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -19,91 +79,31 @@
     {
       "keyword": "久間田琳加",
       "list": "feed",
-      "position": 2,
+      "position": 8,
       "approx_traffic": "500+",
       "published_at_raw": "Mon, 28 Dec 2026 01:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "久米宏",
+      "list": "feed",
+      "position": 9,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 01:40:00 -0800",
+      "previous_position": 1,
+      "position_delta": -8,
+      "status": "continuing"
     },
     {
       "keyword": "新潟経営大学",
       "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ちいかわ",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:30:00 -0800",
-      "previous_position": 1,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "辺見 えみり",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "矢野雅哉",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:20:00 -0800",
-      "previous_position": 3,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ジェラードン",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:20:00 -0800",
-      "previous_position": 2,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ジャンボたかお",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:20:00 -0800",
-      "previous_position": 4,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ファミマスイーツ",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:20:00 -0800",
-      "previous_position": 6,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "亀井亜紀子",
-      "list": "feed",
       "position": 10,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 01:20:00 -0800",
-      "previous_position": 5,
-      "position_delta": -5,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 01:40:00 -0800",
+      "previous_position": 3,
+      "position_delta": -7,
       "status": "continuing"
     }
   ]
