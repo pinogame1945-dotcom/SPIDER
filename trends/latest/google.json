@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T17:24:37Z",
-  "previous_observed_at": "2026-12-28T17:12:05Z",
+  "observed_at": "2026-12-28T17:39:27Z",
+  "previous_observed_at": "2026-12-28T17:24:37Z",
   "topic_count": 10,
   "topics": [
     {
@@ -17,20 +17,20 @@
       "status": "continuing"
     },
     {
-      "keyword": "オールナイトニッポン",
+      "keyword": "アベンジャーズ",
       "list": "feed",
       "position": 2,
-      "approx_traffic": "100+",
+      "approx_traffic": "500+",
       "published_at_raw": "Mon, 28 Dec 2026 08:40:00 -0800",
       "previous_position": 3,
       "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "アベンジャーズ",
+      "keyword": "オールナイトニッポン",
       "list": "feed",
       "position": 3,
-      "approx_traffic": "500+",
+      "approx_traffic": "100+",
       "published_at_raw": "Mon, 28 Dec 2026 08:40:00 -0800",
       "previous_position": 2,
       "position_delta": -1,
