@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T08:32:42Z",
-  "previous_observed_at": "2026-12-28T08:19:48Z",
+  "observed_at": "2026-12-28T08:40:24Z",
+  "previous_observed_at": "2026-12-28T08:32:42Z",
   "topic_count": 26,
   "topics": [
     {
@@ -50,8 +50,8 @@
       "keyword": "タイムレス",
       "list": "ranking",
       "position": 6,
-      "previous_position": 8,
-      "position_delta": 2,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -66,12 +66,12 @@
       "keyword": "中部第一",
       "list": "ranking",
       "position": 8,
-      "previous_position": 13,
-      "position_delta": 5,
+      "previous_position": 8,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "年間ミュージックアワード2026",
+      "keyword": "開幕直前",
       "list": "ranking",
       "position": 9,
       "previous_position": 11,
@@ -79,15 +79,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "チケット転売",
+      "keyword": "プライムローグ",
       "list": "ranking",
       "position": 10,
-      "previous_position": 6,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "開幕直前",
+      "keyword": "チケット転売",
       "list": "ranking",
       "position": 11,
       "previous_position": 10,
@@ -98,76 +98,76 @@
       "keyword": "植松死刑囚",
       "list": "ranking",
       "position": 12,
-      "previous_position": 9,
-      "position_delta": -3,
+      "previous_position": 12,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "奈良ホテル",
+      "keyword": "軍事攻撃",
       "list": "ranking",
       "position": 13,
-      "previous_position": 12,
-      "position_delta": -1,
+      "previous_position": 15,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "キューバ侵攻",
       "list": "ranking",
       "position": 14,
-      "previous_position": 18,
-      "position_delta": 4,
+      "previous_position": 14,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "軍事攻撃",
+      "keyword": "奈良ホテル",
       "list": "ranking",
       "position": 15,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 13,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "日本が武装を始めている",
       "list": "ranking",
       "position": 16,
-      "previous_position": 14,
-      "position_delta": -2,
+      "previous_position": 16,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "重く受け止める",
+      "keyword": "アメリカがキューバを攻撃",
       "list": "ranking",
       "position": 17,
-      "previous_position": 15,
-      "position_delta": -2,
+      "previous_position": 20,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
-      "keyword": "高階さん",
+      "keyword": "侵略行為",
       "list": "ranking",
       "position": 18,
-      "previous_position": 19,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "今度はキューバ",
       "list": "ranking",
       "position": 19,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 19,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "アメリカがキューバを攻撃",
+      "keyword": "高階さん",
       "list": "ranking",
       "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 18,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
-      "keyword": "軍事攻撃",
+      "keyword": "プライムローグ",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "今度はキューバ",
+      "keyword": "侵略行為",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,35 +183,35 @@
       "status": "new"
     },
     {
-      "keyword": "中部第一",
+      "keyword": "軍事攻撃",
       "list": "rising",
       "position": 3,
-      "previous_position": 4,
-      "position_delta": 1,
+      "previous_position": 1,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "キューバ侵攻",
+      "keyword": "今度はキューバ",
       "list": "rising",
       "position": 4,
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "中部第一",
+      "list": "rising",
+      "position": 5,
       "previous_position": 3,
-      "position_delta": -1,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "アメリカがキューバを攻撃",
       "list": "rising",
-      "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "タイムレス",
-      "list": "rising",
       "position": 6,
-      "previous_position": 2,
-      "position_delta": -4,
+      "previous_position": 5,
+      "position_delta": -1,
       "status": "continuing"
     }
   ]
