@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-28T22:24:41Z",
-  "previous_observed_at": "2026-12-28T22:13:13Z",
+  "observed_at": "2026-12-28T22:40:55Z",
+  "previous_observed_at": "2026-12-28T22:24:41Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "箱根駅伝 区間エントリー",
+      "keyword": "ナスダック総合指数",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 14:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "渋滞情報",
+      "keyword": "箱根駅伝 区間エントリー",
       "list": "feed",
       "position": 2,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "渋滞情報",
+      "list": "feed",
+      "position": 3,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 13:50:00 -0800",
-      "previous_position": 1,
+      "previous_position": 2,
       "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "北海道日本ハムファイターズ",
       "list": "feed",
-      "position": 3,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 13:30:00 -0800",
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "中日ドラゴンズ",
-      "list": "feed",
       "position": 4,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 13:20:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 13:30:00 -0800",
       "previous_position": 3,
       "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "実写",
+      "keyword": "リップル",
       "list": "feed",
       "position": 5,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
-      "previous_position": 4,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "高速道路 渋滞",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
-      "previous_position": 5,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "富士山 女子駅伝",
-      "list": "feed",
-      "position": 7,
       "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
+      "published_at_raw": "Mon, 28 Dec 2026 13:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "イオン 薬屋のひとりごと",
+      "keyword": "中日ドラゴンズ",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 13:20:00 -0800",
+      "previous_position": 4,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "実写",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "高速道路 渋滞",
       "list": "feed",
       "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 13:00:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
       "previous_position": 6,
       "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "天気予報 年末年始 雪",
+      "keyword": "富士山 女子駅伝",
       "list": "feed",
       "position": 9,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 13:00:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
       "previous_position": 7,
       "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "田中美久",
+      "keyword": "グッドモーニング",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 12:50:00 -0800",
-      "previous_position": 8,
-      "position_delta": -2,
-      "status": "continuing"
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 13:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
