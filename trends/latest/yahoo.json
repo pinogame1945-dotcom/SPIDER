@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T16:14:51Z",
-  "previous_observed_at": "2026-12-29T15:53:57Z",
-  "topic_count": 31,
+  "observed_at": "2026-12-29T16:26:49Z",
+  "previous_observed_at": "2026-12-29T16:14:51Z",
+  "topic_count": 32,
   "topics": [
     {
       "keyword": "カフェシナモン",
@@ -15,39 +15,39 @@
       "status": "continuing"
     },
     {
-      "keyword": "死ななきゃ",
-      "list": "ranking",
-      "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "お祝いする側",
-      "list": "ranking",
-      "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
       "keyword": "国民を戦争に向かってミスリード",
       "list": "ranking",
-      "position": 4,
-      "previous_position": 7,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ハコネーゼ",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 8,
-      "position_delta": 3,
+      "position": 2,
+      "previous_position": 4,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "小林製薬",
+      "list": "ranking",
+      "position": 3,
+      "previous_position": 6,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "お祝いする側",
+      "list": "ranking",
+      "position": 4,
+      "previous_position": 3,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "死ななきゃ",
+      "list": "ranking",
+      "position": 5,
+      "previous_position": 2,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "チキンライス",
       "list": "ranking",
       "position": 6,
       "previous_position": 10,
@@ -58,70 +58,86 @@
       "keyword": "蒼白の終焉",
       "list": "ranking",
       "position": 7,
-      "previous_position": 9,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ニュースステーションという時代",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 6,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "小峠英二のなんて美だ",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 14,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "チキンライス",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 12,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ピザーラ",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 16,
-      "position_delta": 5,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "夜の音",
       "list": "ranking",
-      "position": 12,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 8,
+      "previous_position": 12,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ピザーラ",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 11,
+      "position_delta": 2,
+      "status": "continuing"
     },
     {
       "keyword": "正解は一年後",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 18,
-      "position_delta": 5,
+      "position": 10,
+      "previous_position": 13,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ニュースステーションという時代",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 8,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "おぎやはぎ",
       "list": "ranking",
+      "position": 12,
+      "previous_position": 14,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "不正侵入",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "小峠英二のなんて美だ",
+      "list": "ranking",
       "position": 14,
-      "previous_position": 20,
-      "position_delta": 6,
+      "previous_position": 9,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
       "keyword": "相川七瀬",
       "list": "ranking",
       "position": 15,
+      "previous_position": 15,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "バカな質問",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 19,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "99円",
+      "list": "ranking",
+      "position": 17,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -129,29 +145,13 @@
     {
       "keyword": "ほくじゅり",
       "list": "ranking",
-      "position": 16,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "小瀧望",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 19,
-      "position_delta": 2,
+      "position": 18,
+      "previous_position": 16,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "最後の言葉",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "バカな質問",
+      "keyword": "玉之丞",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -162,20 +162,20 @@
       "keyword": "マジ歌選手権",
       "list": "ranking",
       "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 20,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "死ななきゃ",
       "list": "rising",
       "position": 1,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "夜の音",
+      "keyword": "不正侵入",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "バカな質問",
+      "keyword": "99円",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,7 +191,7 @@
       "status": "new"
     },
     {
-      "keyword": "小峠英二のなんて美だ",
+      "keyword": "夜の音",
       "list": "rising",
       "position": 4,
       "previous_position": 2,
@@ -199,60 +199,68 @@
       "status": "continuing"
     },
     {
-      "keyword": "蒼白の終焉",
+      "keyword": "玉之丞",
       "list": "rising",
       "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "バカな質問",
+      "list": "rising",
+      "position": 6,
       "previous_position": 3,
-      "position_delta": -2,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "小峠英二のなんて美だ",
+      "list": "rising",
+      "position": 7,
+      "previous_position": 4,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "小林製薬",
       "list": "rising",
-      "position": 6,
-      "previous_position": 4,
+      "position": 8,
+      "previous_position": 6,
       "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "おぎやはぎ",
       "list": "rising",
-      "position": 7,
-      "previous_position": 5,
+      "position": 9,
+      "previous_position": 7,
       "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "蒼白の終焉",
+      "list": "rising",
+      "position": 10,
+      "previous_position": 5,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
       "keyword": "マジ歌選手権",
       "list": "rising",
-      "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ほくじゅり",
-      "list": "rising",
-      "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 11,
+      "previous_position": 8,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "正解は一年後",
       "list": "rising",
-      "position": 10,
-      "previous_position": 6,
-      "position_delta": -4,
+      "position": 12,
+      "previous_position": 10,
+      "position_delta": -2,
       "status": "continuing"
-    },
-    {
-      "keyword": "相川七瀬",
-      "list": "rising",
-      "position": 11,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
     }
   ]
 }
