@@ -2,28 +2,28 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-28T23:54:42Z",
-  "previous_observed_at": "2026-12-28T23:39:39Z",
-  "topic_count": 27,
+  "observed_at": "2026-12-29T00:36:03Z",
+  "previous_observed_at": "2026-12-28T23:54:42Z",
+  "topic_count": 25,
   "topics": [
     {
-      "keyword": "ふ(2)く(9)",
+      "keyword": "日本共産党は",
       "list": "ranking",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
+      "previous_position": 4,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "あと2日",
+      "list": "ranking",
+      "position": 2,
+      "previous_position": 16,
+      "position_delta": 14,
       "status": "continuing"
     },
     {
       "keyword": "アメリカによるキューバ攻撃",
-      "list": "ranking",
-      "position": 2,
-      "previous_position": 3,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "スーパーマリオ64",
       "list": "ranking",
       "position": 3,
       "previous_position": 2,
@@ -31,103 +31,103 @@
       "status": "continuing"
     },
     {
-      "keyword": "日本共産党は",
+      "keyword": "大井競馬場",
       "list": "ranking",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "楽しんでいきましょ",
+      "keyword": "設営完了",
       "list": "ranking",
       "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "キューバが悪い",
+      "keyword": "坂井瑠星",
       "list": "ranking",
       "position": 6,
-      "previous_position": 6,
-      "position_delta": 0,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "宇多田ヒカル",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 13,
+      "position_delta": 6,
       "status": "continuing"
     },
     {
-      "keyword": "ルイベ漬け",
+      "keyword": "45万人",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 8,
+      "position": 8,
+      "previous_position": 12,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ふ(2)く(9)",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 1,
+      "position_delta": -8,
+      "status": "continuing"
+    },
+    {
+      "keyword": "マクロン大統領",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 11,
       "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "のんびりホリデーSuicaパス",
       "list": "ranking",
-      "position": 8,
-      "previous_position": 10,
-      "position_delta": 2,
+      "position": 11,
+      "previous_position": 8,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "キューバが悪い",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 6,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
       "keyword": "ふぉゆだれ",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 9,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "目隠しマリオ",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 7,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "マクロン大統領",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 13,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "45万人",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 15,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "宇多田ヒカル",
-      "list": "ranking",
       "position": 13,
-      "previous_position": 14,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "外交努力",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 12,
-      "position_delta": -2,
+      "previous_position": 9,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
       "keyword": "昭和50年代",
       "list": "ranking",
-      "position": 15,
-      "previous_position": 17,
-      "position_delta": 2,
+      "position": 14,
+      "previous_position": 15,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "あと2日",
+      "keyword": "佳子さま",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "Aぇ",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -138,36 +138,36 @@
       "keyword": "セルフライナーノーツ",
       "list": "ranking",
       "position": 17,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ふく(29)",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 11,
-      "position_delta": -7,
-      "status": "continuing"
-    },
-    {
-      "keyword": "田中颯大",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": 18,
-      "position_delta": -1,
+      "previous_position": 17,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "宇多田さん",
       "list": "ranking",
-      "position": 20,
-      "previous_position": 19,
-      "position_delta": -1,
+      "position": 18,
+      "previous_position": 20,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "セルフライナーノーツ",
+      "keyword": "機動戦士ガンダムSEED FREEDOM",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "川尻蓮",
+      "list": "ranking",
+      "position": 20,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "設営完了",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "あと2日",
+      "keyword": "坂井瑠星",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,44 +183,28 @@
       "status": "new"
     },
     {
-      "keyword": "45万人",
+      "keyword": "機動戦士ガンダムSEED FREEDOM",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "日本共産党は",
+      "keyword": "川尻蓮",
       "list": "rising",
       "position": 4,
-      "previous_position": 1,
-      "position_delta": -3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ふぉゆだれ",
+      "keyword": "大井競馬場",
       "list": "rising",
       "position": 5,
-      "previous_position": 3,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "田中颯大",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "宇多田ヒカル",
-      "list": "rising",
-      "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
