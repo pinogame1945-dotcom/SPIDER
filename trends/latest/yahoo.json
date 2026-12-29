@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T18:16:09Z",
-  "previous_observed_at": "2026-12-29T17:54:37Z",
+  "observed_at": "2026-12-29T18:28:52Z",
+  "previous_observed_at": "2026-12-29T18:16:09Z",
   "topic_count": 29,
   "topics": [
     {
@@ -18,12 +18,12 @@
       "keyword": "エルフの森",
       "list": "ranking",
       "position": 2,
-      "previous_position": 5,
-      "position_delta": 3,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "夜の音",
+      "keyword": "アイドル楽曲大賞",
       "list": "ranking",
       "position": 3,
       "previous_position": 4,
@@ -31,87 +31,87 @@
       "status": "continuing"
     },
     {
-      "keyword": "アイドル楽曲大賞",
+      "keyword": "夜の音",
       "list": "ranking",
       "position": 4,
-      "previous_position": 8,
-      "position_delta": 4,
+      "previous_position": 3,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "小林製薬",
       "list": "ranking",
       "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "30巻",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 9,
-      "position_delta": 3,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ロシア クマ",
       "list": "ranking",
-      "position": 7,
+      "position": 6,
       "previous_position": 7,
-      "position_delta": 0,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ふたりに夢中型",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 11,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
       "keyword": "南蛮渡来",
       "list": "ranking",
       "position": 8,
-      "previous_position": 6,
-      "position_delta": -2,
+      "previous_position": 8,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "高橋海人",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 12,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "住んでみたら",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 15,
+      "position_delta": 5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ゴッドタン マジ歌",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 20,
+      "position_delta": 9,
+      "status": "continuing"
+    },
+    {
+      "keyword": "たこ飯",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 18,
+      "position_delta": 6,
       "status": "continuing"
     },
     {
       "keyword": "バナンザ",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 13,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "自分を愛して",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 12,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ふたりに夢中型",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "高橋海人",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "冷凍インムチャーハン資本",
-      "list": "ranking",
       "position": 13,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 9,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
-      "keyword": "よいゆめ",
+      "keyword": "ふまじゅり",
       "list": "ranking",
       "position": 14,
       "previous_position": null,
@@ -119,23 +119,23 @@
       "status": "new"
     },
     {
-      "keyword": "住んでみたら",
+      "keyword": "よいゆめ",
       "list": "ranking",
       "position": 15,
-      "previous_position": 16,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "振り返りガチャ",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 11,
-      "position_delta": -5,
+      "previous_position": 14,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "狐風磨",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 17,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "女テニ",
       "list": "ranking",
       "position": 17,
       "previous_position": null,
@@ -143,7 +143,7 @@
       "status": "new"
     },
     {
-      "keyword": "たこ飯",
+      "keyword": "松田好花さん",
       "list": "ranking",
       "position": 18,
       "previous_position": null,
@@ -151,15 +151,15 @@
       "status": "new"
     },
     {
-      "keyword": "もう30日",
+      "keyword": "冷凍インムチャーハン資本",
       "list": "ranking",
       "position": 19,
-      "previous_position": 17,
-      "position_delta": -2,
+      "previous_position": 13,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "ゴッドタン マジ歌",
+      "keyword": "くろのん",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "高橋海人",
+      "keyword": "松田好花さん",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "南蛮渡来",
+      "keyword": "高橋海人",
       "list": "rising",
       "position": 2,
       "previous_position": 1,
@@ -183,7 +183,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "30巻",
+      "keyword": "南蛮渡来",
       "list": "rising",
       "position": 3,
       "previous_position": 2,
@@ -194,12 +194,12 @@
       "keyword": "ふたりに夢中型",
       "list": "rising",
       "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "たこ飯",
+      "keyword": "くろのん",
       "list": "rising",
       "position": 5,
       "previous_position": null,
@@ -207,15 +207,15 @@
       "status": "new"
     },
     {
-      "keyword": "よいゆめ",
+      "keyword": "たこ飯",
       "list": "rising",
       "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "冷凍インムチャーハン資本",
+      "keyword": "女テニ",
       "list": "rising",
       "position": 7,
       "previous_position": null,
@@ -223,7 +223,7 @@
       "status": "new"
     },
     {
-      "keyword": "狐風磨",
+      "keyword": "ふまじゅり",
       "list": "rising",
       "position": 8,
       "previous_position": null,
@@ -234,9 +234,9 @@
       "keyword": "ゴッドタン マジ歌",
       "list": "rising",
       "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 9,
+      "position_delta": 0,
+      "status": "continuing"
     }
   ]
 }
