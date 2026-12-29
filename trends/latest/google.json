@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T16:38:48Z",
-  "previous_observed_at": "2026-12-29T16:26:48Z",
+  "observed_at": "2026-12-29T16:53:59Z",
+  "previous_observed_at": "2026-12-29T16:38:48Z",
   "topic_count": 10,
   "topics": [
     {
@@ -12,9 +12,9 @@
       "position": 1,
       "approx_traffic": "500+",
       "published_at_raw": "Tue, 29 Dec 2026 08:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "新型ムーヴ",
@@ -22,8 +22,8 @@
       "position": 2,
       "approx_traffic": "1000+",
       "published_at_raw": "Tue, 29 Dec 2026 07:20:00 -0800",
-      "previous_position": 1,
-      "position_delta": -1,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -32,8 +32,8 @@
       "position": 3,
       "approx_traffic": "100+",
       "published_at_raw": "Tue, 29 Dec 2026 07:20:00 -0800",
-      "previous_position": 2,
-      "position_delta": -1,
+      "previous_position": 3,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -42,8 +42,8 @@
       "position": 4,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 07:10:00 -0800",
-      "previous_position": 3,
-      "position_delta": -1,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -52,8 +52,8 @@
       "position": 5,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 07:10:00 -0800",
-      "previous_position": 4,
-      "position_delta": -1,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -62,8 +62,8 @@
       "position": 6,
       "approx_traffic": "100+",
       "published_at_raw": "Tue, 29 Dec 2026 07:10:00 -0800",
-      "previous_position": 5,
-      "position_delta": -1,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -72,8 +72,8 @@
       "position": 7,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 07:00:00 -0800",
-      "previous_position": 6,
-      "position_delta": -1,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -82,8 +82,8 @@
       "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 07:00:00 -0800",
-      "previous_position": 7,
-      "position_delta": -1,
+      "previous_position": 8,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -92,8 +92,8 @@
       "position": 9,
       "approx_traffic": "500+",
       "published_at_raw": "Tue, 29 Dec 2026 06:50:00 -0800",
-      "previous_position": 8,
-      "position_delta": -1,
+      "previous_position": 9,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -102,8 +102,8 @@
       "position": 10,
       "approx_traffic": "2000+",
       "published_at_raw": "Tue, 29 Dec 2026 06:50:00 -0800",
-      "previous_position": 9,
-      "position_delta": -1,
+      "previous_position": 10,
+      "position_delta": 0,
       "status": "continuing"
     }
   ]
