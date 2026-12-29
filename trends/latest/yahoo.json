@@ -2,80 +2,80 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T21:24:51Z",
-  "previous_observed_at": "2026-12-29T21:12:58Z",
-  "topic_count": 29,
+  "observed_at": "2026-12-29T21:38:49Z",
+  "previous_observed_at": "2026-12-29T21:24:51Z",
+  "topic_count": 28,
   "topics": [
+    {
+      "keyword": "取引所大納会",
+      "list": "ranking",
+      "position": 1,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
     {
       "keyword": "第68回 輝く!日本レコード大賞",
       "list": "ranking",
-      "position": 1,
+      "position": 2,
       "previous_position": 1,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "マルムシュ",
       "list": "ranking",
-      "position": 2,
+      "position": 3,
       "previous_position": 2,
-      "position_delta": 0,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ソランケ",
+      "list": "ranking",
+      "position": 4,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "2億回",
+      "list": "ranking",
+      "position": 5,
+      "previous_position": 7,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "ドレイモンド",
       "list": "ranking",
-      "position": 3,
+      "position": 6,
       "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "コストゥラス",
-      "list": "ranking",
-      "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "マディソン",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "フェルブルッヘン",
       "list": "ranking",
-      "position": 6,
-      "previous_position": 7,
-      "position_delta": 1,
+      "position": 7,
+      "previous_position": 6,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "2億回",
+      "keyword": "週の真ん中水曜日",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 11,
+      "position": 8,
+      "previous_position": 12,
       "position_delta": 4,
       "status": "continuing"
     },
     {
       "keyword": "アイドル楽曲大賞",
       "list": "ranking",
-      "position": 8,
-      "previous_position": 8,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ヘッケ",
-      "list": "ranking",
       "position": 9,
-      "previous_position": 9,
-      "position_delta": 0,
+      "previous_position": 8,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
@@ -87,19 +87,19 @@
       "status": "continuing"
     },
     {
-      "keyword": "アルテマウェポン",
+      "keyword": "コストゥラス",
       "list": "ranking",
       "position": 11,
-      "previous_position": 12,
-      "position_delta": 1,
+      "previous_position": 4,
+      "position_delta": -7,
       "status": "continuing"
     },
     {
-      "keyword": "週の真ん中水曜日",
+      "keyword": "ヘッケ",
       "list": "ranking",
       "position": 12,
-      "previous_position": 18,
-      "position_delta": 6,
+      "previous_position": 9,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
@@ -119,63 +119,63 @@
       "status": "continuing"
     },
     {
-      "keyword": "自民党いらない",
+      "keyword": "デゼルビ",
       "list": "ranking",
       "position": 15,
-      "previous_position": 17,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "アンパドゥ",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 15,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "この審判",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 16,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ヴシュコヴィッチ",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 19,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ウォリアーズ",
-      "list": "ranking",
-      "position": 19,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "シェルキ",
+      "keyword": "シュタッハ",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ハジャム",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "アルテマウェポン",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 11,
+      "position_delta": -7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "アンパドゥ",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": 16,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "エバートン",
       "list": "ranking",
       "position": 20,
-      "previous_position": 20,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "フェルブルッヘン",
+      "keyword": "取引所大納会",
       "list": "rising",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ウォリアーズ",
+      "keyword": "ソランケ",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,59 +183,51 @@
       "status": "new"
     },
     {
-      "keyword": "マディソン",
+      "keyword": "ハジャム",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ヘッケ",
+      "keyword": "シュタッハ",
       "list": "rising",
       "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "エバートン",
+      "list": "rising",
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "フェルブルッヘン",
+      "list": "rising",
+      "position": 6,
+      "previous_position": 1,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
       "keyword": "東京地下鉄",
       "list": "rising",
-      "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "シェルキ",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 5,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "アンパドゥ",
-      "list": "rising",
       "position": 7,
-      "previous_position": 6,
-      "position_delta": -1,
+      "previous_position": 5,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "タコ一閃",
+      "keyword": "ヘッケ",
       "list": "rising",
       "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ヴシュコヴィッチ",
-      "list": "rising",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
+      "previous_position": 4,
+      "position_delta": -4,
       "status": "continuing"
     }
   ]
