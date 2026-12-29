@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T10:13:19Z",
-  "previous_observed_at": "2026-12-29T09:54:02Z",
-  "topic_count": 32,
+  "observed_at": "2026-12-29T10:25:24Z",
+  "previous_observed_at": "2026-12-29T10:13:19Z",
+  "topic_count": 30,
   "topics": [
     {
       "keyword": "きゅんTiger",
@@ -15,19 +15,19 @@
       "status": "continuing"
     },
     {
-      "keyword": "生活監視員",
+      "keyword": "100曲",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
+      "previous_position": 3,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "100曲",
+      "keyword": "生活監視員",
       "list": "ranking",
       "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
+      "previous_position": 2,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
@@ -39,23 +39,23 @@
       "status": "continuing"
     },
     {
-      "keyword": "キテレツ",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
       "keyword": "第1子誕生",
       "list": "ranking",
-      "position": 6,
+      "position": 5,
       "previous_position": 6,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "国勢調査",
+      "keyword": "キテレツ",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": 5,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "リムスレーア",
       "list": "ranking",
       "position": 7,
       "previous_position": 8,
@@ -63,11 +63,11 @@
       "status": "continuing"
     },
     {
-      "keyword": "リムスレーア",
+      "keyword": "第2クール",
       "list": "ranking",
       "position": 8,
-      "previous_position": 14,
-      "position_delta": 6,
+      "previous_position": 12,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
@@ -79,79 +79,79 @@
       "status": "continuing"
     },
     {
-      "keyword": "ハモリ我慢",
+      "keyword": "国勢調査",
       "list": "ranking",
       "position": 10,
-      "previous_position": 17,
-      "position_delta": 7,
-      "status": "continuing"
-    },
-    {
-      "keyword": "長良川鉄道",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 13,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "第2クール",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "グランシュヴァリエ",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 18,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "忍たま映画",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ぱずぎり",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": 20,
-      "position_delta": 5,
+      "previous_position": 7,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "セルフレジ",
       "list": "ranking",
-      "position": 16,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 11,
+      "previous_position": 16,
+      "position_delta": 5,
+      "status": "continuing"
     },
     {
-      "keyword": "柴崎楽",
+      "keyword": "グランシュヴァリエ",
       "list": "ranking",
-      "position": 17,
-      "previous_position": 16,
+      "position": 12,
+      "previous_position": 13,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ハモリ我慢",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 10,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "長良川鉄道",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 11,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "忍たま映画",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 14,
       "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "第2子誕生",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 20,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
       "keyword": "DEEP代表",
       "list": "ranking",
-      "position": 18,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 17,
+      "previous_position": 18,
+      "position_delta": 1,
+      "status": "continuing"
     },
     {
-      "keyword": "レコード大賞 新人賞",
+      "keyword": "ぱずぎり",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 15,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "Kee Rooz",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,15 +159,15 @@
       "status": "new"
     },
     {
-      "keyword": "第2子誕生",
+      "keyword": "柴崎楽",
       "list": "ranking",
       "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 17,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
-      "keyword": "国勢調査",
+      "keyword": "Kee Rooz",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,92 +175,76 @@
       "status": "new"
     },
     {
-      "keyword": "レコード大賞 新人賞",
-      "list": "rising",
-      "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
       "keyword": "セルフレジ",
       "list": "rising",
+      "position": 2,
+      "previous_position": 3,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "国勢調査",
+      "list": "rising",
       "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "第2クール",
       "list": "rising",
       "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "きゅんTiger",
       "list": "rising",
       "position": 5,
-      "previous_position": 1,
-      "position_delta": -4,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "第2子誕生",
       "list": "rising",
       "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "100曲",
-      "list": "rising",
-      "position": 7,
-      "previous_position": 3,
-      "position_delta": -4,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "リムスレーア",
       "list": "rising",
-      "position": 8,
-      "previous_position": 4,
-      "position_delta": -4,
+      "position": 7,
+      "previous_position": 8,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "グランシュヴァリエ",
       "list": "rising",
+      "position": 8,
+      "previous_position": 9,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "100曲",
+      "list": "rising",
       "position": 9,
-      "previous_position": 5,
-      "position_delta": -4,
+      "previous_position": 7,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "DEEP代表",
       "list": "rising",
       "position": 10,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ハモリ我慢",
-      "list": "rising",
-      "position": 11,
-      "previous_position": 6,
-      "position_delta": -5,
+      "previous_position": 10,
+      "position_delta": 0,
       "status": "continuing"
-    },
-    {
-      "keyword": "忍たま映画",
-      "list": "rising",
-      "position": 12,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
     }
   ]
 }
