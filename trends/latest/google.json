@@ -2,15 +2,75 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T06:22:05Z",
-  "previous_observed_at": "2026-12-29T05:55:10Z",
+  "observed_at": "2026-12-29T06:44:53Z",
+  "previous_observed_at": "2026-12-29T06:22:05Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "亀田温心",
+      "keyword": "和田アキ子 ミセス",
       "list": "feed",
       "position": 1,
+      "approx_traffic": "10000+",
+      "published_at_raw": "Mon, 28 Dec 2026 22:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "両角 速",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 22:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "nuggets vs timberwolves",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 22:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "箱根駅伝",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 22:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "g1",
+      "list": "feed",
+      "position": 5,
       "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 22:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "亀田温心",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 22:10:00 -0800",
+      "previous_position": 1,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "black clover episode 13",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "100+",
       "published_at_raw": "Mon, 28 Dec 2026 22:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
@@ -19,92 +79,32 @@
     {
       "keyword": "森口澄士",
       "list": "feed",
-      "position": 2,
+      "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 22:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "河合 郁人",
       "list": "feed",
-      "position": 3,
+      "position": 9,
       "approx_traffic": "5000+",
       "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "星稜高校サッカー",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "須田 亜香里",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "日刊建設工業新聞",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "岩田絵里奈",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "江東恒",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "茨木市駅",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
       "previous_position": 3,
       "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "stars",
+      "keyword": "須田 亜香里",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
+      "previous_position": 5,
+      "position_delta": -5,
+      "status": "continuing"
     }
   ]
 }
