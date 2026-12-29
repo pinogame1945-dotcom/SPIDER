@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T11:25:52Z",
-  "previous_observed_at": "2026-12-29T11:13:05Z",
+  "observed_at": "2026-12-29T11:38:50Z",
+  "previous_observed_at": "2026-12-29T11:25:52Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "百田夏菜子",
+      "keyword": "k-1 木村萌那",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Tue, 29 Dec 2026 03:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "ももクロ 結婚",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 03:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "資生堂",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 03:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "百田夏菜子",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
+      "previous_position": 1,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "木原龍一",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "佐々木麟太郎",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "小池百合子",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "500+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "具志堅用高",
-      "list": "feed",
       "position": 5,
-      "approx_traffic": "200+",
+      "approx_traffic": "1000+",
       "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "安室奈美恵",
       "list": "feed",
       "position": 6,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
+      "previous_position": 6,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "具志堅用高",
+      "list": "feed",
+      "position": 7,
       "approx_traffic": "500+",
+      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "佐々木麟太郎",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
+      "previous_position": 3,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "小池百合子",
+      "list": "feed",
+      "position": 9,
+      "approx_traffic": "500+",
+      "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
+      "previous_position": 4,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ももクロ 百田夏菜子",
+      "list": "feed",
+      "position": 10,
+      "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 03:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
-    },
-    {
-      "keyword": "戸塚純貴",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "菊池雄星 妻",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "中田英寿",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:00:00 -0800",
-      "previous_position": 3,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "tradingview",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:00:00 -0800",
-      "previous_position": 4,
-      "position_delta": -6,
-      "status": "continuing"
     }
   ]
 }
