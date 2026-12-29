@@ -2,84 +2,84 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T03:50:51Z",
-  "previous_observed_at": "2026-12-29T03:23:02Z",
-  "topic_count": 27,
+  "observed_at": "2026-12-29T04:03:47Z",
+  "previous_observed_at": "2026-12-29T03:50:51Z",
+  "topic_count": 28,
   "topics": [
     {
       "keyword": "アメシスト",
       "list": "ranking",
       "position": 1,
-      "previous_position": 3,
-      "position_delta": 2,
+      "previous_position": 1,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "設営完了",
       "list": "ranking",
       "position": 2,
-      "previous_position": 1,
-      "position_delta": -1,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ましかくフォト",
       "list": "ranking",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "食品値上げ",
-      "list": "ranking",
-      "position": 4,
-      "previous_position": 4,
+      "previous_position": 3,
       "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "名付け親",
       "list": "ranking",
-      "position": 5,
+      "position": 4,
       "previous_position": 5,
-      "position_delta": 0,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "食品値上げ",
+      "list": "ranking",
+      "position": 5,
+      "previous_position": 4,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "堀川りょう",
       "list": "ranking",
       "position": 6,
-      "previous_position": 8,
-      "position_delta": 2,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "赤西くん",
       "list": "ranking",
       "position": 7,
-      "previous_position": 6,
-      "position_delta": -1,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ディズニーストア",
       "list": "ranking",
       "position": 8,
-      "previous_position": 11,
+      "previous_position": 8,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "月刊GLAY",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 12,
       "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "木下里都",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 10,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "スカイウォードソード",
       "list": "ranking",
       "position": 10,
       "previous_position": 9,
@@ -90,12 +90,12 @@
       "keyword": "ディレイビューイング",
       "list": "ranking",
       "position": 11,
-      "previous_position": 7,
-      "position_delta": -4,
+      "previous_position": 11,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "月刊GLAY",
+      "keyword": "幸福安心委員会",
       "list": "ranking",
       "position": 12,
       "previous_position": null,
@@ -106,44 +106,44 @@
       "keyword": "怒ワレ",
       "list": "ranking",
       "position": 13,
-      "previous_position": 15,
-      "position_delta": 2,
+      "previous_position": 13,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "スカイウォードソード",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 10,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
       "keyword": "茨木市駅",
       "list": "ranking",
-      "position": 14,
+      "position": 15,
       "previous_position": 14,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "齋藤飛鳥",
       "list": "ranking",
-      "position": 15,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "Golden SixTONES",
-      "list": "ranking",
       "position": 16,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "大井競馬場",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 13,
-      "position_delta": -4,
+      "previous_position": 15,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "新浜レオン",
+      "keyword": "アークエンジェル",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "臨時メンテナンス",
       "list": "ranking",
       "position": 18,
       "previous_position": 20,
@@ -151,23 +151,23 @@
       "status": "continuing"
     },
     {
-      "keyword": "機動戦士ガンダムSEED FREEDOM",
+      "keyword": "新浜レオン",
       "list": "ranking",
       "position": 19,
-      "previous_position": 16,
-      "position_delta": -3,
+      "previous_position": 18,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "臨時メンテナンス",
+      "keyword": "Golden SixTONES",
       "list": "ranking",
       "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 16,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
-      "keyword": "月刊GLAY",
+      "keyword": "アークエンジェル",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "臨時メンテナンス",
+      "keyword": "幸福安心委員会",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,15 +183,15 @@
       "status": "new"
     },
     {
-      "keyword": "Golden SixTONES",
+      "keyword": "月刊GLAY",
       "list": "rising",
       "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
-      "keyword": "堀川りょう",
+      "keyword": "臨時メンテナンス",
       "list": "rising",
       "position": 4,
       "previous_position": 2,
@@ -199,27 +199,35 @@
       "status": "continuing"
     },
     {
-      "keyword": "アメシスト",
+      "keyword": "Golden SixTONES",
       "list": "rising",
       "position": 5,
-      "previous_position": 1,
-      "position_delta": -4,
+      "previous_position": 3,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "堀川りょう",
+      "list": "rising",
+      "position": 6,
+      "previous_position": 4,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "齋藤飛鳥",
       "list": "rising",
-      "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 7,
+      "previous_position": 6,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "怒ワレ",
+      "keyword": "アメシスト",
       "list": "rising",
-      "position": 7,
-      "previous_position": 3,
-      "position_delta": -4,
+      "position": 8,
+      "previous_position": 5,
+      "position_delta": -3,
       "status": "continuing"
     }
   ]

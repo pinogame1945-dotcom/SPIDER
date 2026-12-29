@@ -2,25 +2,85 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T03:50:50Z",
-  "previous_observed_at": "2026-12-29T03:23:01Z",
+  "observed_at": "2026-12-29T04:03:46Z",
+  "previous_observed_at": "2026-12-29T03:50:50Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "稲田朋美",
+      "keyword": "瑠璃子",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 19:50:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "巡査",
+      "keyword": "高校女子サッカー選手権",
       "list": "feed",
       "position": 2,
-      "approx_traffic": "200+",
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "新藤加菜",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "rizin fighting federation",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "勝田貴元",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ゲキサカ",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "100+",
+      "published_at_raw": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "稲田朋美",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "previous_position": 1,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "高校サッカー速報",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "500+",
       "published_at_raw": "Mon, 28 Dec 2026 19:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
@@ -29,82 +89,22 @@
     {
       "keyword": "佐賀東サッカー",
       "list": "feed",
-      "position": 3,
+      "position": 9,
       "approx_traffic": "1000+",
       "published_at_raw": "Mon, 28 Dec 2026 19:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "高梨沙羅",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 19:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "ボートレース住之江",
       "list": "feed",
-      "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 19:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "news web",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 19:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "高速鉄道",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 19:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "高校サッカー 速報",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 19:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "聖和学園 サッカー",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "10000+",
-      "published_at_raw": "Mon, 28 Dec 2026 19:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "飲酒運転",
-      "list": "feed",
       "position": 10,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 19:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "previous_position": 5,
+      "position_delta": -5,
+      "status": "continuing"
     }
   ]
 }
