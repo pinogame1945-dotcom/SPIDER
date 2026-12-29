@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T18:28:51Z",
-  "previous_observed_at": "2026-12-29T18:16:07Z",
+  "observed_at": "2026-12-29T18:40:05Z",
+  "previous_observed_at": "2026-12-29T18:28:51Z",
   "topic_count": 10,
   "topics": [
     {
@@ -17,93 +17,93 @@
       "status": "continuing"
     },
     {
-      "keyword": "パンチ",
+      "keyword": "巡航ミサイル",
       "list": "feed",
       "position": 2,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 09:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "パンチ",
+      "list": "feed",
+      "position": 3,
       "approx_traffic": "1000+",
       "published_at_raw": "Tue, 29 Dec 2026 08:20:00 -0800",
       "previous_position": 2,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "髙橋海人",
       "list": "feed",
-      "position": 3,
+      "position": 4,
       "approx_traffic": "100+",
       "published_at_raw": "Tue, 29 Dec 2026 07:30:00 -0800",
       "previous_position": 3,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "新型ムーヴ",
       "list": "feed",
-      "position": 4,
+      "position": 5,
       "approx_traffic": "1000+",
       "published_at_raw": "Tue, 29 Dec 2026 07:20:00 -0800",
       "previous_position": 4,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "ionq",
       "list": "feed",
-      "position": 5,
+      "position": 6,
       "approx_traffic": "100+",
       "published_at_raw": "Tue, 29 Dec 2026 07:20:00 -0800",
       "previous_position": 5,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "オールナイトニッポン",
       "list": "feed",
-      "position": 6,
+      "position": 7,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 07:10:00 -0800",
       "previous_position": 6,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "中川安奈",
       "list": "feed",
-      "position": 7,
+      "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 07:10:00 -0800",
       "previous_position": 7,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "ゼンデイヤ",
       "list": "feed",
-      "position": 8,
+      "position": 9,
       "approx_traffic": "100+",
       "published_at_raw": "Tue, 29 Dec 2026 07:10:00 -0800",
       "previous_position": 8,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "ジャンポケ太田",
       "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 07:00:00 -0800",
-      "previous_position": 9,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "板倉",
-      "list": "feed",
       "position": 10,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 07:00:00 -0800",
-      "previous_position": 10,
-      "position_delta": 0,
+      "previous_position": 9,
+      "position_delta": -1,
       "status": "continuing"
     }
   ]
