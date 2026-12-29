@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T01:19:36Z",
-  "previous_observed_at": "2026-12-29T01:02:08Z",
-  "topic_count": 26,
+  "observed_at": "2026-12-29T01:38:27Z",
+  "previous_observed_at": "2026-12-29T01:19:36Z",
+  "topic_count": 24,
   "topics": [
     {
       "keyword": "設営完了",
@@ -39,7 +39,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "坂井瑠星",
+      "keyword": "食品値上げ",
       "list": "ranking",
       "position": 5,
       "previous_position": 6,
@@ -47,81 +47,113 @@
       "status": "continuing"
     },
     {
-      "keyword": "食品値上げ",
+      "keyword": "坂井瑠星",
       "list": "ranking",
       "position": 6,
-      "previous_position": 12,
-      "position_delta": 6,
+      "previous_position": 5,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "アメリカによるキューバ攻撃",
+      "keyword": "ましかくフォト",
       "list": "ranking",
       "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "亡命キューバ人",
+      "keyword": "ディレイビューイング",
       "list": "ranking",
       "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "宇多田ヒカル",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
+      "previous_position": 15,
+      "position_delta": 7,
       "status": "continuing"
     },
     {
       "keyword": "45万人",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 9,
-      "position_delta": -1,
+      "position": 9,
+      "previous_position": 10,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "〇〇を食べたい!",
+      "keyword": "木下里都",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 20,
-      "position_delta": 9,
-      "status": "continuing"
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "田中颯大",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 10,
-      "position_delta": -2,
+      "position": 11,
+      "previous_position": 12,
+      "position_delta": 1,
       "status": "continuing"
+    },
+    {
+      "keyword": "アメリカによるキューバ攻撃",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 7,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "亡命キューバ人",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 8,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "Golden SixTONES",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "天皇制解体",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 14,
-      "position_delta": 1,
+      "position": 15,
+      "previous_position": 13,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "マクロン大統領",
       "list": "ranking",
-      "position": 14,
-      "previous_position": 11,
-      "position_delta": -3,
+      "position": 16,
+      "previous_position": 14,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "ディレイビューイング",
+      "keyword": "佳子さま",
       "list": "ranking",
-      "position": 15,
+      "position": 17,
+      "previous_position": 17,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "昭和50年代",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 18,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "コミケ一日目",
+      "list": "ranking",
+      "position": 19,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -129,45 +161,13 @@
     {
       "keyword": "キューバが悪い",
       "list": "ranking",
-      "position": 16,
-      "previous_position": 13,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "佳子さま",
-      "list": "ranking",
-      "position": 17,
+      "position": 20,
       "previous_position": 16,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "昭和50年代",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "都区内パス",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": 15,
       "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "Greetingうちわ",
-      "list": "ranking",
-      "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ディレイビューイング",
+      "keyword": "木下里都",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,43 +175,27 @@
       "status": "new"
     },
     {
-      "keyword": "Greetingうちわ",
+      "keyword": "ディレイビューイング",
       "list": "rising",
       "position": 2,
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ましかくフォト",
+      "list": "rising",
+      "position": 3,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "〇〇を食べたい!",
-      "list": "rising",
-      "position": 3,
-      "previous_position": 1,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
       "keyword": "食品値上げ",
       "list": "rising",
       "position": 4,
-      "previous_position": 2,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "亡命キューバ人",
-      "list": "rising",
-      "position": 5,
-      "previous_position": 3,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "田中颯大",
-      "list": "rising",
-      "position": 6,
       "previous_position": 4,
-      "position_delta": -2,
+      "position_delta": 0,
       "status": "continuing"
     }
   ]
