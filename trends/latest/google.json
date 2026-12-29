@@ -2,24 +2,84 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T05:55:10Z",
-  "previous_observed_at": "2026-12-29T05:43:01Z",
+  "observed_at": "2026-12-29T06:22:05Z",
+  "previous_observed_at": "2026-12-29T05:55:10Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "富山第一サッカー",
+      "keyword": "亀田温心",
       "list": "feed",
       "position": 1,
       "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
+      "published_at_raw": "Mon, 28 Dec 2026 22:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "フェニックス・サンズ 対 ゴールデンステート・ウォリアーズ",
+      "keyword": "森口澄士",
       "list": "feed",
       "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 22:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "河合 郁人",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "5000+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "星稜高校サッカー",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "須田 亜香里",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "日刊建設工業新聞",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "岩田絵里奈",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "江東恒",
+      "list": "feed",
+      "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
       "previous_position": null,
@@ -29,82 +89,22 @@
     {
       "keyword": "茨木市駅",
       "list": "feed",
-      "position": 3,
+      "position": 9,
       "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
+      "previous_position": 3,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "stars",
+      "list": "feed",
+      "position": 10,
+      "approx_traffic": "100+",
       "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
-    },
-    {
-      "keyword": "vivant 興行収入 今日",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "千葉市 事故",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:30:00 -0800",
-      "previous_position": 2,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "和田アキ子",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "10000+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:30:00 -0800",
-      "previous_position": 1,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "投資ファンド",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:30:00 -0800",
-      "previous_position": 3,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "帝京高校 サッカー",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:20:00 -0800",
-      "previous_position": 4,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "糸井嘉男",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:20:00 -0800",
-      "previous_position": 5,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "桂川 有人 小 祝 さくら",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:10:00 -0800",
-      "previous_position": 6,
-      "position_delta": -4,
-      "status": "continuing"
     }
   ]
 }
