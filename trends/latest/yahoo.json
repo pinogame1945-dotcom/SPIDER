@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T18:54:17Z",
-  "previous_observed_at": "2026-12-29T18:40:06Z",
-  "topic_count": 29,
+  "observed_at": "2026-12-29T19:11:42Z",
+  "previous_observed_at": "2026-12-29T18:54:17Z",
+  "topic_count": 30,
   "topics": [
     {
       "keyword": "不正侵入",
@@ -18,28 +18,28 @@
       "keyword": "アイドル楽曲大賞",
       "list": "ranking",
       "position": 2,
-      "previous_position": 3,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "エルフの森",
-      "list": "ranking",
-      "position": 3,
       "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "夜の音",
-      "list": "ranking",
-      "position": 4,
-      "previous_position": 4,
       "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "自分を愛して",
+      "keyword": "第68回 輝く!日本レコード大賞",
+      "list": "ranking",
+      "position": 3,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "エルフの森",
+      "list": "ranking",
+      "position": 4,
+      "previous_position": 3,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ドレイモンド",
       "list": "ranking",
       "position": 5,
       "previous_position": null,
@@ -50,92 +50,92 @@
       "keyword": "The Survivalists",
       "list": "ranking",
       "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ロシア クマ",
-      "list": "ranking",
-      "position": 7,
       "previous_position": 6,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "小林製薬",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 5,
-      "position_delta": -3,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "たこ飯",
       "list": "ranking",
-      "position": 9,
+      "position": 7,
       "previous_position": 9,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "住んでみたら",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 8,
-      "position_delta": -2,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "ふたりに夢中型",
       "list": "ranking",
-      "position": 11,
+      "position": 8,
       "previous_position": 11,
-      "position_delta": 0,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "女テニ",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 13,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "狐風磨",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 10,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "サカナクション山口一郎のオールナイトニッポン",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 20,
-      "position_delta": 6,
+      "position": 9,
+      "previous_position": 12,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "よいゆめ",
       "list": "ranking",
-      "position": 15,
-      "previous_position": 16,
-      "position_delta": 1,
+      "position": 10,
+      "previous_position": 15,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
-      "keyword": "バナンザ",
+      "keyword": "出張HYPE",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 19,
+      "position_delta": 8,
+      "status": "continuing"
+    },
+    {
+      "keyword": "松田好花さん",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "自分を愛して",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 5,
+      "position_delta": -8,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ロシア クマ",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 7,
+      "position_delta": -7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "全配役",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 20,
+      "position_delta": 5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "魚豊",
       "list": "ranking",
       "position": 16,
-      "previous_position": 19,
-      "position_delta": 3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "湯ノ原幕府",
+      "keyword": "いつかのメリークリスマス",
       "list": "ranking",
       "position": 17,
       "previous_position": null,
@@ -143,39 +143,39 @@
       "status": "new"
     },
     {
-      "keyword": "ふわふわメェメェ",
+      "keyword": "住んでみたら",
       "list": "ranking",
       "position": 18,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "出張HYPE",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": 12,
-      "position_delta": -7,
+      "previous_position": 10,
+      "position_delta": -8,
       "status": "continuing"
     },
     {
-      "keyword": "全配役",
+      "keyword": "ヨギボー",
       "list": "ranking",
-      "position": 20,
+      "position": 19,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "ふわふわメェメェ",
+      "list": "ranking",
+      "position": 20,
+      "previous_position": 18,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "自分を愛して",
       "list": "rising",
       "position": 1,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "The Survivalists",
+      "keyword": "ヨギボー",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "全配役",
+      "keyword": "第68回 輝く!日本レコード大賞",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,15 +191,15 @@
       "status": "new"
     },
     {
-      "keyword": "湯ノ原幕府",
+      "keyword": "ふわふわメェメェ",
       "list": "rising",
       "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": 1,
+      "status": "continuing"
     },
     {
-      "keyword": "ふわふわメェメェ",
+      "keyword": "ドレイモンド",
       "list": "rising",
       "position": 5,
       "previous_position": null,
@@ -207,36 +207,44 @@
       "status": "new"
     },
     {
-      "keyword": "出張HYPE",
+      "keyword": "全配役",
       "list": "rising",
       "position": 6,
-      "previous_position": 2,
-      "position_delta": -4,
+      "previous_position": 3,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "サカナクション山口一郎のオールナイトニッポン",
+      "keyword": "The Survivalists",
       "list": "rising",
       "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
+      "previous_position": 2,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
-      "keyword": "女テニ",
+      "keyword": "いつかのメリークリスマス",
       "list": "rising",
       "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "出張HYPE",
+      "list": "rising",
+      "position": 9,
+      "previous_position": 6,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "たこ飯",
+      "keyword": "松田好花さん",
       "list": "rising",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
-      "status": "continuing"
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
