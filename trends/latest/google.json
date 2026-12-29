@@ -2,16 +2,96 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T12:18:27Z",
-  "previous_observed_at": "2026-12-29T11:54:12Z",
+  "observed_at": "2026-12-29T12:32:47Z",
+  "previous_observed_at": "2026-12-29T12:18:27Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "高市早苗",
+      "keyword": "柳楽優弥",
       "list": "feed",
       "position": 1,
+      "approx_traffic": "500+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ジョブチューンコンビニスイーツ",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "遠藤エミ",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ワタミ",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "100+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "安藤優子",
+      "list": "feed",
+      "position": 5,
       "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "published_at_raw": "Tue, 29 Dec 2026 04:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "東京都知事",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ミニロト 当選番号",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "500+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "綾瀬はるか ジェシー",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "安倍なつみ",
+      "list": "feed",
+      "position": 9,
+      "approx_traffic": "100+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -19,89 +99,9 @@
     {
       "keyword": "綾瀬はるか",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "500+",
-      "published_at_raw": "Tue, 29 Dec 2026 04:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ニュースステーション",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 04:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "スヌーピー",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ヒロミ",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "気象庁 天気予報",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "安倍晋三",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "カウコン 2026",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "100+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "やす子",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "500+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:40:00 -0800",
-      "previous_position": 1,
-      "position_delta": -8,
-      "status": "continuing"
-    },
-    {
-      "keyword": "石川祐希",
-      "list": "feed",
       "position": 10,
-      "approx_traffic": "500+",
-      "published_at_raw": "Tue, 29 Dec 2026 03:40:00 -0800",
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 04:00:00 -0800",
       "previous_position": 2,
       "position_delta": -8,
       "status": "continuing"
