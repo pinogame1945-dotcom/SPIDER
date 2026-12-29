@@ -2,15 +2,45 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T05:43:01Z",
-  "previous_observed_at": "2026-12-29T05:22:15Z",
+  "observed_at": "2026-12-29T05:55:10Z",
+  "previous_observed_at": "2026-12-29T05:43:01Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "和田アキ子",
+      "keyword": "富山第一サッカー",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "10000+",
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "フェニックス・サンズ 対 ゴールデンステート・ウォリアーズ",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "茨木市駅",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "vivant 興行収入 今日",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "5000+",
       "published_at_raw": "Mon, 28 Dec 2026 21:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
@@ -19,91 +49,61 @@
     {
       "keyword": "千葉市 事故",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "200+",
+      "position": 5,
+      "approx_traffic": "500+",
       "published_at_raw": "Mon, 28 Dec 2026 21:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "和田アキ子",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "10000+",
+      "published_at_raw": "Mon, 28 Dec 2026 21:30:00 -0800",
+      "previous_position": 1,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
       "keyword": "投資ファンド",
       "list": "feed",
-      "position": 3,
+      "position": 7,
       "approx_traffic": "100+",
       "published_at_raw": "Mon, 28 Dec 2026 21:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "帝京高校 サッカー",
       "list": "feed",
-      "position": 4,
+      "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 21:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "糸井嘉男",
       "list": "feed",
-      "position": 5,
+      "position": 9,
       "approx_traffic": "200+",
       "published_at_raw": "Mon, 28 Dec 2026 21:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "桂川 有人 小 祝 さくら",
       "list": "feed",
-      "position": 6,
+      "position": 10,
       "approx_traffic": "2000+",
       "published_at_raw": "Mon, 28 Dec 2026 21:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "飯塚高校サッカー",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:10:00 -0800",
-      "previous_position": 1,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "山梨学院",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:10:00 -0800",
-      "previous_position": 2,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "河村勇輝",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:10:00 -0800",
-      "previous_position": 3,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "vivant 映画",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Mon, 28 Dec 2026 21:00:00 -0800",
-      "previous_position": 4,
-      "position_delta": -6,
+      "previous_position": 6,
+      "position_delta": -4,
       "status": "continuing"
     }
   ]
