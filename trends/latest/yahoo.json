@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T11:54:14Z",
-  "previous_observed_at": "2026-12-29T11:38:51Z",
-  "topic_count": 26,
+  "observed_at": "2026-12-29T12:18:28Z",
+  "previous_observed_at": "2026-12-29T11:54:14Z",
+  "topic_count": 29,
   "topics": [
     {
       "keyword": "セルフラブ",
@@ -15,15 +15,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "神殺しの武人の華麗",
+      "keyword": "ハモリ我慢大賞",
       "list": "ranking",
       "position": 2,
-      "previous_position": 4,
-      "position_delta": 2,
+      "previous_position": 3,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "ハモリ我慢大賞",
+      "keyword": "ナンチー",
       "list": "ranking",
       "position": 3,
       "previous_position": null,
@@ -31,31 +31,31 @@
       "status": "new"
     },
     {
-      "keyword": "100曲",
+      "keyword": "JUMP",
       "list": "ranking",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
+      "previous_position": 8,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
-      "keyword": "生活監視員",
+      "keyword": "神殺しの武人の華麗",
       "list": "ranking",
       "position": 5,
-      "previous_position": 3,
-      "position_delta": -2,
+      "previous_position": 2,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "きゅんTiger",
+      "keyword": "エンドゲーム",
       "list": "ranking",
       "position": 6,
-      "previous_position": 2,
-      "position_delta": -4,
+      "previous_position": 12,
+      "position_delta": 6,
       "status": "continuing"
     },
     {
-      "keyword": "安済知佳",
+      "keyword": "環いろは",
       "list": "ranking",
       "position": 7,
       "previous_position": null,
@@ -63,79 +63,79 @@
       "status": "new"
     },
     {
-      "keyword": "JUMP",
+      "keyword": "生活監視員",
       "list": "ranking",
       "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "突然の訃報",
       "list": "ranking",
       "position": 9,
-      "previous_position": 6,
-      "position_delta": -3,
+      "previous_position": 9,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "石見舞菜香",
+      "keyword": "100曲",
       "list": "ranking",
       "position": 10,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "リムスレーア",
       "list": "ranking",
       "position": 11,
-      "previous_position": 7,
-      "position_delta": -4,
+      "previous_position": 11,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "エンドゲーム",
+      "keyword": "ミルクスタンド",
       "list": "ranking",
       "position": 12,
-      "previous_position": 8,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "グランシュヴァリエ",
+      "keyword": "アメリカのケツ",
       "list": "ranking",
       "position": 13,
-      "previous_position": 11,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "Ben10",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "着信音",
       "list": "ranking",
-      "position": 14,
-      "previous_position": 15,
-      "position_delta": 1,
+      "position": 15,
+      "previous_position": 14,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "小松菜奈",
+      "keyword": "きゅんTiger",
       "list": "ranking",
-      "position": 15,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 16,
+      "previous_position": 6,
+      "position_delta": -10,
+      "status": "continuing"
     },
     {
       "keyword": "2000万回",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "今夜は5人で占います",
       "list": "ranking",
       "position": 17,
       "previous_position": 16,
@@ -143,39 +143,39 @@
       "status": "continuing"
     },
     {
-      "keyword": "N社",
+      "keyword": "グランシュヴァリエ",
       "list": "ranking",
       "position": 18,
-      "previous_position": 12,
-      "position_delta": -6,
+      "previous_position": 13,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
-      "keyword": "ブルアカらじお",
+      "keyword": "ハイルヒドラ",
       "list": "ranking",
       "position": 19,
-      "previous_position": 18,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "Kee Rooz",
-      "list": "ranking",
-      "position": 20,
-      "previous_position": 19,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "安済知佳",
-      "list": "rising",
-      "position": 1,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
+      "keyword": "今夜は5人で占います",
+      "list": "ranking",
+      "position": 20,
+      "previous_position": 17,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
       "keyword": "JUMP",
+      "list": "rising",
+      "position": 1,
+      "previous_position": 2,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "エンドゲーム",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "石見舞菜香",
+      "keyword": "ミルクスタンド",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,7 +191,7 @@
       "status": "new"
     },
     {
-      "keyword": "2000万回",
+      "keyword": "ナンチー",
       "list": "rising",
       "position": 4,
       "previous_position": null,
@@ -199,7 +199,7 @@
       "status": "new"
     },
     {
-      "keyword": "ハモリ我慢大賞",
+      "keyword": "環いろは",
       "list": "rising",
       "position": 5,
       "previous_position": null,
@@ -207,11 +207,35 @@
       "status": "new"
     },
     {
-      "keyword": "ブルアカらじお",
+      "keyword": "アメリカのケツ",
       "list": "rising",
       "position": 6,
-      "previous_position": 2,
-      "position_delta": -4,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ハイルヒドラ",
+      "list": "rising",
+      "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ハモリ我慢大賞",
+      "list": "rising",
+      "position": 8,
+      "previous_position": 5,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "2000万回",
+      "list": "rising",
+      "position": 9,
+      "previous_position": 4,
+      "position_delta": -5,
       "status": "continuing"
     }
   ]
