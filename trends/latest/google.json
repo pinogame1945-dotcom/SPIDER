@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T02:29:19Z",
-  "previous_observed_at": "2026-12-29T01:59:05Z",
+  "observed_at": "2026-12-29T02:52:41Z",
+  "previous_observed_at": "2026-12-29T02:29:19Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "宮崎友花",
+      "keyword": "堺雅人",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 18:20:00 -0800",
+      "approx_traffic": "2000+",
+      "published_at_raw": "Mon, 28 Dec 2026 18:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "安住 紳一郎",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 18:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "阪急 人身事故",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 18:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "石橋静河",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 18:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "教員",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "500+",
+      "published_at_raw": "Mon, 28 Dec 2026 18:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "陸上 自衛隊",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
+      "published_at_raw": "Mon, 28 Dec 2026 18:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "宮崎友花",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Mon, 28 Dec 2026 18:20:00 -0800",
+      "previous_position": 1,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "全日本少年サッカー大会 2026",
       "list": "feed",
-      "position": 2,
+      "position": 8,
       "approx_traffic": "100+",
       "published_at_raw": "Mon, 28 Dec 2026 18:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "藤川球児",
       "list": "feed",
-      "position": 3,
+      "position": 9,
       "approx_traffic": "100+",
       "published_at_raw": "Mon, 28 Dec 2026 18:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "浜名湖競艇",
       "list": "feed",
-      "position": 4,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 18:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "マリンライナー",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 18:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "津田沼 人身事故",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Mon, 28 Dec 2026 18:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "住田将",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 18:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "特殊詐欺",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Mon, 28 Dec 2026 18:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "デジタル庁",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "500+",
-      "published_at_raw": "Mon, 28 Dec 2026 18:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "四千頭身 後藤",
-      "list": "feed",
       "position": 10,
       "approx_traffic": "100+",
-      "published_at_raw": "Mon, 28 Dec 2026 18:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "published_at_raw": "Mon, 28 Dec 2026 18:20:00 -0800",
+      "previous_position": 4,
+      "position_delta": -6,
+      "status": "continuing"
     }
   ]
 }
