@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T09:26:23Z",
-  "previous_observed_at": "2026-12-29T09:14:58Z",
+  "observed_at": "2026-12-29T09:39:27Z",
+  "previous_observed_at": "2026-12-29T09:26:23Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "平愛梨",
+      "keyword": "出川哲朗",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 01:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": 1,
-      "status": "continuing"
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 01:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "黒柳徹子",
+      "keyword": "福井県知事",
       "list": "feed",
       "position": 2,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 01:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": -1,
-      "status": "continuing"
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 01:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "山下美夢有",
+      "keyword": "芦田愛菜",
       "list": "feed",
       "position": 3,
-      "approx_traffic": "100+",
-      "published_at_raw": "Tue, 29 Dec 2026 01:00:00 -0800",
-      "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
+      "approx_traffic": "10000+",
+      "published_at_raw": "Tue, 29 Dec 2026 01:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "水島藤一郎",
+      "keyword": "紅白歌合戦 2026",
       "list": "feed",
       "position": 4,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 00:50:00 -0800",
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 01:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "スパー リング",
+      "keyword": "ana",
       "list": "feed",
       "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 00:50:00 -0800",
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 01:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "紅白司会",
+      "keyword": "県民スター栄誉賞",
       "list": "feed",
       "position": 6,
-      "approx_traffic": "500+",
-      "published_at_raw": "Tue, 29 Dec 2026 00:40:00 -0800",
-      "previous_position": 6,
-      "position_delta": 0,
-      "status": "continuing"
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 01:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "女子サッカー",
+      "keyword": "錦織圭",
       "list": "feed",
       "position": 7,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 00:40:00 -0800",
-      "previous_position": 7,
-      "position_delta": 0,
-      "status": "continuing"
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 01:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ラヴ上等",
+      "keyword": "小松菜奈",
       "list": "feed",
       "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 00:40:00 -0800",
-      "previous_position": 8,
-      "position_delta": 0,
-      "status": "continuing"
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 01:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "岩村明憲",
+      "keyword": "k1 配信",
       "list": "feed",
       "position": 9,
       "approx_traffic": "100+",
-      "published_at_raw": "Tue, 29 Dec 2026 00:40:00 -0800",
-      "previous_position": 9,
-      "position_delta": 0,
-      "status": "continuing"
+      "published_at_raw": "Tue, 29 Dec 2026 01:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "田中みな実",
+      "keyword": "平愛梨",
       "list": "feed",
       "position": 10,
       "approx_traffic": "5000+",
-      "published_at_raw": "Tue, 29 Dec 2026 00:30:00 -0800",
-      "previous_position": 10,
-      "position_delta": 0,
+      "published_at_raw": "Tue, 29 Dec 2026 01:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -9,
       "status": "continuing"
     }
   ]
