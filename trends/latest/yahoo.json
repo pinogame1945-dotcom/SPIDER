@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-29T15:39:38Z",
-  "previous_observed_at": "2026-12-29T15:25:21Z",
+  "observed_at": "2026-12-29T15:53:57Z",
+  "previous_observed_at": "2026-12-29T15:39:38Z",
   "topic_count": 29,
   "topics": [
     {
@@ -15,103 +15,103 @@
       "status": "continuing"
     },
     {
-      "keyword": "蒼白の終焉",
-      "list": "ranking",
-      "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
       "keyword": "アベンジャーズアッセンブル",
       "list": "ranking",
-      "position": 3,
+      "position": 2,
       "previous_position": 3,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "紅白スペシャル",
       "list": "ranking",
-      "position": 4,
+      "position": 3,
       "previous_position": 4,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "シクスト",
       "list": "ranking",
-      "position": 5,
+      "position": 4,
       "previous_position": 5,
-      "position_delta": 0,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "イカスミ",
+      "list": "ranking",
+      "position": 5,
+      "previous_position": 9,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
       "keyword": "ニュースステーションという時代",
       "list": "ranking",
       "position": 6,
-      "previous_position": 7,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ハコネーゼ",
-      "list": "ranking",
-      "position": 7,
       "previous_position": 6,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "最後のメンバー",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 11,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "イカスミ",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 10,
-      "position_delta": 1,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "国民を戦争に向かってミスリード",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 16,
-      "position_delta": 6,
+      "position": 7,
+      "previous_position": 10,
+      "position_delta": 3,
       "status": "continuing"
+    },
+    {
+      "keyword": "ハコネーゼ",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 7,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "蒼白の終焉",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 2,
+      "position_delta": -7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "小林製薬",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "目が合い",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "チキンライス",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 9,
-      "position_delta": -2,
+      "position": 12,
+      "previous_position": 11,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "さくみみ",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 17,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ミルクスタンド",
-      "list": "ranking",
       "position": 13,
-      "previous_position": 2,
-      "position_delta": -11,
+      "previous_position": 12,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "ピザーラ",
+      "keyword": "小峠英二のなんて美だ",
       "list": "ranking",
       "position": 14,
       "previous_position": null,
@@ -119,31 +119,31 @@
       "status": "new"
     },
     {
-      "keyword": "小瀧望",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": 20,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ジェッタシー",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 15,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
       "keyword": "アイアンマンだ",
       "list": "ranking",
-      "position": 17,
-      "previous_position": 18,
-      "position_delta": 1,
+      "position": 15,
+      "previous_position": 17,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "マグロカツ丼",
+      "keyword": "ピザーラ",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 14,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "しぶんぎ座流星群",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": 20,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "正解は一年後",
       "list": "ranking",
       "position": 18,
       "previous_position": null,
@@ -151,15 +151,15 @@
       "status": "new"
     },
     {
-      "keyword": "いろはの恋は時代をかける",
+      "keyword": "小瀧望",
       "list": "ranking",
       "position": 19,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 15,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
-      "keyword": "しぶんぎ座流星群",
+      "keyword": "おぎやはぎ",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "蒼白の終焉",
+      "keyword": "目が合い",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,39 +175,39 @@
       "status": "new"
     },
     {
-      "keyword": "紅白スペシャル",
+      "keyword": "小峠英二のなんて美だ",
       "list": "rising",
       "position": 2,
-      "previous_position": 1,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "シクスト",
+      "keyword": "蒼白の終焉",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
+      "previous_position": 1,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "イカスミ",
+      "keyword": "小林製薬",
       "list": "rising",
       "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "国民を戦争に向かってミスリード",
+      "keyword": "おぎやはぎ",
       "list": "rising",
       "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "しぶんぎ座流星群",
+      "keyword": "正解は一年後",
       "list": "rising",
       "position": 6,
       "previous_position": null,
@@ -215,28 +215,28 @@
       "status": "new"
     },
     {
-      "keyword": "いろはの恋は時代をかける",
+      "keyword": "しぶんぎ座流星群",
       "list": "rising",
       "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 6,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "国民を戦争に向かってミスリード",
+      "list": "rising",
+      "position": 8,
+      "previous_position": 5,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "ピザーラ",
       "list": "rising",
-      "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "小瀧望",
-      "list": "rising",
       "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 8,
+      "position_delta": -1,
+      "status": "continuing"
     }
   ]
 }
