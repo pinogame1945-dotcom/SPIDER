@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T16:54:50Z",
-  "previous_observed_at": "2026-12-30T16:39:00Z",
+  "observed_at": "2026-12-30T17:11:46Z",
+  "previous_observed_at": "2026-12-30T16:54:50Z",
   "topic_count": 10,
   "topics": [
     {
@@ -12,9 +12,9 @@
       "position": 1,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 08:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "ヴィニシウス",
@@ -22,9 +22,9 @@
       "position": 2,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 08:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "堂林翔太",
@@ -32,8 +32,8 @@
       "position": 3,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 08:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": -2,
+      "previous_position": 3,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -42,8 +42,8 @@
       "position": 4,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 07:50:00 -0800",
-      "previous_position": 2,
-      "position_delta": -2,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -52,9 +52,9 @@
       "position": 5,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 07:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "カウントダウンライブ",
@@ -62,18 +62,18 @@
       "position": 6,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 07:40:00 -0800",
-      "previous_position": 3,
-      "position_delta": -3,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "跨年夜",
       "list": "feed",
       "position": 7,
-      "approx_traffic": "500+",
+      "approx_traffic": "1000+",
       "published_at_raw": "Wed, 30 Dec 2026 07:30:00 -0800",
-      "previous_position": 4,
-      "position_delta": -3,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -82,8 +82,8 @@
       "position": 8,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 07:30:00 -0800",
-      "previous_position": 5,
-      "position_delta": -3,
+      "previous_position": 8,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -92,19 +92,19 @@
       "position": 9,
       "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 07:20:00 -0800",
-      "previous_position": 6,
-      "position_delta": -3,
+      "previous_position": 9,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "田村淳",
+      "keyword": "坂本勇人",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "200+",
+      "approx_traffic": "1000+",
       "published_at_raw": "Wed, 30 Dec 2026 07:20:00 -0800",
-      "previous_position": 8,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
