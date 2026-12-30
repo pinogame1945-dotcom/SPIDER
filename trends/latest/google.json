@@ -2,35 +2,65 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T15:13:09Z",
-  "previous_observed_at": "2026-12-30T14:54:29Z",
+  "observed_at": "2026-12-30T15:25:49Z",
+  "previous_observed_at": "2026-12-30T15:13:09Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "tbs",
+      "keyword": "サカナクション",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "10000+",
-      "published_at_raw": "Wed, 30 Dec 2026 07:00:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 07:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "長谷川あかり",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Wed, 30 Dec 2026 07:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "tbs",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "10000+",
+      "published_at_raw": "Wed, 30 Dec 2026 07:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "長澤まさみ 結婚",
       "list": "feed",
-      "position": 2,
+      "position": 4,
       "approx_traffic": "5000+",
       "published_at_raw": "Wed, 30 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "山口一郎",
       "list": "feed",
-      "position": 3,
-      "approx_traffic": "1000+",
+      "position": 5,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Wed, 30 Dec 2026 07:00:00 -0800",
+      "previous_position": 3,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "tbs 正解は1年後",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 07:00:00 -0800",
       "previous_position": null,
       "position_delta": null,
@@ -39,71 +69,41 @@
     {
       "keyword": "板東英二",
       "list": "feed",
-      "position": 4,
+      "position": 7,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "ジャンポケ斉藤",
       "list": "feed",
-      "position": 5,
+      "position": 8,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "年末ジャンボ 発表 何時",
       "list": "feed",
-      "position": 6,
+      "position": 9,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "abema ライジン",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 06:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 6,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "森崎ウィン",
       "list": "feed",
-      "position": 8,
+      "position": 10,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 06:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "フワちゃん",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Wed, 30 Dec 2026 06:40:00 -0800",
-      "previous_position": 1,
-      "position_delta": -8,
-      "status": "continuing"
-    },
-    {
-      "keyword": "爆発",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 06:30:00 -0800",
-      "previous_position": 2,
-      "position_delta": -8,
+      "previous_position": 8,
+      "position_delta": -2,
       "status": "continuing"
     }
   ]
