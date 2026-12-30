@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T10:13:35Z",
-  "previous_observed_at": "2026-12-30T09:54:26Z",
+  "observed_at": "2026-12-30T10:25:22Z",
+  "previous_observed_at": "2026-12-30T10:13:35Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "さんまのまんま",
+      "keyword": "レコード大賞 新人賞ノミネート",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Wed, 30 Dec 2026 02:00:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 02:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "カカロニ栗谷",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 02:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "流行語大賞",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 02:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "東国原 英夫",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 02:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "さんまのまんま",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Wed, 30 Dec 2026 02:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "投資家",
       "list": "feed",
-      "position": 2,
+      "position": 6,
       "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 02:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "髙橋尚成",
       "list": "feed",
-      "position": 3,
+      "position": 7,
       "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 02:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "フリーレン",
       "list": "feed",
-      "position": 4,
+      "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 02:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "イ ミンジョン",
       "list": "feed",
-      "position": 5,
+      "position": 9,
       "approx_traffic": "500+",
       "published_at_raw": "Wed, 30 Dec 2026 02:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "明石家さんま",
       "list": "feed",
-      "position": 6,
+      "position": 10,
       "approx_traffic": "5000+",
       "published_at_raw": "Wed, 30 Dec 2026 01:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "中村倫也 水卜麻美",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 01:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "レコ大 ミルク",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 01:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ばんえい競馬",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 01:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "三山ひろし",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Wed, 30 Dec 2026 01:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 6,
+      "position_delta": -4,
+      "status": "continuing"
     }
   ]
 }

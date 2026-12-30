@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T10:13:37Z",
-  "previous_observed_at": "2026-12-30T09:54:28Z",
-  "topic_count": 26,
+  "observed_at": "2026-12-30T10:25:23Z",
+  "previous_observed_at": "2026-12-30T10:13:37Z",
+  "topic_count": 28,
   "topics": [
     {
       "keyword": "最優秀新人賞",
@@ -18,36 +18,36 @@
       "keyword": "最後のパフォーマンス",
       "list": "ranking",
       "position": 2,
-      "previous_position": 3,
+      "previous_position": 2,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "無期限休業",
+      "list": "ranking",
+      "position": 3,
+      "previous_position": 4,
       "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "嬉しいお知らせが",
+      "keyword": "愛くださいませ",
       "list": "ranking",
-      "position": 3,
+      "position": 4,
+      "previous_position": 8,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "えみりちゃん",
+      "list": "ranking",
+      "position": 5,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "無期限休業",
-      "list": "ranking",
-      "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "夜明けと蛍",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "meiyo",
+      "keyword": "天童よしみ",
       "list": "ranking",
       "position": 6,
       "previous_position": 7,
@@ -55,7 +55,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "天童よしみ",
+      "keyword": "濃厚ショコラロール",
       "list": "ranking",
       "position": 7,
       "previous_position": 9,
@@ -63,63 +63,63 @@
       "status": "continuing"
     },
     {
-      "keyword": "愛くださいませ",
+      "keyword": "meiyo",
       "list": "ranking",
       "position": 8,
-      "previous_position": 8,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "濃厚ショコラロール",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "政策動画",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 5,
-      "position_delta": -5,
+      "previous_position": 6,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "本人映像",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 10,
-      "position_delta": -1,
+      "position": 9,
+      "previous_position": 11,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "休憩警察",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 17,
-      "position_delta": 5,
+      "position": 10,
+      "previous_position": 12,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "Rou&Sho",
+      "keyword": "高木美帆さん",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 6,
-      "position_delta": -7,
-      "status": "continuing"
+      "position": 11,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "オーストラリア国籍",
       "list": "ranking",
-      "position": 14,
+      "position": 12,
       "previous_position": 14,
-      "position_delta": 0,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "日本取引所グループ",
+      "keyword": "吉田拓郎",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "森本茉莉",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "優秀作品賞",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -135,19 +135,19 @@
       "status": "continuing"
     },
     {
-      "keyword": "白石蔵王駅",
+      "keyword": "政策動画",
       "list": "ranking",
       "position": 17,
-      "previous_position": 15,
-      "position_delta": -2,
+      "previous_position": 10,
+      "position_delta": -7,
       "status": "continuing"
     },
     {
-      "keyword": "モモンウールー",
+      "keyword": "嬉しいお知らせが",
       "list": "ranking",
       "position": 18,
-      "previous_position": 11,
-      "position_delta": -7,
+      "previous_position": 3,
+      "position_delta": -15,
       "status": "continuing"
     },
     {
@@ -159,15 +159,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "ガチ夢中!",
+      "keyword": "白石蔵王駅",
       "list": "ranking",
       "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 17,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
-      "keyword": "嬉しいお知らせが",
+      "keyword": "えみりちゃん",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "濃厚ショコラロール",
+      "keyword": "高木美帆さん",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "日本取引所グループ",
+      "keyword": "優秀作品賞",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,27 +191,43 @@
       "status": "new"
     },
     {
-      "keyword": "最後のパフォーマンス",
+      "keyword": "濃厚ショコラロール",
       "list": "rising",
       "position": 4,
-      "previous_position": 1,
-      "position_delta": -3,
+      "previous_position": 2,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "櫻ちゃん",
+      "keyword": "嬉しいお知らせが",
       "list": "rising",
       "position": 5,
-      "previous_position": 3,
-      "position_delta": -2,
+      "previous_position": 1,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "愛くださいませ",
+      "keyword": "吉田拓郎",
       "list": "rising",
       "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "森本茉莉",
+      "list": "rising",
+      "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "最後のパフォーマンス",
+      "list": "rising",
+      "position": 8,
       "previous_position": 4,
-      "position_delta": -2,
+      "position_delta": -4,
       "status": "continuing"
     }
   ]
