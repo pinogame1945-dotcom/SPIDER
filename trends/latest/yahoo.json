@@ -2,76 +2,76 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T09:26:28Z",
-  "previous_observed_at": "2026-12-30T09:14:53Z",
+  "observed_at": "2026-12-30T09:38:53Z",
+  "previous_observed_at": "2026-12-30T09:26:28Z",
   "topic_count": 30,
   "topics": [
     {
       "keyword": "最優秀新人賞",
       "list": "ranking",
       "position": 1,
-      "previous_position": 2,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "さあリエネルの授賞式はじまるよ",
-      "list": "ranking",
-      "position": 2,
       "previous_position": 1,
-      "position_delta": -1,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "夜明けと蛍",
       "list": "ranking",
-      "position": 3,
+      "position": 2,
       "previous_position": 3,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "Rou&Sho",
       "list": "ranking",
-      "position": 4,
+      "position": 3,
       "previous_position": 4,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "政策動画",
       "list": "ranking",
-      "position": 5,
-      "previous_position": 6,
+      "position": 4,
+      "previous_position": 5,
       "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "無期限休業",
+      "list": "ranking",
+      "position": 5,
+      "previous_position": 7,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "ミルクスタンド 休業",
       "list": "ranking",
       "position": 6,
-      "previous_position": 5,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "無期限休業",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 8,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "堂本光一",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "meiyo",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 9,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "本人映像",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 10,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "APAZZI",
       "list": "ranking",
       "position": 9,
       "previous_position": null,
@@ -79,52 +79,52 @@
       "status": "new"
     },
     {
-      "keyword": "本人映像",
+      "keyword": "天童よしみ",
       "list": "ranking",
       "position": 10,
-      "previous_position": 14,
-      "position_delta": 4,
+      "previous_position": 15,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
-      "keyword": "りえねる",
+      "keyword": "堂本光一",
       "list": "ranking",
       "position": 11,
-      "previous_position": 10,
-      "position_delta": -1,
+      "previous_position": 8,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "モモンウールー",
       "list": "ranking",
       "position": 12,
-      "previous_position": 11,
-      "position_delta": -1,
+      "previous_position": 12,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "白石蔵王駅",
+      "keyword": "りえねる",
       "list": "ranking",
       "position": 13,
-      "previous_position": 9,
-      "position_delta": -4,
+      "previous_position": 11,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "オーストラリア国籍",
       "list": "ranking",
       "position": 14,
-      "previous_position": 17,
-      "position_delta": 3,
+      "previous_position": 14,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "天童よしみ",
+      "keyword": "白石蔵王駅",
       "list": "ranking",
       "position": 15,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 13,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "東北新幹線 東京",
@@ -135,7 +135,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "宮本武蔵",
+      "keyword": "レコード大賞2026",
       "list": "ranking",
       "position": 17,
       "previous_position": 18,
@@ -143,23 +143,23 @@
       "status": "continuing"
     },
     {
-      "keyword": "レコード大賞2026",
+      "keyword": "休憩警察",
       "list": "ranking",
       "position": 18,
-      "previous_position": 20,
-      "position_delta": 2,
+      "previous_position": 19,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "休憩警察",
+      "keyword": "ウィンチケット",
       "list": "ranking",
       "position": 19,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 20,
+      "position_delta": 1,
+      "status": "continuing"
     },
     {
-      "keyword": "ウィンチケット",
+      "keyword": "ブンブラ",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "meiyo",
+      "keyword": "APAZZI",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "オーストラリア国籍",
+      "keyword": "meiyo",
       "list": "rising",
       "position": 2,
       "previous_position": 1,
@@ -183,55 +183,55 @@
       "status": "continuing"
     },
     {
-      "keyword": "最優秀新人賞",
+      "keyword": "ブンブラ",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "りえねる",
-      "list": "rising",
-      "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "休憩警察",
-      "list": "rising",
-      "position": 5,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "さあリエネルの授賞式はじまるよ",
+      "keyword": "オーストラリア国籍",
       "list": "rising",
-      "position": 6,
-      "previous_position": 4,
+      "position": 4,
+      "previous_position": 2,
       "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "天童よしみ",
       "list": "rising",
-      "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 5,
+      "previous_position": 7,
+      "position_delta": 2,
+      "status": "continuing"
     },
     {
-      "keyword": "ウィンチケット",
+      "keyword": "最優秀新人賞",
+      "list": "rising",
+      "position": 6,
+      "previous_position": 3,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "本人映像",
+      "list": "rising",
+      "position": 7,
+      "previous_position": 10,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "りえねる",
       "list": "rising",
       "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
-      "keyword": "無期限休業",
+      "keyword": "休憩警察",
       "list": "rising",
       "position": 9,
       "previous_position": 5,
@@ -239,7 +239,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "本人映像",
+      "keyword": "ウィンチケット",
       "list": "rising",
       "position": 10,
       "previous_position": 8,
