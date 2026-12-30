@@ -2,14 +2,22 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T08:54:20Z",
-  "previous_observed_at": "2026-12-30T08:39:07Z",
-  "topic_count": 27,
+  "observed_at": "2026-12-30T09:14:53Z",
+  "previous_observed_at": "2026-12-30T08:54:20Z",
+  "topic_count": 29,
   "topics": [
     {
       "keyword": "さあリエネルの授賞式はじまるよ",
       "list": "ranking",
       "position": 1,
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "最優秀新人賞",
+      "list": "ranking",
+      "position": 2,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -17,21 +25,13 @@
     {
       "keyword": "夜明けと蛍",
       "list": "ranking",
-      "position": 2,
-      "previous_position": 1,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "Rou&Sho",
-      "list": "ranking",
       "position": 3,
       "previous_position": 2,
       "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "舞珠",
+      "keyword": "Rou&Sho",
       "list": "ranking",
       "position": 4,
       "previous_position": 3,
@@ -39,79 +39,79 @@
       "status": "continuing"
     },
     {
-      "keyword": "堂本光一",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
       "keyword": "ミルクスタンド 休業",
       "list": "ranking",
-      "position": 6,
-      "previous_position": 5,
-      "position_delta": -1,
+      "position": 5,
+      "previous_position": 6,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "政策動画",
       "list": "ranking",
-      "position": 7,
+      "position": 6,
       "previous_position": 7,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "Jam Land",
+      "keyword": "堂本光一",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "無期限休業",
       "list": "ranking",
       "position": 8,
-      "previous_position": 6,
-      "position_delta": -2,
+      "previous_position": 14,
+      "position_delta": 6,
       "status": "continuing"
     },
     {
-      "keyword": "新人賞受賞",
+      "keyword": "白石蔵王駅",
       "list": "ranking",
       "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 12,
+      "position_delta": 3,
+      "status": "continuing"
     },
     {
-      "keyword": "しぐれうい",
+      "keyword": "りえねる",
       "list": "ranking",
       "position": 10,
-      "previous_position": 8,
-      "position_delta": -2,
+      "previous_position": 17,
+      "position_delta": 7,
       "status": "continuing"
     },
     {
       "keyword": "モモンウールー",
       "list": "ranking",
       "position": 11,
-      "previous_position": 10,
-      "position_delta": -1,
+      "previous_position": 11,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "白石蔵王駅",
+      "keyword": "Jam Land",
       "list": "ranking",
       "position": 12,
-      "previous_position": 11,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "自動餅つき機",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 9,
+      "previous_position": 8,
       "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "無期限休業",
+      "keyword": "舞珠",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 4,
+      "position_delta": -9,
+      "status": "continuing"
+    },
+    {
+      "keyword": "本人映像",
       "list": "ranking",
       "position": 14,
       "previous_position": null,
@@ -119,23 +119,23 @@
       "status": "new"
     },
     {
-      "keyword": "ケラモフ",
+      "keyword": "本人だった",
       "list": "ranking",
       "position": 15,
-      "previous_position": 13,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "レコード大賞2026",
-      "list": "ranking",
-      "position": 16,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "りえねる",
+      "keyword": "東北新幹線 東京",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 19,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "オーストラリア国籍",
       "list": "ranking",
       "position": 17,
       "previous_position": null,
@@ -143,31 +143,31 @@
       "status": "new"
     },
     {
-      "keyword": "山川宇衣",
+      "keyword": "宮本武蔵",
       "list": "ranking",
       "position": 18,
-      "previous_position": 14,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ケラモフ",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": 15,
       "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "東北新幹線 東京",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": 19,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "コーヒーの赤ちゃん",
+      "keyword": "レコード大賞2026",
       "list": "ranking",
       "position": 20,
-      "previous_position": 12,
-      "position_delta": -8,
+      "previous_position": 16,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "さあリエネルの授賞式はじまるよ",
+      "keyword": "オーストラリア国籍",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "新人賞受賞",
+      "keyword": "最優秀新人賞",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -186,14 +186,30 @@
       "keyword": "りえねる",
       "list": "rising",
       "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "さあリエネルの授賞式はじまるよ",
+      "list": "rising",
+      "position": 4,
+      "previous_position": 1,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "無期限休業",
       "list": "rising",
-      "position": 4,
+      "position": 5,
+      "previous_position": 4,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "本人だった",
+      "list": "rising",
+      "position": 6,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -201,26 +217,26 @@
     {
       "keyword": "レコード大賞2026",
       "list": "rising",
-      "position": 5,
+      "position": 7,
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "本人映像",
+      "list": "rising",
+      "position": 8,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "白石蔵王駅",
+      "keyword": "宮本武蔵",
       "list": "rising",
-      "position": 6,
-      "previous_position": 3,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "東北新幹線 東京",
-      "list": "rising",
-      "position": 7,
-      "previous_position": 4,
-      "position_delta": -3,
-      "status": "continuing"
+      "position": 9,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
