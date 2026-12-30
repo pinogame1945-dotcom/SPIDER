@@ -2,28 +2,28 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T19:54:30Z",
-  "previous_observed_at": "2026-12-30T19:39:11Z",
+  "observed_at": "2026-12-30T20:14:22Z",
+  "previous_observed_at": "2026-12-30T19:54:30Z",
   "topic_count": 27,
   "topics": [
     {
-      "keyword": "最高のボス",
+      "keyword": "インカピエ",
       "list": "ranking",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "Official Music",
+      "keyword": "最高のボス",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
+      "previous_position": 1,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "ラッシュフォード",
+      "keyword": "エンベウモ",
       "list": "ranking",
       "position": 3,
       "previous_position": null,
@@ -31,103 +31,103 @@
       "status": "new"
     },
     {
-      "keyword": "ボッファミ",
+      "keyword": "エゼンワタ",
       "list": "ranking",
       "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
+      "previous_position": 7,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "SHENRIR",
       "list": "ranking",
       "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "最高のメンバー",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "エゼンワタ",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 12,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ミサイル落下情報",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 13,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "姉さん女房",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 9,
+      "previous_position": 5,
       "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "レミングス",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 8,
-      "position_delta": -2,
+      "position": 6,
+      "previous_position": 10,
+      "position_delta": 4,
       "status": "continuing"
+    },
+    {
+      "keyword": "マグワイア",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "三段天舞",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ミサイル落下情報",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 8,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ボッファミ",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 4,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "最高のメンバー",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 6,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "姉さん女房",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 9,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "エステヴァン",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "野菜エンド",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 15,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "16日間",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 10,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "CR福男",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 14,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "チキ奴",
-      "list": "ranking",
       "position": 14,
-      "previous_position": 18,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "薄肌",
-      "list": "ranking",
-      "position": 15,
       "previous_position": 11,
-      "position_delta": -4,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "内田雄馬",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 16,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ウェルベック",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -135,7 +135,7 @@
       "status": "new"
     },
     {
-      "keyword": "土井さん",
+      "keyword": "ハヴァーツ",
       "list": "ranking",
       "position": 17,
       "previous_position": null,
@@ -146,28 +146,28 @@
       "keyword": "スケリー",
       "list": "ranking",
       "position": 18,
-      "previous_position": 20,
-      "position_delta": 2,
+      "previous_position": 18,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "日本の音楽業界",
       "list": "ranking",
       "position": 19,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "一酸化炭素",
-      "list": "ranking",
-      "position": 20,
       "previous_position": 19,
-      "position_delta": -1,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "ラッシュフォード",
+      "keyword": "チキ奴",
+      "list": "ranking",
+      "position": 20,
+      "previous_position": 14,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ウェルベック",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,52 +175,52 @@
       "status": "new"
     },
     {
-      "keyword": "チキ奴",
+      "keyword": "インカピエ",
       "list": "rising",
       "position": 2,
-      "previous_position": 1,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "エゼンワタ",
+      "keyword": "エンベウモ",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "スケリー",
+      "keyword": "エステヴァン",
       "list": "rising",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "一酸化炭素",
+      "keyword": "マグワイア",
       "list": "rising",
       "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ミサイル落下情報",
+      "keyword": "ハヴァーツ",
       "list": "rising",
       "position": 6,
-      "previous_position": 7,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "Official Music",
+      "keyword": "三段天舞",
       "list": "rising",
       "position": 7,
-      "previous_position": 3,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
