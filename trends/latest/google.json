@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T11:12:14Z",
-  "previous_observed_at": "2026-12-30T10:53:46Z",
+  "observed_at": "2026-12-30T11:25:08Z",
+  "previous_observed_at": "2026-12-30T11:12:14Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "ebidan",
+      "keyword": "竹内涼真",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "10000+",
-      "published_at_raw": "Wed, 30 Dec 2026 03:00:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 03:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "ミルク 佐野勇斗",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 03:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ミリオン",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 03:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "土田晃之",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 03:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "データセクション",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 03:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ebidan",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "10000+",
+      "published_at_raw": "Wed, 30 Dec 2026 03:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
       "keyword": "スターダストプロモーション",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "2000+",
+      "position": 7,
+      "approx_traffic": "5000+",
       "published_at_raw": "Wed, 30 Dec 2026 03:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
       "keyword": "ミルク",
       "list": "feed",
-      "position": 3,
+      "position": 8,
       "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 03:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
       "keyword": "佐野勇斗",
       "list": "feed",
-      "position": 4,
-      "approx_traffic": "1000+",
+      "position": 9,
+      "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 03:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
       "keyword": "モーニング娘",
       "list": "feed",
-      "position": 5,
+      "position": 10,
       "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 02:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "モー娘。",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Wed, 30 Dec 2026 02:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "辻希美",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Wed, 30 Dec 2026 02:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ハロープロジェクト",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "10000+",
-      "published_at_raw": "Wed, 30 Dec 2026 02:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "水卜麻美",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Wed, 30 Dec 2026 02:40:00 -0800",
-      "previous_position": 1,
-      "position_delta": -8,
-      "status": "continuing"
-    },
-    {
-      "keyword": "楽天 株価",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 02:40:00 -0800",
-      "previous_position": 2,
-      "position_delta": -8,
+      "previous_position": 5,
+      "position_delta": -5,
       "status": "continuing"
     }
   ]
