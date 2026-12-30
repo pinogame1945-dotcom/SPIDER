@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T08:29:30Z",
-  "previous_observed_at": "2026-12-30T08:17:37Z",
+  "observed_at": "2026-12-30T08:39:07Z",
+  "previous_observed_at": "2026-12-30T08:29:30Z",
   "topic_count": 25,
   "topics": [
     {
@@ -34,40 +34,40 @@
       "keyword": "堂本光一",
       "list": "ranking",
       "position": 4,
-      "previous_position": 7,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "しぐれうい",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 5,
+      "previous_position": 4,
       "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ミルクスタンド 休業",
       "list": "ranking",
-      "position": 6,
+      "position": 5,
       "previous_position": 6,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "Jam Land",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 4,
-      "position_delta": -3,
+      "position": 6,
+      "previous_position": 7,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "政策動画",
       "list": "ranking",
-      "position": 8,
+      "position": 7,
       "previous_position": 8,
-      "position_delta": 0,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "しぐれうい",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 5,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
@@ -82,49 +82,49 @@
       "keyword": "モモンウールー",
       "list": "ranking",
       "position": 10,
-      "previous_position": 13,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "コーヒーの赤ちゃん",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 11,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ケラモフ",
-      "list": "ranking",
-      "position": 12,
       "previous_position": 10,
-      "position_delta": -2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "白石蔵王駅",
       "list": "ranking",
+      "position": 11,
+      "previous_position": 13,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "コーヒーの赤ちゃん",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 11,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ケラモフ",
+      "list": "ranking",
       "position": 13,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 12,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "山川宇衣",
       "list": "ranking",
       "position": 14,
-      "previous_position": 15,
-      "position_delta": 1,
+      "previous_position": 14,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "中性洗剤",
+      "keyword": "根室半島南東沖",
       "list": "ranking",
       "position": 15,
-      "previous_position": 14,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "メンタルチェンソー",
@@ -135,15 +135,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "ユメノホノオ",
+      "keyword": "中性洗剤",
       "list": "ranking",
       "position": 17,
-      "previous_position": 12,
-      "position_delta": -5,
+      "previous_position": 15,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "浦沢義雄",
+      "keyword": "ユメノホノオ",
       "list": "ranking",
       "position": 18,
       "previous_position": 17,
@@ -151,7 +151,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "えなこみゅ",
+      "keyword": "東北新幹線 東京",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,15 +159,15 @@
       "status": "new"
     },
     {
-      "keyword": "たむらけんじ",
+      "keyword": "宮本武蔵",
       "list": "ranking",
       "position": 20,
-      "previous_position": 19,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "白石蔵王駅",
+      "keyword": "根室半島南東沖",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,35 +175,35 @@
       "status": "new"
     },
     {
-      "keyword": "Jam Land",
+      "keyword": "宮本武蔵",
       "list": "rising",
       "position": 2,
-      "previous_position": 1,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "モモンウールー",
+      "keyword": "白石蔵王駅",
       "list": "rising",
       "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "夜明けと蛍",
-      "list": "rising",
-      "position": 4,
-      "previous_position": 2,
+      "previous_position": 1,
       "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "山川宇衣",
+      "keyword": "東北新幹線 東京",
+      "list": "rising",
+      "position": 4,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "Jam Land",
       "list": "rising",
       "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
+      "previous_position": 2,
+      "position_delta": -3,
       "status": "continuing"
     }
   ]
