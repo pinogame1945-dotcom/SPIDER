@@ -2,48 +2,48 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T17:24:36Z",
-  "previous_observed_at": "2026-12-30T17:11:47Z",
+  "observed_at": "2026-12-30T17:39:12Z",
+  "previous_observed_at": "2026-12-30T17:24:36Z",
   "topic_count": 26,
   "topics": [
     {
-      "keyword": "うちのリーダー",
+      "keyword": "音楽が好き",
       "list": "ranking",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
+      "previous_position": 12,
+      "position_delta": 11,
       "status": "continuing"
     },
     {
-      "keyword": "ミルクしようぜ",
+      "keyword": "うちのリーダー",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
+      "previous_position": 1,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "寺西拓人",
       "list": "ranking",
       "position": 3,
-      "previous_position": 4,
-      "position_delta": 1,
+      "previous_position": 3,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ミルクしようぜ",
+      "list": "ranking",
+      "position": 4,
+      "previous_position": 2,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "ミオ虐",
       "list": "ranking",
-      "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "スパイダーマン公式",
-      "list": "ranking",
       "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
+      "previous_position": 4,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
@@ -55,55 +55,55 @@
       "status": "continuing"
     },
     {
-      "keyword": "クイズ正解",
+      "keyword": "スパイダーマン公式",
       "list": "ranking",
       "position": 7,
-      "previous_position": 7,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "庭ラジ",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 11,
-      "position_delta": 3,
+      "previous_position": 5,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "2026年最後の日",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
+      "position": 8,
+      "previous_position": 9,
+      "position_delta": 1,
       "status": "continuing"
+    },
+    {
+      "keyword": "小木さん",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "デュオバース",
       "list": "ranking",
       "position": 10,
-      "previous_position": 9,
-      "position_delta": -1,
+      "previous_position": 10,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "エルメロイ",
       "list": "ranking",
       "position": 11,
-      "previous_position": 12,
-      "position_delta": 1,
+      "previous_position": 11,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "音楽が好き",
+      "keyword": "庭ラジ",
       "list": "ranking",
       "position": 12,
-      "previous_position": 17,
-      "position_delta": 5,
+      "previous_position": 8,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "乃木坂46のオールナイトニッポン",
+      "keyword": "透明な心臓が泣いていた",
       "list": "ranking",
       "position": 13,
       "previous_position": 14,
@@ -111,39 +111,39 @@
       "status": "continuing"
     },
     {
-      "keyword": "透明な心臓が泣いていた",
+      "keyword": "フワちゃん",
       "list": "ranking",
       "position": 14,
-      "previous_position": 16,
+      "previous_position": 17,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "乃木坂46のオールナイトニッポン",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 13,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "あと24時間",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 18,
       "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "デストロイアガール",
+      "keyword": "ボンビー",
       "list": "ranking",
-      "position": 15,
-      "previous_position": 19,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "君にありがとう",
-      "list": "ranking",
-      "position": 16,
+      "position": 17,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "フワちゃん",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 20,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "あと24時間",
+      "keyword": "デストロイアガール",
       "list": "ranking",
       "position": 18,
       "previous_position": 15,
@@ -151,39 +151,39 @@
       "status": "continuing"
     },
     {
-      "keyword": "宮地すみれ",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
       "keyword": "感謝の気持ちでいっぱい",
       "list": "ranking",
+      "position": 19,
+      "previous_position": 20,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "君にありがとう",
+      "list": "ranking",
       "position": 20,
+      "previous_position": 16,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "庭ラジ",
+      "list": "rising",
+      "position": 1,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "エルメロイ",
-      "list": "rising",
-      "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "うちのリーダー",
+      "keyword": "ボンビー",
       "list": "rising",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "宮地すみれ",
+      "keyword": "小木さん",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,15 +191,15 @@
       "status": "new"
     },
     {
-      "keyword": "22時間",
+      "keyword": "エルメロイ",
       "list": "rising",
       "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
+      "previous_position": 1,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "君にありがとう",
+      "keyword": "音楽が好き",
       "list": "rising",
       "position": 5,
       "previous_position": null,
@@ -207,11 +207,11 @@
       "status": "new"
     },
     {
-      "keyword": "乃木坂46のオールナイトニッポン",
+      "keyword": "うちのリーダー",
       "list": "rising",
       "position": 6,
-      "previous_position": 5,
-      "position_delta": -1,
+      "previous_position": 2,
+      "position_delta": -4,
       "status": "continuing"
     }
   ]
