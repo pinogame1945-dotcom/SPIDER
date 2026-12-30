@@ -2,12 +2,12 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T02:54:14Z",
-  "previous_observed_at": "2026-12-30T02:39:15Z",
+  "observed_at": "2026-12-30T03:16:07Z",
+  "previous_observed_at": "2026-12-30T02:54:14Z",
   "topic_count": 26,
   "topics": [
     {
-      "keyword": "刃物3本",
+      "keyword": "震度4",
       "list": "ranking",
       "position": 1,
       "previous_position": 2,
@@ -15,47 +15,47 @@
       "status": "continuing"
     },
     {
-      "keyword": "震度4",
+      "keyword": "刃物3本",
       "list": "ranking",
       "position": 2,
-      "previous_position": 4,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ミルクスタンド",
-      "list": "ranking",
-      "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "運行管理システムトラブル",
-      "list": "ranking",
-      "position": 4,
       "previous_position": 1,
-      "position_delta": -3,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "いあきゃら",
       "list": "ranking",
-      "position": 5,
+      "position": 3,
       "previous_position": 5,
-      "position_delta": 0,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "永山瑛太",
+      "list": "ranking",
+      "position": 4,
+      "previous_position": 7,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "そばアレルギー",
       "list": "ranking",
-      "position": 6,
+      "position": 5,
       "previous_position": 6,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "永山瑛太",
+      "keyword": "ミルクスタンド",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": 3,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "住んでみたらマサ家",
       "list": "ranking",
       "position": 7,
       "previous_position": 8,
@@ -63,11 +63,11 @@
       "status": "continuing"
     },
     {
-      "keyword": "住んでみたらマサ家",
+      "keyword": "家事支援サービス",
       "list": "ranking",
       "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
+      "previous_position": 10,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
@@ -79,27 +79,27 @@
       "status": "continuing"
     },
     {
-      "keyword": "家事支援サービス",
+      "keyword": "核開発の外貨稼ぎ",
       "list": "ranking",
       "position": 10,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ドクタケ",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 10,
-      "position_delta": -1,
+      "previous_position": 12,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "核開発の外貨稼ぎ",
+      "keyword": "エピファネイア",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 16,
+      "position_delta": 5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "設営完了",
       "list": "ranking",
       "position": 12,
-      "previous_position": 12,
-      "position_delta": 0,
+      "previous_position": 15,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
@@ -111,63 +111,63 @@
       "status": "continuing"
     },
     {
-      "keyword": "東京シンデレラマイル",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 11,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "設営完了",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": 14,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "エピファネイア",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "利吉さん",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 16,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
       "keyword": "ありがとう心から",
       "list": "ranking",
-      "position": 18,
-      "previous_position": 15,
-      "position_delta": -3,
+      "position": 14,
+      "previous_position": 18,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ドクタケ",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 11,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
       "keyword": "手加減していた",
       "list": "ranking",
-      "position": 19,
+      "position": 16,
       "previous_position": 19,
-      "position_delta": 0,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
-      "keyword": "ちいかわ紅白",
+      "keyword": "第68回 輝く!日本レコード大賞",
       "list": "ranking",
-      "position": 20,
+      "position": 17,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "家事支援サービス",
+      "keyword": "ヒョンテク",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ちいかわ紅白",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": 20,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "東京シンデレラマイル",
+      "list": "ranking",
+      "position": 20,
+      "previous_position": 14,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ヒョンテク",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,44 +175,44 @@
       "status": "new"
     },
     {
-      "keyword": "エピファネイア",
+      "keyword": "家事支援サービス",
       "list": "rising",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "エピファネイア",
+      "list": "rising",
+      "position": 3,
+      "previous_position": 2,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "震度4",
       "list": "rising",
-      "position": 3,
-      "previous_position": 1,
-      "position_delta": -2,
+      "position": 4,
+      "previous_position": 3,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "ちいかわ紅白",
       "list": "rising",
-      "position": 4,
+      "position": 5,
+      "previous_position": 4,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "第68回 輝く!日本レコード大賞",
+      "list": "rising",
+      "position": 6,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
-    },
-    {
-      "keyword": "そばアレルギー",
-      "list": "rising",
-      "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "永山瑛太",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
-      "status": "continuing"
     }
   ]
 }
