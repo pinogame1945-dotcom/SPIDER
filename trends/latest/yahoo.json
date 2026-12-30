@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T00:49:37Z",
-  "previous_observed_at": "2026-12-30T00:31:27Z",
-  "topic_count": 27,
+  "observed_at": "2026-12-30T00:57:25Z",
+  "previous_observed_at": "2026-12-30T00:49:37Z",
+  "topic_count": 26,
   "topics": [
     {
       "keyword": "運行管理システムトラブル",
@@ -26,25 +26,25 @@
       "keyword": "ミルクスタンド",
       "list": "ranking",
       "position": 3,
-      "previous_position": 5,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "東京シンデレラマイル",
-      "list": "ranking",
-      "position": 4,
-      "previous_position": 4,
+      "previous_position": 3,
       "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "刃物3本",
       "list": "ranking",
+      "position": 4,
+      "previous_position": 5,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "東京シンデレラマイル",
+      "list": "ranking",
       "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "大沢牛乳",
@@ -63,15 +63,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "取引所大納会",
+      "keyword": "第68回 輝く!日本レコード大賞",
       "list": "ranking",
       "position": 8,
-      "previous_position": 19,
-      "position_delta": 11,
+      "previous_position": 9,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "第68回 輝く!日本レコード大賞",
+      "keyword": "取引所大納会",
       "list": "ranking",
       "position": 9,
       "previous_position": 8,
@@ -82,54 +82,30 @@
       "keyword": "かしペン",
       "list": "ranking",
       "position": 10,
-      "previous_position": 11,
-      "position_delta": 1,
+      "previous_position": 10,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "小晦日(こつごもり)",
       "list": "ranking",
       "position": 11,
-      "previous_position": 10,
-      "position_delta": -1,
+      "previous_position": 11,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "緊急事態条項反対",
       "list": "ranking",
       "position": 12,
-      "previous_position": 17,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "クソタレガキ城",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 13,
+      "previous_position": 12,
       "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "国連大使",
+      "keyword": "実名告発",
       "list": "ranking",
-      "position": 14,
-      "previous_position": 18,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "今日でやっと",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": 12,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "刃物持った男",
-      "list": "ranking",
-      "position": 16,
+      "position": 13,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -137,37 +113,61 @@
     {
       "keyword": "雑渡さん",
       "list": "ranking",
-      "position": 17,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 14,
+      "previous_position": 17,
+      "position_delta": 3,
+      "status": "continuing"
     },
     {
-      "keyword": "庄ちゃん",
+      "keyword": "国連大使",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 14,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "今日でやっと",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 15,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "刃物持った男",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": 16,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "クソタレガキ城",
       "list": "ranking",
       "position": 18,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "バカな質問していいですか",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": 15,
-      "position_delta": -4,
+      "previous_position": 13,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
       "keyword": "架線の確認",
       "list": "ranking",
-      "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 19,
+      "previous_position": 20,
+      "position_delta": 1,
+      "status": "continuing"
     },
     {
-      "keyword": "刃物3本",
+      "keyword": "バカな質問していいですか",
+      "list": "ranking",
+      "position": 20,
+      "previous_position": 19,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "実名告発",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,51 +175,43 @@
       "status": "new"
     },
     {
-      "keyword": "刃物持った男",
+      "keyword": "刃物3本",
       "list": "rising",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "庄ちゃん",
+      "keyword": "刃物持った男",
       "list": "rising",
       "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "大沢牛乳",
       "list": "rising",
       "position": 4,
-      "previous_position": 2,
-      "position_delta": -2,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "雑渡さん",
       "list": "rising",
       "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "架線の確認",
       "list": "rising",
       "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "緊急事態条項反対",
-      "list": "rising",
-      "position": 7,
-      "previous_position": 3,
-      "position_delta": -4,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     }
   ]
