@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T19:12:01Z",
-  "previous_observed_at": "2026-12-30T18:54:23Z",
+  "observed_at": "2026-12-30T19:25:03Z",
+  "previous_observed_at": "2026-12-30T19:12:01Z",
   "topic_count": 30,
   "topics": [
     {
@@ -18,148 +18,148 @@
       "keyword": "Official Music",
       "list": "ranking",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "EBiDANって",
       "list": "ranking",
       "position": 3,
-      "previous_position": 4,
-      "position_delta": 1,
+      "previous_position": 3,
+      "position_delta": 0,
       "status": "continuing"
+    },
+    {
+      "keyword": "三段天舞",
+      "list": "ranking",
+      "position": 4,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "ボッファミ",
       "list": "ranking",
-      "position": 4,
-      "previous_position": 2,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "赤髪のとも",
-      "list": "ranking",
       "position": 5,
-      "previous_position": 16,
-      "position_delta": 11,
+      "previous_position": 4,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "最高のメンバー",
       "list": "ranking",
       "position": 6,
-      "previous_position": 11,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "姉さん女房",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 9,
-      "position_delta": 2,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "だいせいきょう",
       "list": "ranking",
-      "position": 8,
-      "previous_position": 12,
-      "position_delta": 4,
+      "position": 7,
+      "previous_position": 8,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "レミングス",
+      "keyword": "赤髪のとも",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 5,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "姉さん女房",
       "list": "ranking",
       "position": 9,
-      "previous_position": 17,
-      "position_delta": 8,
-      "status": "continuing"
-    },
-    {
-      "keyword": "音楽が好き",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 5,
-      "position_delta": -5,
+      "previous_position": 7,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "SHENRIR",
       "list": "ranking",
+      "position": 10,
+      "previous_position": 11,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "レミングス",
+      "list": "ranking",
       "position": 11,
+      "previous_position": 9,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "16日間",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 14,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "東京ドーム 座席",
+      "list": "ranking",
+      "position": 13,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "VCR STORY",
+      "keyword": "薄肌",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 13,
+      "position": 14,
+      "previous_position": 15,
       "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "CR福男",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 15,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "16日間",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 19,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "薄肌",
-      "list": "ranking",
       "position": 15,
-      "previous_position": 10,
-      "position_delta": -5,
+      "previous_position": 13,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "2026年最後の日",
+      "keyword": "VCR STORY",
       "list": "ranking",
       "position": 16,
-      "previous_position": 3,
-      "position_delta": -13,
+      "previous_position": 12,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
       "keyword": "シェンリル",
       "list": "ranking",
       "position": 17,
-      "previous_position": 18,
-      "position_delta": 1,
+      "previous_position": 17,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "ボンビー",
+      "keyword": "野菜エンド",
       "list": "ranking",
       "position": 18,
-      "previous_position": 6,
-      "position_delta": -12,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "それでも生きてる",
+      "keyword": "ミサイル落下情報",
       "list": "ranking",
       "position": 19,
-      "previous_position": 7,
-      "position_delta": -12,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "自称進",
+      "keyword": "エゼンワタ",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "Official Music",
+      "keyword": "三段天舞",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,55 +175,55 @@
       "status": "new"
     },
     {
-      "keyword": "自称進",
+      "keyword": "Official Music",
       "list": "rising",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "音楽が好き",
-      "list": "rising",
-      "position": 3,
       "previous_position": 1,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "レミングス",
-      "list": "rising",
-      "position": 4,
-      "previous_position": 3,
       "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "最高のメンバー",
+      "keyword": "東京ドーム 座席",
       "list": "rising",
-      "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "だいせいきょう",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "SHENRIR",
-      "list": "rising",
-      "position": 7,
+      "position": 3,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "薄肌",
+      "keyword": "エゼンワタ",
+      "list": "rising",
+      "position": 4,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "野菜エンド",
+      "list": "rising",
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ミサイル落下情報",
+      "list": "rising",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "レミングス",
+      "list": "rising",
+      "position": 7,
+      "previous_position": 4,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "最高のメンバー",
       "list": "rising",
       "position": 8,
       "previous_position": 5,
@@ -231,7 +231,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "赤髪のとも",
+      "keyword": "だいせいきょう",
       "list": "rising",
       "position": 9,
       "previous_position": 6,
@@ -239,7 +239,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "16日間",
+      "keyword": "SHENRIR",
       "list": "rising",
       "position": 10,
       "previous_position": 7,
