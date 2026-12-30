@@ -2,29 +2,29 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T06:45:25Z",
-  "previous_observed_at": "2026-12-30T06:21:52Z",
+  "observed_at": "2026-12-30T06:54:37Z",
+  "previous_observed_at": "2026-12-30T06:45:25Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "くら寿司",
+      "keyword": "有吉弘行",
       "list": "feed",
       "position": 1,
       "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 22:30:00 -0800",
+      "published_at_raw": "Tue, 29 Dec 2026 22:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "bリーグ",
+      "keyword": "くら寿司",
       "list": "feed",
       "position": 2,
-      "approx_traffic": "200+",
+      "approx_traffic": "1000+",
       "published_at_raw": "Tue, 29 Dec 2026 22:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "ねぶた祭り",
@@ -32,79 +32,79 @@
       "position": 3,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 22:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "ヤン ヒョンソク",
+      "keyword": "bリーグ",
       "list": "feed",
       "position": 4,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 22:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ヤン ヒョンソク",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 22:30:00 -0800",
+      "previous_position": 4,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "ペットボトルキャップ",
       "list": "feed",
-      "position": 5,
+      "position": 6,
       "approx_traffic": "500+",
       "published_at_raw": "Tue, 29 Dec 2026 22:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "山本里菜",
       "list": "feed",
-      "position": 6,
+      "position": 7,
       "approx_traffic": "5000+",
       "published_at_raw": "Tue, 29 Dec 2026 22:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 6,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "たむらけんじ",
       "list": "feed",
-      "position": 7,
+      "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 22:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 7,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "巡視船",
       "list": "feed",
-      "position": 8,
+      "position": 9,
       "approx_traffic": "100+",
       "published_at_raw": "Tue, 29 Dec 2026 22:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 8,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "堂本光一",
       "list": "feed",
-      "position": 9,
+      "position": 10,
       "approx_traffic": "5000+",
       "published_at_raw": "Tue, 29 Dec 2026 22:10:00 -0800",
-      "previous_position": 1,
-      "position_delta": -8,
+      "previous_position": 9,
+      "position_delta": -1,
       "status": "continuing"
-    },
-    {
-      "keyword": "バドミントン",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 22:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
     }
   ]
 }
