@@ -2,24 +2,24 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T18:39:42Z",
-  "previous_observed_at": "2026-12-30T18:28:06Z",
-  "topic_count": 29,
+  "observed_at": "2026-12-30T18:54:23Z",
+  "previous_observed_at": "2026-12-30T18:39:42Z",
+  "topic_count": 31,
   "topics": [
-    {
-      "keyword": "ミオ虐",
-      "list": "ranking",
-      "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
     {
       "keyword": "最高のボス",
       "list": "ranking",
-      "position": 2,
+      "position": 1,
       "previous_position": 2,
-      "position_delta": 0,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ボッファミ",
+      "list": "ranking",
+      "position": 2,
+      "previous_position": 4,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
@@ -31,143 +31,143 @@
       "status": "continuing"
     },
     {
-      "keyword": "ボッファミ",
+      "keyword": "EBiDANって",
       "list": "ranking",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
+      "previous_position": 7,
+      "position_delta": 3,
       "status": "continuing"
+    },
+    {
+      "keyword": "音楽が好き",
+      "list": "ranking",
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ボンビー",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "それでも生きてる",
       "list": "ranking",
-      "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "乃木坂46のオールナイトニッポン",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "EBiDANって",
-      "list": "ranking",
       "position": 7,
-      "previous_position": 7,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "エルメロイ",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 8,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "114曲",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 10,
-      "position_delta": 1,
+      "previous_position": 5,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "ラッパー逮捕",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 11,
-      "position_delta": 1,
+      "position": 8,
+      "previous_position": 10,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "姉さん女房",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 13,
+      "position": 9,
+      "previous_position": 11,
       "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "スパイダーマン公式",
+      "keyword": "薄肌",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 14,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "最高のメンバー",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "だいせいきょう",
       "list": "ranking",
       "position": 12,
-      "previous_position": 12,
-      "position_delta": 0,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "VCR STORY",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 17,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
       "keyword": "生きてる意味ない",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 15,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "薄肌",
-      "list": "ranking",
       "position": 14,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "寺西拓人",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": 9,
-      "position_delta": -6,
+      "previous_position": 13,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "CR福男",
       "list": "ranking",
+      "position": 15,
+      "previous_position": 16,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "赤髪のとも",
+      "list": "ranking",
       "position": 16,
-      "previous_position": 14,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "VCR STORY",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 17,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "シェンリル",
-      "list": "ranking",
-      "position": 18,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "ダルマ探し",
+      "keyword": "レミングス",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "シェンリル",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 18,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "16日間",
       "list": "ranking",
       "position": 19,
-      "previous_position": 18,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "白井太郎",
+      "keyword": "エルメロイ",
       "list": "ranking",
       "position": 20,
-      "previous_position": 16,
-      "position_delta": -4,
+      "previous_position": 8,
+      "position_delta": -12,
       "status": "continuing"
     },
     {
-      "keyword": "薄肌",
+      "keyword": "音楽が好き",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,23 +175,23 @@
       "status": "new"
     },
     {
-      "keyword": "生きてる意味ない",
+      "keyword": "最高のメンバー",
       "list": "rising",
       "position": 2,
-      "previous_position": 1,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "姉さん女房",
+      "keyword": "レミングス",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "シェンリル",
+      "keyword": "だいせいきょう",
       "list": "rising",
       "position": 4,
       "previous_position": null,
@@ -199,43 +199,59 @@
       "status": "new"
     },
     {
-      "keyword": "VCR STORY",
+      "keyword": "薄肌",
       "list": "rising",
       "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
+      "previous_position": 1,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "ダルマ探し",
+      "keyword": "赤髪のとも",
       "list": "rising",
       "position": 6,
-      "previous_position": 8,
-      "position_delta": 2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "最高のボス",
+      "keyword": "16日間",
       "list": "rising",
       "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "EBiDANって",
+      "keyword": "生きてる意味ない",
       "list": "rising",
       "position": 8,
-      "previous_position": 6,
-      "position_delta": -2,
+      "previous_position": 2,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "CR福男",
+      "keyword": "シェンリル",
       "list": "rising",
       "position": 9,
-      "previous_position": 7,
-      "position_delta": -2,
+      "previous_position": 4,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "姉さん女房",
+      "list": "rising",
+      "position": 10,
+      "previous_position": 3,
+      "position_delta": -7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "VCR STORY",
+      "list": "rising",
+      "position": 11,
+      "previous_position": 5,
+      "position_delta": -6,
       "status": "continuing"
     }
   ]
