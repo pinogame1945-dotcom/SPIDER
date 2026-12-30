@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T10:38:53Z",
-  "previous_observed_at": "2026-12-30T10:25:23Z",
+  "observed_at": "2026-12-30T10:53:47Z",
+  "previous_observed_at": "2026-12-30T10:38:53Z",
   "topic_count": 30,
   "topics": [
     {
@@ -34,16 +34,16 @@
       "keyword": "えみりちゃん",
       "list": "ranking",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "愛くださいませ",
       "list": "ranking",
       "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -63,63 +63,63 @@
       "status": "continuing"
     },
     {
-      "keyword": "安住さん",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
       "keyword": "吉田拓郎",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 13,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "meiyo",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 8,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "休憩警察",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 10,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ラジキング",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "高木美帆さん",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 11,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "優秀作品賞",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 15,
+      "position": 8,
+      "previous_position": 9,
       "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "マスパン",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 15,
+      "position_delta": 6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "休憩警察",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 11,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "優秀作品賞",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 14,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "高木美帆さん",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 13,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "安住さん",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 8,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ラジキング",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 12,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "電気イスゲーム",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -127,31 +127,31 @@
       "status": "new"
     },
     {
-      "keyword": "オーストラリア国籍",
+      "keyword": "ダイカガミ",
       "list": "ranking",
       "position": 16,
-      "previous_position": 12,
-      "position_delta": -4,
+      "previous_position": 20,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "meiyo",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": 10,
+      "position_delta": -7,
       "status": "continuing"
     },
     {
       "keyword": "森本茉莉",
       "list": "ranking",
-      "position": 17,
-      "previous_position": 14,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "東北新幹線 東京",
-      "list": "ranking",
       "position": 18,
-      "previous_position": 16,
-      "position_delta": -2,
+      "previous_position": 17,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "ヒロミの八王子リホーム",
+      "keyword": "NON STOP",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,7 +159,7 @@
       "status": "new"
     },
     {
-      "keyword": "ダイカガミ",
+      "keyword": "舟木一夫",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,15 +167,15 @@
       "status": "new"
     },
     {
-      "keyword": "えみりちゃん",
+      "keyword": "舟木一夫",
       "list": "rising",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ラジキング",
+      "keyword": "NON STOP",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "高木美帆さん",
+      "keyword": "ラジキング",
       "list": "rising",
       "position": 3,
       "previous_position": 2,
@@ -191,23 +191,23 @@
       "status": "continuing"
     },
     {
-      "keyword": "優秀作品賞",
+      "keyword": "電気イスゲーム",
       "list": "rising",
       "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "マスパン",
-      "list": "rising",
-      "position": 5,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "濃厚ショコラロール",
+      "keyword": "えみりちゃん",
+      "list": "rising",
+      "position": 5,
+      "previous_position": 1,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "優秀作品賞",
       "list": "rising",
       "position": 6,
       "previous_position": 4,
@@ -215,36 +215,36 @@
       "status": "continuing"
     },
     {
-      "keyword": "ヒロミの八王子リホーム",
+      "keyword": "高木美帆さん",
       "list": "rising",
       "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
-      "keyword": "ダイカガミ",
+      "keyword": "マスパン",
       "list": "rising",
       "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "吉田拓郎",
-      "list": "rising",
-      "position": 9,
-      "previous_position": 6,
+      "previous_position": 5,
       "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "安住さん",
+      "keyword": "ダイカガミ",
+      "list": "rising",
+      "position": 9,
+      "previous_position": 8,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "吉田拓郎",
       "list": "rising",
       "position": 10,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 9,
+      "position_delta": -1,
+      "status": "continuing"
     }
   ]
 }
