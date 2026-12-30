@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T14:26:40Z",
-  "previous_observed_at": "2026-12-30T14:14:17Z",
-  "topic_count": 26,
+  "observed_at": "2026-12-30T14:39:28Z",
+  "previous_observed_at": "2026-12-30T14:26:40Z",
+  "topic_count": 27,
   "topics": [
     {
       "keyword": "恋、はじめました。",
@@ -18,100 +18,100 @@
       "keyword": "ミルクしようぜ",
       "list": "ranking",
       "position": 2,
-      "previous_position": 3,
-      "position_delta": 1,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ミセス4連覇",
       "list": "ranking",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
+      "previous_position": 3,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ジャネット・ジャクソンたん",
+      "list": "ranking",
+      "position": 4,
+      "previous_position": 5,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "ガードナー",
       "list": "ranking",
-      "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ジャネット・ジャクソンたん",
-      "list": "ranking",
       "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ケセラセラ",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 7,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "特別国際音楽賞",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 8,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "レコ大ミセス",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 10,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ミセスか",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 9,
-      "position_delta": 0,
+      "previous_position": 4,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "夢みたいな",
       "list": "ranking",
-      "position": 10,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 6,
+      "previous_position": 10,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ケセラセラ",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 6,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "最優秀作品賞",
       "list": "ranking",
+      "position": 8,
+      "previous_position": 11,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "レコ大ミセス",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 8,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ミセスか",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 9,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "特別国際音楽賞",
+      "list": "ranking",
       "position": 11,
-      "previous_position": 14,
+      "previous_position": 7,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "前人未到",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 15,
       "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "平野紫耀プロデュース",
       "list": "ranking",
-      "position": 12,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "輪廻 Remix",
-      "list": "ranking",
       "position": 13,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 12,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "個人アカウント",
+      "keyword": "滅じゃない",
       "list": "ranking",
       "position": 14,
       "previous_position": 16,
@@ -119,15 +119,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "前人未到",
+      "keyword": "ミセスレコ大",
       "list": "ranking",
       "position": 15,
-      "previous_position": 15,
-      "position_delta": 0,
+      "previous_position": 18,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
-      "keyword": "滅じゃない",
+      "keyword": "フルカウント",
       "list": "ranking",
       "position": 16,
       "previous_position": 19,
@@ -143,15 +143,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "ミセスレコ大",
+      "keyword": "長州力",
       "list": "ranking",
       "position": 18,
-      "previous_position": 18,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "フルカウント",
+      "keyword": "シンクロニシティ",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,7 +159,7 @@
       "status": "new"
     },
     {
-      "keyword": "キャリィ",
+      "keyword": "M!LKじゃない",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -170,28 +170,28 @@
       "keyword": "夢みたいな",
       "list": "rising",
       "position": 1,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "平野紫耀プロデュース",
-      "list": "rising",
-      "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "フルカウント",
       "list": "rising",
-      "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 2,
+      "previous_position": 3,
+      "position_delta": 1,
+      "status": "continuing"
     },
     {
-      "keyword": "キャリィ",
+      "keyword": "平野紫耀プロデュース",
+      "list": "rising",
+      "position": 3,
+      "previous_position": 2,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "シンクロニシティ",
       "list": "rising",
       "position": 4,
       "previous_position": null,
@@ -202,16 +202,24 @@
       "keyword": "ミルクしようぜ",
       "list": "rising",
       "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
+    },
+    {
+      "keyword": "長州力",
+      "list": "rising",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "最優秀作品賞",
       "list": "rising",
-      "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
+      "position": 7,
+      "previous_position": 6,
+      "position_delta": -1,
       "status": "continuing"
     }
   ]
