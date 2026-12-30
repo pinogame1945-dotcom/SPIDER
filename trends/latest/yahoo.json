@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T22:53:50Z",
-  "previous_observed_at": "2026-12-30T22:39:11Z",
-  "topic_count": 29,
+  "observed_at": "2026-12-30T23:12:10Z",
+  "previous_observed_at": "2026-12-30T22:53:50Z",
+  "topic_count": 28,
   "topics": [
     {
       "keyword": "キエーザ",
@@ -23,57 +23,81 @@
       "status": "continuing"
     },
     {
-      "keyword": "thetime_tbs",
-      "list": "ranking",
-      "position": 3,
-      "previous_position": 5,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
       "keyword": "違法発砲",
       "list": "ranking",
-      "position": 4,
-      "previous_position": 7,
-      "position_delta": 3,
+      "position": 3,
+      "previous_position": 4,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "ソボスライ",
+      "keyword": "thetime_tbs",
       "list": "ranking",
-      "position": 5,
-      "previous_position": 4,
+      "position": 4,
+      "previous_position": 3,
       "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "カイセド",
       "list": "ranking",
+      "position": 5,
+      "previous_position": 6,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ソボスライ",
+      "list": "ranking",
       "position": 6,
-      "previous_position": 3,
-      "position_delta": -3,
+      "previous_position": 5,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "木曜日の朝",
       "list": "ranking",
       "position": 7,
-      "previous_position": 8,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ツィミカス",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 6,
-      "position_delta": -2,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "Mリーグ画報",
       "list": "ranking",
+      "position": 8,
+      "previous_position": 9,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "今年も終わりか",
+      "list": "ranking",
       "position": 9,
+      "previous_position": 12,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "歌うまおもしろタレント",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "最後の晦日",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 14,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "大みそかだよドラえもん",
+      "list": "ranking",
+      "position": 12,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -81,77 +105,53 @@
     {
       "keyword": "金の蔵",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 10,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "マグワイア",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 12,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "今年も終わりか",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 17,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ウーデゴール",
-      "list": "ranking",
       "position": 13,
-      "previous_position": 13,
-      "position_delta": 0,
+      "previous_position": 10,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "最後の晦日",
+      "keyword": "アラウホ",
       "list": "ranking",
       "position": 14,
-      "previous_position": 14,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "マンザンビ",
+      "keyword": "歌うま面白タレント",
       "list": "ranking",
       "position": 15,
-      "previous_position": 11,
-      "position_delta": -4,
+      "previous_position": 19,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
       "keyword": "イプスウィッチ",
       "list": "ranking",
       "position": 16,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ウェルベック",
-      "list": "ranking",
-      "position": 17,
       "previous_position": 16,
-      "position_delta": -1,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "あと18時間",
       "list": "ranking",
-      "position": 18,
+      "position": 17,
       "previous_position": 18,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "歌うま面白タレント",
+      "keyword": "ミングス",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "あと17時間",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,7 +159,7 @@
       "status": "new"
     },
     {
-      "keyword": "ロード・エルメロイII世の冒険",
+      "keyword": "ギュスト",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "Mリーグ画報",
+      "keyword": "歌うまおもしろタレント",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,15 +175,15 @@
       "status": "new"
     },
     {
-      "keyword": "ロード・エルメロイII世の冒険",
+      "keyword": "Mリーグ画報",
       "list": "rising",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "歌うま面白タレント",
+      "keyword": "大みそかだよドラえもん",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,52 +191,44 @@
       "status": "new"
     },
     {
-      "keyword": "thetime_tbs",
+      "keyword": "歌うま面白タレント",
       "list": "rising",
       "position": 4,
-      "previous_position": 1,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "金の蔵",
-      "list": "rising",
-      "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
+      "previous_position": 3,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "今年も終わりか",
       "list": "rising",
+      "position": 5,
+      "previous_position": 6,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ミングス",
+      "list": "rising",
       "position": 6,
-      "previous_position": 3,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "違法発砲",
-      "list": "rising",
-      "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "イプスウィッチ",
-      "list": "rising",
-      "position": 8,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "最後の晦日",
+      "keyword": "thetime_tbs",
       "list": "rising",
-      "position": 9,
-      "previous_position": 7,
-      "position_delta": -2,
+      "position": 7,
+      "previous_position": 4,
+      "position_delta": -3,
       "status": "continuing"
+    },
+    {
+      "keyword": "あと17時間",
+      "list": "rising",
+      "position": 8,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
