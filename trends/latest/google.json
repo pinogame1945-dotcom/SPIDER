@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T22:24:23Z",
-  "previous_observed_at": "2026-12-30T22:12:21Z",
+  "observed_at": "2026-12-30T22:39:10Z",
+  "previous_observed_at": "2026-12-30T22:24:23Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "klasemen manchester united f.c. vs sunderland",
+      "keyword": "母親",
       "list": "feed",
       "position": 1,
       "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "published_at_raw": "Wed, 30 Dec 2026 14:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "高橋智",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "スペースx",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "モーニング",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "klasemen manchester united f.c. vs sunderland",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "previous_position": 1,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "ダウ平均株価",
       "list": "feed",
-      "position": 2,
+      "position": 6,
       "approx_traffic": "500+",
       "published_at_raw": "Wed, 30 Dec 2026 14:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "年末ジャンボ 抽選結果",
       "list": "feed",
-      "position": 3,
+      "position": 7,
       "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "previous_position": 3,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "医療費",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 14:00:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "感染",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 14:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
       "keyword": "黒木千晶",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 14:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "神田明神",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 14:00:00 -0800",
-      "previous_position": 3,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ダウンタウン",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 13:50:00 -0800",
-      "previous_position": 4,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "政策金利",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 13:50:00 -0800",
-      "previous_position": 6,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "朝マック",
       "list": "feed",
       "position": 9,
       "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 13:50:00 -0800",
-      "previous_position": 7,
-      "position_delta": -2,
+      "published_at_raw": "Wed, 30 Dec 2026 14:00:00 -0800",
+      "previous_position": 5,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "データセンター",
+      "keyword": "感染",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 13:50:00 -0800",
-      "previous_position": 5,
-      "position_delta": -5,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 14:00:00 -0800",
+      "previous_position": 4,
+      "position_delta": -6,
       "status": "continuing"
     }
   ]
