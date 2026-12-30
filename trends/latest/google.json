@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-29T23:53:57Z",
-  "previous_observed_at": "2026-12-29T23:39:11Z",
+  "observed_at": "2026-12-30T00:31:25Z",
+  "previous_observed_at": "2026-12-29T23:53:57Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "星野仙一",
+      "keyword": "google gemini",
       "list": "feed",
       "position": 1,
       "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:40:00 -0800",
+      "published_at_raw": "Tue, 29 Dec 2026 16:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "野中瑠衣",
+      "keyword": "谷沢健一",
       "list": "feed",
       "position": 2,
       "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:40:00 -0800",
+      "published_at_raw": "Tue, 29 Dec 2026 16:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "j1リーグ",
+      "keyword": "花園",
       "list": "feed",
       "position": 3,
-      "approx_traffic": "100+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:40:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 16:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "ハル・シティafc 対 リーズ・ユナイテッドfc",
+      "keyword": "浜辺美波 永瀬廉",
       "list": "feed",
       "position": 4,
-      "approx_traffic": "500+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:30:00 -0800",
+      "approx_traffic": "100+",
+      "published_at_raw": "Tue, 29 Dec 2026 16:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "忍たま乱太郎 映画 地上波",
+      "keyword": "全国高校ラグビー",
       "list": "feed",
       "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:30:00 -0800",
-      "previous_position": 1,
-      "position_delta": -4,
-      "status": "continuing"
+      "approx_traffic": "100+",
+      "published_at_raw": "Tue, 29 Dec 2026 16:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ひらやすみ",
+      "keyword": "渋野日向子",
       "list": "feed",
       "position": 6,
       "approx_traffic": "100+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:30:00 -0800",
-      "previous_position": 2,
-      "position_delta": -4,
-      "status": "continuing"
+      "published_at_raw": "Tue, 29 Dec 2026 16:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "逆賊の幕臣",
+      "keyword": "イオン",
       "list": "feed",
       "position": 7,
       "approx_traffic": "500+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:20:00 -0800",
-      "previous_position": 3,
-      "position_delta": -4,
-      "status": "continuing"
+      "published_at_raw": "Tue, 29 Dec 2026 16:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ドキュメント72時間",
+      "keyword": "園田競馬",
       "list": "feed",
       "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:20:00 -0800",
-      "previous_position": 4,
-      "position_delta": -4,
-      "status": "continuing"
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 16:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "マザー牧場",
+      "keyword": "長野久義",
       "list": "feed",
       "position": 9,
-      "approx_traffic": "100+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:20:00 -0800",
-      "previous_position": 5,
-      "position_delta": -4,
-      "status": "continuing"
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 16:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "高校サッカー 選手宣誓",
+      "keyword": "相川亮二",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 15:20:00 -0800",
-      "previous_position": 7,
-      "position_delta": -3,
-      "status": "continuing"
+      "approx_traffic": "100+",
+      "published_at_raw": "Tue, 29 Dec 2026 16:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
