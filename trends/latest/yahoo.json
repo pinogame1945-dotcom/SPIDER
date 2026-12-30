@@ -2,25 +2,25 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T20:54:34Z",
-  "previous_observed_at": "2026-12-30T20:39:08Z",
+  "observed_at": "2026-12-30T21:12:12Z",
+  "previous_observed_at": "2026-12-30T20:54:34Z",
   "topic_count": 29,
   "topics": [
     {
-      "keyword": "インカピエ",
+      "keyword": "カイセド",
       "list": "ranking",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "エンベウモ",
+      "keyword": "ツォリス",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "エゼンワタ",
@@ -31,41 +31,73 @@
       "status": "continuing"
     },
     {
-      "keyword": "フリンポン",
+      "keyword": "ソボスライ",
       "list": "ranking",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ハヴァーツ",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "マンザンビ",
-      "list": "ranking",
-      "position": 6,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "マグワイア",
+      "keyword": "草津白根山",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 6,
-      "position_delta": -1,
+      "position": 5,
+      "previous_position": 8,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
-      "keyword": "草津白根山",
+      "keyword": "エンベウモ",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": 2,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "マドゥエケ",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "マンザンビ",
       "list": "ranking",
       "position": 8,
+      "previous_position": 6,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "マグワイア",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 7,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ミサイル落下情報",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 10,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "SHENRIR",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 13,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "木曜日の朝",
+      "list": "ranking",
+      "position": 12,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -73,85 +105,53 @@
     {
       "keyword": "レミングス",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ミサイル落下情報",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 7,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "マッギン",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "三段天舞",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 10,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "SHENRIR",
-      "list": "ranking",
       "position": 13,
       "previous_position": 9,
       "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "野菜エンド",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 14,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
       "keyword": "サンダーランド",
       "list": "ranking",
-      "position": 15,
-      "previous_position": 13,
-      "position_delta": -2,
+      "position": 14,
+      "previous_position": 15,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "ウーデゴール",
+      "keyword": "アマド",
       "list": "ranking",
-      "position": 16,
+      "position": 15,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "オレンジギャング",
+      "keyword": "野菜エンド",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 14,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "8156店",
       "list": "ranking",
       "position": 17,
-      "previous_position": 11,
-      "position_delta": -6,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "一酸化炭素",
+      "keyword": "パーマー",
       "list": "ranking",
       "position": 18,
-      "previous_position": 18,
-      "position_delta": 0,
+      "previous_position": 20,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "アリソン",
+      "keyword": "FOXY TEMPEST",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,15 +159,15 @@
       "status": "new"
     },
     {
-      "keyword": "パーマー",
+      "keyword": "アストンヴィラ",
       "list": "ranking",
       "position": 20,
-      "previous_position": 15,
-      "position_delta": -5,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "草津白根山",
+      "keyword": "カイセド",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,15 +175,15 @@
       "status": "new"
     },
     {
-      "keyword": "マッギン",
+      "keyword": "草津白根山",
       "list": "rising",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "マンザンビ",
+      "keyword": "アマド",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,7 +191,7 @@
       "status": "new"
     },
     {
-      "keyword": "アリソン",
+      "keyword": "FOXY TEMPEST",
       "list": "rising",
       "position": 4,
       "previous_position": null,
@@ -199,44 +199,44 @@
       "status": "new"
     },
     {
-      "keyword": "フリンポン",
+      "keyword": "マンザンビ",
       "list": "rising",
       "position": 5,
-      "previous_position": 1,
-      "position_delta": -4,
+      "previous_position": 3,
+      "position_delta": -2,
       "status": "continuing"
+    },
+    {
+      "keyword": "ソボスライ",
+      "list": "rising",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "パーマー",
       "list": "rising",
-      "position": 6,
-      "previous_position": 2,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "サンダーランド",
-      "list": "rising",
       "position": 7,
-      "previous_position": 3,
-      "position_delta": -4,
+      "previous_position": 6,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "一酸化炭素",
+      "keyword": "木曜日の朝",
       "list": "rising",
       "position": 8,
-      "previous_position": 4,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ハヴァーツ",
+      "keyword": "ツォリス",
       "list": "rising",
       "position": 9,
-      "previous_position": 5,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
