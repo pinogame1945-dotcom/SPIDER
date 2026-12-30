@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T04:39:41Z",
-  "previous_observed_at": "2026-12-30T04:28:03Z",
+  "observed_at": "2026-12-30T04:54:49Z",
+  "previous_observed_at": "2026-12-30T04:39:41Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "ヒロミ",
+      "keyword": "高市内閣支持率",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "石川祐希",
+      "keyword": "火災",
       "list": "feed",
       "position": 2,
       "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "紅白歌手",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ブラッド・ピット",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "歌舞伎町刃物男死亡",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "5000+",
       "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "瀬古利彦",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "無銭飲食",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "複々線",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "永山瑛太",
+      "keyword": "der zibet ベーシスト hal",
       "list": "feed",
       "position": 6,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:10:00 -0800",
-      "previous_position": 1,
-      "position_delta": -5,
-      "status": "continuing"
+      "approx_traffic": "500+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "鈴木奈々 離婚",
+      "keyword": "ヒロミ",
       "list": "feed",
       "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:10:00 -0800",
-      "previous_position": 2,
-      "position_delta": -5,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "previous_position": 1,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "lakers vs rockets",
+      "keyword": "ヒョンジン 活動 休止",
       "list": "feed",
       "position": 8,
       "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:10:00 -0800",
-      "previous_position": 3,
-      "position_delta": -5,
-      "status": "continuing"
+      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "墓じまい",
+      "keyword": "有野 晋哉",
       "list": "feed",
       "position": 9,
       "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:10:00 -0800",
-      "previous_position": 4,
-      "position_delta": -5,
-      "status": "continuing"
+      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "コ・ギョンピョ",
+      "keyword": "ラランド",
       "list": "feed",
       "position": 10,
       "approx_traffic": "100+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:00:00 -0800",
-      "previous_position": 6,
-      "position_delta": -4,
-      "status": "continuing"
+      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
