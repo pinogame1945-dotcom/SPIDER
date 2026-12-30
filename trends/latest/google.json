@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T13:13:13Z",
-  "previous_observed_at": "2026-12-30T12:53:57Z",
+  "observed_at": "2026-12-30T13:25:33Z",
+  "previous_observed_at": "2026-12-30T13:13:13Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "テレビミセス",
+      "keyword": "アンガールズ田中",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 05:00:00 -0800",
+      "approx_traffic": "1000+",
+      "published_at_raw": "Wed, 30 Dec 2026 05:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "リアルタイム",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 05:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "榊原信行",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 05:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "羽鳥慎一",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 05:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "テレビミセス",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 05:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "フランチェスカ ベレッティーニ",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "100+",
+      "position": 6,
+      "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 05:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "ホロライブ",
       "list": "feed",
-      "position": 3,
+      "position": 7,
       "approx_traffic": "500+",
       "published_at_raw": "Wed, 30 Dec 2026 04:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "桑田佳祐",
       "list": "feed",
-      "position": 4,
+      "position": 8,
       "approx_traffic": "1000+",
       "published_at_raw": "Wed, 30 Dec 2026 04:40:00 -0800",
-      "previous_position": 2,
-      "position_delta": -2,
+      "previous_position": 4,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
       "keyword": "ダンダダン",
       "list": "feed",
-      "position": 5,
+      "position": 9,
       "approx_traffic": "1000+",
       "published_at_raw": "Wed, 30 Dec 2026 04:40:00 -0800",
-      "previous_position": 1,
+      "previous_position": 5,
       "position_delta": -4,
       "status": "continuing"
     },
     {
       "keyword": "山崎賢人",
       "list": "feed",
-      "position": 6,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 04:40:00 -0800",
-      "previous_position": 3,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ファミリーヒストリー",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 04:40:00 -0800",
-      "previous_position": 4,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "最優秀歌唱賞",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "500+",
-      "published_at_raw": "Wed, 30 Dec 2026 04:30:00 -0800",
-      "previous_position": 5,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "フットボールアワー 後藤",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Wed, 30 Dec 2026 04:30:00 -0800",
-      "previous_position": 6,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "エルデンセ",
-      "list": "feed",
       "position": 10,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Wed, 30 Dec 2026 04:30:00 -0800",
-      "previous_position": 7,
-      "position_delta": -3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 04:40:00 -0800",
+      "previous_position": 6,
+      "position_delta": -4,
       "status": "continuing"
     }
   ]
