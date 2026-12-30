@@ -2,88 +2,88 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T23:39:27Z",
-  "previous_observed_at": "2026-12-30T23:24:39Z",
+  "observed_at": "2026-12-30T23:54:37Z",
+  "previous_observed_at": "2026-12-30T23:39:27Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "年末ジャンボ宝くじ",
+      "keyword": "小平奈緒",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Wed, 30 Dec 2026 15:30:00 -0800",
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 15:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "ヒコロヒー",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 15:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "年末ジャンボ宝くじ",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Wed, 30 Dec 2026 15:30:00 -0800",
+      "previous_position": 1,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "米騒動",
       "list": "feed",
-      "position": 2,
+      "position": 4,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 15:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "ラーズ・ヌートバー",
       "list": "feed",
-      "position": 3,
+      "position": 5,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 15:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "宝くじ 当選番号",
       "list": "feed",
-      "position": 4,
+      "position": 6,
       "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 15:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "日本レコード大賞 特別国際音楽賞",
       "list": "feed",
-      "position": 5,
+      "position": 7,
       "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 15:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "佐藤龍之介",
       "list": "feed",
-      "position": 6,
+      "position": 8,
       "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "previous_position": 1,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "大谷翔平",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Wed, 30 Dec 2026 15:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "読売新聞",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "500+",
-      "published_at_raw": "Wed, 30 Dec 2026 15:00:00 -0800",
-      "previous_position": 4,
-      "position_delta": -4,
+      "previous_position": 6,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
@@ -92,18 +92,18 @@
       "position": 9,
       "approx_traffic": "500+",
       "published_at_raw": "Wed, 30 Dec 2026 15:00:00 -0800",
-      "previous_position": 3,
-      "position_delta": -6,
+      "previous_position": 9,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "世帯",
+      "keyword": "大谷翔平",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "100+",
+      "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 15:00:00 -0800",
-      "previous_position": 5,
-      "position_delta": -5,
+      "previous_position": 7,
+      "position_delta": -3,
       "status": "continuing"
     }
   ]

@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T23:39:28Z",
-  "previous_observed_at": "2026-12-30T23:24:40Z",
-  "topic_count": 27,
+  "observed_at": "2026-12-30T23:54:38Z",
+  "previous_observed_at": "2026-12-30T23:39:28Z",
+  "topic_count": 30,
   "topics": [
     {
       "keyword": "キエーザ",
@@ -15,12 +15,12 @@
       "status": "continuing"
     },
     {
-      "keyword": "草津白根山",
+      "keyword": "本白根山",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "違法発砲",
@@ -31,95 +31,95 @@
       "status": "continuing"
     },
     {
-      "keyword": "木曜日の朝",
+      "keyword": "東京2歳優駿牝馬",
       "list": "ranking",
       "position": 4,
-      "previous_position": 6,
-      "position_delta": 2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "私の打ち方",
+      "keyword": "木曜日の朝",
       "list": "ranking",
       "position": 5,
-      "previous_position": 7,
-      "position_delta": 2,
+      "previous_position": 4,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "おばあちゃんの思い出",
       "list": "ranking",
       "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 6,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "今年も終わりか",
       "list": "ranking",
       "position": 7,
-      "previous_position": 9,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "カイセド",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 5,
-      "position_delta": -3,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "大みそかだよドラえもん",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 10,
+      "position": 8,
+      "previous_position": 9,
       "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "アリソン",
+      "keyword": "私の打ち方に似たMリーガーは",
       "list": "ranking",
-      "position": 10,
+      "position": 9,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "ソボスライ",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 8,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
       "keyword": "歌うまおもしろタレント",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 11,
-      "position_delta": -1,
+      "position": 10,
+      "previous_position": 12,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "最後の晦日",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 12,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "髄膜炎",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 16,
+      "position": 11,
+      "previous_position": 13,
       "position_delta": 2,
       "status": "continuing"
     },
     {
+      "keyword": "ロジャーズ",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "意向確認",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
       "keyword": "鹿と衝突",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 15,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "大野智",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -127,39 +127,39 @@
       "status": "new"
     },
     {
-      "keyword": "金の蔵",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 14,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "あと18時間",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 17,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
       "keyword": "今日が最後",
       "list": "ranking",
-      "position": 18,
+      "position": 16,
       "previous_position": 18,
-      "position_delta": 0,
+      "position_delta": 2,
       "status": "continuing"
+    },
+    {
+      "keyword": "湯浅京己",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "あと17時間",
       "list": "ranking",
-      "position": 19,
+      "position": 18,
       "previous_position": 19,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "朝から石破",
+      "keyword": "フライング発表",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "北國新聞",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,15 +167,15 @@
       "status": "new"
     },
     {
-      "keyword": "私の打ち方",
+      "keyword": "東京2歳優駿牝馬",
       "list": "rising",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "おばあちゃんの思い出",
+      "keyword": "大野智",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,23 +183,23 @@
       "status": "new"
     },
     {
-      "keyword": "髄膜炎",
+      "keyword": "意向確認",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "歌うまおもしろタレント",
+      "keyword": "フライング発表",
       "list": "rising",
       "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "朝から石破",
+      "keyword": "私の打ち方に似たMリーガーは",
       "list": "rising",
       "position": 5,
       "previous_position": null,
@@ -207,20 +207,44 @@
       "status": "new"
     },
     {
-      "keyword": "鹿と衝突",
+      "keyword": "おばあちゃんの思い出",
       "list": "rising",
       "position": 6,
+      "previous_position": 2,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "湯浅京己",
+      "list": "rising",
+      "position": 7,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "大みそかだよドラえもん",
+      "keyword": "鹿と衝突",
       "list": "rising",
-      "position": 7,
-      "previous_position": 5,
+      "position": 8,
+      "previous_position": 6,
       "position_delta": -2,
       "status": "continuing"
+    },
+    {
+      "keyword": "北國新聞",
+      "list": "rising",
+      "position": 9,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "今日が最後",
+      "list": "rising",
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
