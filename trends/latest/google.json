@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T04:54:49Z",
-  "previous_observed_at": "2026-12-30T04:39:41Z",
+  "observed_at": "2026-12-30T05:14:12Z",
+  "previous_observed_at": "2026-12-30T04:54:49Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "高市内閣支持率",
+      "keyword": "笠松競馬場",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 21:00:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "火災",
+      "keyword": "笠松競馬",
       "list": "feed",
       "position": 2,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "approx_traffic": "2000+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:50:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "平成ノブシコブシ",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "高市内閣支持率",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "previous_position": 1,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "紅白歌手",
       "list": "feed",
-      "position": 3,
+      "position": 5,
       "approx_traffic": "2000+",
       "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "ブラッド・ピット",
       "list": "feed",
-      "position": 4,
+      "position": 6,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "火災",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "previous_position": 2,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
       "keyword": "歌舞伎町刃物男死亡",
       "list": "feed",
-      "position": 5,
+      "position": 8,
       "approx_traffic": "5000+",
       "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "der zibet ベーシスト hal",
       "list": "feed",
-      "position": 6,
-      "approx_traffic": "500+",
+      "position": 9,
+      "approx_traffic": "1000+",
       "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ヒロミ",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "previous_position": 1,
-      "position_delta": -6,
+      "previous_position": 6,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "ヒョンジン 活動 休止",
       "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "有野 晋哉",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ラランド",
-      "list": "feed",
       "position": 10,
-      "approx_traffic": "100+",
+      "approx_traffic": "500+",
       "published_at_raw": "Tue, 29 Dec 2026 20:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 8,
+      "position_delta": -2,
+      "status": "continuing"
     }
   ]
 }
