@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T08:39:05Z",
-  "previous_observed_at": "2026-12-30T08:29:28Z",
+  "observed_at": "2026-12-30T08:54:18Z",
+  "previous_observed_at": "2026-12-30T08:39:05Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "川口春奈 出産",
+      "keyword": "エビダン",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "50000+",
+      "approx_traffic": "2000+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "流行語大賞 2026",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "紅白司会",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "磯村勇斗",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "紅白歌合戦2026 出演者",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "5000+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "川口春奈",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "5000+",
       "published_at_raw": "Wed, 30 Dec 2026 00:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "川口春奈 出産",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "5000+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:30:00 -0800",
+      "previous_position": 1,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "安住紳一郎",
       "list": "feed",
-      "position": 2,
+      "position": 8,
       "approx_traffic": "500+",
       "published_at_raw": "Wed, 30 Dec 2026 00:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "小関裕太",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 00:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "板倉滉",
       "list": "feed",
-      "position": 4,
+      "position": 9,
       "approx_traffic": "500+",
       "published_at_raw": "Wed, 30 Dec 2026 00:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
-      "keyword": "広瀬アリス",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 00:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "紅白 司会",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 00:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "サカナクション山口一郎のオールナイトニッポン",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Wed, 30 Dec 2026 00:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "今日の番組表",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 00:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "シント=トロイデンvv",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 00:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "イ・ミンジョン",
+      "keyword": "小関裕太",
       "list": "feed",
       "position": 10,
       "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 00:10:00 -0800",
-      "previous_position": 1,
-      "position_delta": -9,
+      "published_at_raw": "Wed, 30 Dec 2026 00:30:00 -0800",
+      "previous_position": 3,
+      "position_delta": -7,
       "status": "continuing"
     }
   ]
