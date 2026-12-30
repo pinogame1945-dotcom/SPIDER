@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-30T08:17:36Z",
-  "previous_observed_at": "2026-12-30T07:53:59Z",
+  "observed_at": "2026-12-30T08:29:28Z",
+  "previous_observed_at": "2026-12-30T08:17:36Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "オートレース",
+      "keyword": "イ・ミンジョン",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "500+",
-      "published_at_raw": "Wed, 30 Dec 2026 00:00:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "今日のテレビ",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "オートレース",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 00:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "算数",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "200+",
+      "position": 4,
+      "approx_traffic": "500+",
       "published_at_raw": "Wed, 30 Dec 2026 00:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "レコ大 ebidan",
       "list": "feed",
-      "position": 3,
-      "approx_traffic": "100+",
+      "position": 5,
+      "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 00:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "住之江競艇",
       "list": "feed",
-      "position": 4,
+      "position": 6,
       "approx_traffic": "2000+",
       "published_at_raw": "Tue, 29 Dec 2026 23:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "三山凌輝 趣里",
       "list": "feed",
-      "position": 5,
-      "approx_traffic": "200+",
+      "position": 7,
+      "approx_traffic": "500+",
       "published_at_raw": "Tue, 29 Dec 2026 23:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "メッシ 移籍",
       "list": "feed",
-      "position": 6,
+      "position": 8,
       "approx_traffic": "100+",
       "published_at_raw": "Tue, 29 Dec 2026 23:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 6,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "競輪グランプリ結果",
       "list": "feed",
-      "position": 7,
+      "position": 9,
       "approx_traffic": "5000+",
       "published_at_raw": "Tue, 29 Dec 2026 23:40:00 -0800",
-      "previous_position": 1,
-      "position_delta": -6,
+      "previous_position": 7,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "浦野芽良",
       "list": "feed",
-      "position": 8,
+      "position": 10,
       "approx_traffic": "200+",
       "published_at_raw": "Tue, 29 Dec 2026 23:40:00 -0800",
-      "previous_position": 2,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "国際宇宙ステーション",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Tue, 29 Dec 2026 23:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "apple 初 売り 2027",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "100+",
-      "published_at_raw": "Tue, 29 Dec 2026 23:40:00 -0800",
-      "previous_position": 3,
-      "position_delta": -7,
+      "previous_position": 8,
+      "position_delta": -2,
       "status": "continuing"
     }
   ]
