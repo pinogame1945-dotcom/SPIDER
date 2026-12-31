@@ -2,14 +2,64 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T13:53:57Z",
-  "previous_observed_at": "2026-12-31T13:39:05Z",
+  "observed_at": "2026-12-31T14:14:22Z",
+  "previous_observed_at": "2026-12-31T13:53:57Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "wbc",
+      "keyword": "山口一郎",
       "list": "feed",
       "position": 1,
+      "approx_traffic": "5000+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ホロライブ",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ロイヤルファミリー",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "b'z",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "10000+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "wbc",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:40:00 -0800",
+      "previous_position": 1,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ウマ娘 モーリス",
+      "list": "feed",
+      "position": 6,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 05:40:00 -0800",
       "previous_position": null,
@@ -19,92 +69,42 @@
     {
       "keyword": "くまモン",
       "list": "feed",
-      "position": 2,
+      "position": 7,
       "approx_traffic": "500+",
       "published_at_raw": "Thu, 31 Dec 2026 05:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "バウンティ",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Thu, 31 Dec 2026 05:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "中島みゆき",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Thu, 31 Dec 2026 05:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "キテレツ",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Thu, 31 Dec 2026 05:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ラジコ",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 05:30:00 -0800",
-      "previous_position": 1,
+      "previous_position": 2,
       "position_delta": -5,
       "status": "continuing"
     },
     {
-      "keyword": "ラジオ",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 05:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "岡田芽依",
+      "keyword": "バウンティ",
       "list": "feed",
       "position": 8,
-      "approx_traffic": "500+",
+      "approx_traffic": "1000+",
       "published_at_raw": "Thu, 31 Dec 2026 05:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
-      "keyword": "宇都宮隆",
+      "keyword": "中島みゆき",
       "list": "feed",
       "position": 9,
-      "approx_traffic": "20000+",
-      "published_at_raw": "Thu, 31 Dec 2026 05:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "approx_traffic": "2000+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:30:00 -0800",
+      "previous_position": 4,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
-      "keyword": "人生を語らず",
+      "keyword": "キテレツ",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "20000+",
-      "published_at_raw": "Thu, 31 Dec 2026 05:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "approx_traffic": "2000+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:30:00 -0800",
+      "previous_position": 5,
+      "position_delta": -5,
+      "status": "continuing"
     }
   ]
 }
