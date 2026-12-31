@@ -2,20 +2,20 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T21:53:50Z",
-  "previous_observed_at": "2026-12-31T21:39:17Z",
-  "topic_count": 27,
+  "observed_at": "2026-12-31T22:12:47Z",
+  "previous_observed_at": "2026-12-31T21:53:50Z",
+  "topic_count": 30,
   "topics": [
     {
       "keyword": "齋藤飛鳥",
       "list": "ranking",
       "position": 1,
-      "previous_position": 2,
-      "position_delta": 1,
+      "previous_position": 1,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "ことよろです",
+      "keyword": "飛鳥ちゃん",
       "list": "ranking",
       "position": 2,
       "previous_position": 3,
@@ -23,36 +23,36 @@
       "status": "continuing"
     },
     {
-      "keyword": "飛鳥ちゃん",
+      "keyword": "ことよろです",
       "list": "ranking",
       "position": 3,
-      "previous_position": 8,
-      "position_delta": 5,
+      "previous_position": 2,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "あけおメェ〜",
       "list": "ranking",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "ピーチティーとピーチパイ",
+      "keyword": "シティーハンター2",
       "list": "ranking",
       "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "謹賀新年ラブリーズン",
+      "keyword": "初日の出ライブ",
       "list": "ranking",
       "position": 6,
-      "previous_position": 1,
-      "position_delta": -5,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "都丸紗也華",
@@ -63,15 +63,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "BREAKERZ",
+      "keyword": "齋藤飛鳥さん",
       "list": "ranking",
       "position": 8,
-      "previous_position": 9,
-      "position_delta": 1,
+      "previous_position": 13,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
-      "keyword": "メイク落とし",
+      "keyword": "あけましておめでとうございます2027",
       "list": "ranking",
       "position": 9,
       "previous_position": 10,
@@ -79,55 +79,55 @@
       "status": "continuing"
     },
     {
-      "keyword": "あけましておめでとうございます2027",
+      "keyword": "初日の出中継",
       "list": "ranking",
       "position": 10,
-      "previous_position": 12,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "古びた厭世で悦に浸ってる",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 4,
-      "position_delta": -7,
-      "status": "continuing"
-    },
-    {
-      "keyword": "伽藍の堂",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 11,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "齋藤飛鳥さん",
-      "list": "ranking",
-      "position": 13,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "千葉県東方沖",
+      "keyword": "2687年",
       "list": "ranking",
-      "position": 14,
+      "position": 11,
       "previous_position": 15,
-      "position_delta": 1,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
-      "keyword": "2687年",
+      "keyword": "千葉県東方沖",
       "list": "ranking",
-      "position": 15,
-      "previous_position": 17,
+      "position": 12,
+      "previous_position": 14,
       "position_delta": 2,
       "status": "continuing"
     },
     {
+      "keyword": "伽藍の堂",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 12,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
       "keyword": "3027年",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 16,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "変わらぬお付き合いのほど",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "富士山上空",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -135,39 +135,39 @@
       "status": "new"
     },
     {
-      "keyword": "早起きせっかくグルメ",
+      "keyword": "第四魔法",
       "list": "ranking",
       "position": 17,
-      "previous_position": 16,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ブットンダ",
+      "keyword": "不安を希望",
       "list": "ranking",
       "position": 18,
-      "previous_position": 14,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "両片想い",
+      "keyword": "幸せを招く",
       "list": "ranking",
       "position": 19,
-      "previous_position": 13,
-      "position_delta": -6,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "良いお正月をお過ごしください",
       "list": "ranking",
       "position": 20,
-      "previous_position": 18,
-      "position_delta": -2,
+      "previous_position": 20,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "3027年",
+      "keyword": "シティーハンター2",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "齋藤飛鳥さん",
+      "keyword": "初日の出中継",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,44 +183,68 @@
       "status": "new"
     },
     {
-      "keyword": "飛鳥ちゃん",
+      "keyword": "初日の出ライブ",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "齋藤飛鳥",
+      "keyword": "変わらぬお付き合いのほど",
       "list": "rising",
       "position": 4,
-      "previous_position": 1,
-      "position_delta": -3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "早起きせっかくグルメ",
+      "keyword": "幸せを招く",
       "list": "rising",
       "position": 5,
-      "previous_position": 3,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "謹賀新年ラブリーズン",
+      "keyword": "富士山上空",
       "list": "rising",
       "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "不安を希望",
+      "list": "rising",
+      "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "3027年",
+      "list": "rising",
+      "position": 8,
+      "previous_position": 1,
+      "position_delta": -7,
       "status": "continuing"
     },
     {
-      "keyword": "2687年",
+      "keyword": "齋藤飛鳥さん",
       "list": "rising",
-      "position": 7,
-      "previous_position": 7,
-      "position_delta": 0,
+      "position": 9,
+      "previous_position": 2,
+      "position_delta": -7,
       "status": "continuing"
+    },
+    {
+      "keyword": "第四魔法",
+      "list": "rising",
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
