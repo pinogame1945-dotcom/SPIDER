@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T05:14:04Z",
-  "previous_observed_at": "2026-12-31T04:54:14Z",
-  "topic_count": 22,
+  "observed_at": "2026-12-31T05:25:44Z",
+  "previous_observed_at": "2026-12-31T05:14:04Z",
+  "topic_count": 24,
   "topics": [
     {
       "keyword": "CDTVライブ!ライブ!",
@@ -47,19 +47,19 @@
       "status": "continuing"
     },
     {
-      "keyword": "リプトン",
+      "keyword": "カラスバさん",
       "list": "ranking",
       "position": 6,
-      "previous_position": 6,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "爛爛LOVE",
+      "keyword": "リプトン",
       "list": "ranking",
       "position": 7,
-      "previous_position": 7,
-      "position_delta": 0,
+      "previous_position": 6,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
@@ -71,23 +71,23 @@
       "status": "continuing"
     },
     {
-      "keyword": "男性トイレ",
+      "keyword": "爛爛LOVE",
       "list": "ranking",
       "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 7,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "ポケモンマスターズ",
       "list": "ranking",
       "position": 10,
-      "previous_position": 11,
-      "position_delta": 1,
+      "previous_position": 10,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "古書店街の橋姫",
+      "keyword": "男性トイレ",
       "list": "ranking",
       "position": 11,
       "previous_position": 9,
@@ -98,68 +98,68 @@
       "keyword": "興津さん",
       "list": "ranking",
       "position": 12,
-      "previous_position": 10,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "午前4時",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 13,
+      "previous_position": 12,
       "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "涙サプライズ",
+      "keyword": "古書店街の橋姫",
       "list": "ranking",
-      "position": 14,
-      "previous_position": 12,
+      "position": 13,
+      "previous_position": 11,
       "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "お相手は一般の方",
       "list": "ranking",
-      "position": 15,
-      "previous_position": 14,
-      "position_delta": -1,
+      "position": 14,
+      "previous_position": 15,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "OBF",
+      "keyword": "午前4時",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 13,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "涙サプライズ",
       "list": "ranking",
       "position": 16,
-      "previous_position": 16,
-      "position_delta": 0,
+      "previous_position": 14,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "セヴェリアン",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": 20,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "エルマンガルド",
       "list": "ranking",
-      "position": 17,
+      "position": 18,
       "previous_position": 17,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "加藤英美里",
       "list": "ranking",
-      "position": 18,
-      "previous_position": 18,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ひつじ年",
-      "list": "ranking",
       "position": 19,
-      "previous_position": 20,
-      "position_delta": 1,
+      "previous_position": 18,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "セヴェリアン",
+      "keyword": "テレビ初歌唱",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "男性トイレ",
+      "keyword": "カラスバさん",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,12 +175,28 @@
       "status": "new"
     },
     {
-      "keyword": "セヴェリアン",
+      "keyword": "テレビ初歌唱",
       "list": "rising",
       "position": 2,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "男性トイレ",
+      "list": "rising",
+      "position": 3,
+      "previous_position": 1,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "セヴェリアン",
+      "list": "rising",
+      "position": 4,
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
     }
   ]
 }
