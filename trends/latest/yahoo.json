@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T20:54:38Z",
-  "previous_observed_at": "2026-12-31T20:38:54Z",
-  "topic_count": 29,
+  "observed_at": "2026-12-31T21:12:01Z",
+  "previous_observed_at": "2026-12-31T20:54:38Z",
+  "topic_count": 27,
   "topics": [
     {
       "keyword": "メェ",
@@ -15,7 +15,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "古びた厭世で悦に浸ってる",
+      "keyword": "ことよろです",
       "list": "ranking",
       "position": 2,
       "previous_position": 3,
@@ -23,7 +23,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "ことよろです",
+      "keyword": "古びた厭世で悦に浸ってる",
       "list": "ranking",
       "position": 3,
       "previous_position": 2,
@@ -42,84 +42,84 @@
       "keyword": "ピーチティーとピーチパイ",
       "list": "ranking",
       "position": 5,
-      "previous_position": 7,
-      "position_delta": 2,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "BREAKERZ",
       "list": "ranking",
       "position": 6,
-      "previous_position": 8,
-      "position_delta": 2,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "5時まで",
+      "keyword": "「白い恋人達",
       "list": "ranking",
       "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ガールズガールズ",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 15,
-      "position_delta": 7,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "めぇ",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 10,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "都丸紗也華",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 11,
+      "position": 8,
+      "previous_position": 9,
       "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "メイク落とし",
       "list": "ranking",
+      "position": 9,
+      "previous_position": 11,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "都丸紗也華",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 10,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ガールズガールズ",
+      "list": "ranking",
       "position": 11,
-      "previous_position": 12,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "真性悪魔",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 13,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "IROHA(ILLIT)",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 17,
-      "position_delta": 4,
+      "previous_position": 8,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "伽藍の堂",
       "list": "ranking",
-      "position": 14,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 12,
+      "previous_position": 14,
+      "position_delta": 2,
+      "status": "continuing"
     },
     {
       "keyword": "あけましておめでとうございます2027",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 15,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ブットンダ",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 16,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "千葉県東方沖",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -127,23 +127,23 @@
       "status": "new"
     },
     {
-      "keyword": "ブットンダ",
+      "keyword": "真性悪魔",
       "list": "ranking",
       "position": 16,
+      "previous_position": 12,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "なかるてぃん",
+      "list": "ranking",
+      "position": 17,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "礼儀正しく",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 18,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "もあすた",
+      "keyword": "両片想い",
       "list": "ranking",
       "position": 18,
       "previous_position": null,
@@ -151,7 +151,7 @@
       "status": "new"
     },
     {
-      "keyword": "ももかわいい",
+      "keyword": "脆弱性",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,7 +159,7 @@
       "status": "new"
     },
     {
-      "keyword": "華麗なるリベンジャー",
+      "keyword": "早起きせっかくグルメ",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,23 +167,23 @@
       "status": "new"
     },
     {
-      "keyword": "めぇ",
+      "keyword": "「白い恋人達",
       "list": "rising",
       "position": 1,
-      "previous_position": 2,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "5時まで",
+      "keyword": "脆弱性",
       "list": "rising",
       "position": 2,
-      "previous_position": 3,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "あけましておめでとうございます2027",
+      "keyword": "早起きせっかくグルメ",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,23 +191,23 @@
       "status": "new"
     },
     {
-      "keyword": "都丸紗也華",
+      "keyword": "なかるてぃん",
       "list": "rising",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ブットンダ",
-      "list": "rising",
-      "position": 5,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "もあすた",
+      "keyword": "めぇ",
+      "list": "rising",
+      "position": 5,
+      "previous_position": 1,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "千葉県東方沖",
       "list": "rising",
       "position": 6,
       "previous_position": null,
@@ -215,28 +215,12 @@
       "status": "new"
     },
     {
-      "keyword": "IROHA(ILLIT)",
+      "keyword": "あけましておめでとうございます2027",
       "list": "rising",
       "position": 7,
-      "previous_position": 6,
-      "position_delta": -1,
+      "previous_position": 3,
+      "position_delta": -4,
       "status": "continuing"
-    },
-    {
-      "keyword": "伽藍の堂",
-      "list": "rising",
-      "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ももかわいい",
-      "list": "rising",
-      "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
     }
   ]
 }
