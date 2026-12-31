@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T16:54:10Z",
-  "previous_observed_at": "2026-12-31T16:39:16Z",
+  "observed_at": "2026-12-31T17:12:28Z",
+  "previous_observed_at": "2026-12-31T16:54:10Z",
   "topic_count": 10,
   "topics": [
     {
@@ -12,25 +12,25 @@
       "position": 1,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 08:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "森保一",
+      "keyword": "天海祐希",
       "list": "feed",
       "position": 2,
-      "approx_traffic": "200+",
+      "approx_traffic": "2000+",
       "published_at_raw": "Thu, 31 Dec 2026 08:20:00 -0800",
       "previous_position": 3,
       "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "天海祐希",
+      "keyword": "森保一",
       "list": "feed",
       "position": 3,
-      "approx_traffic": "2000+",
+      "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 08:20:00 -0800",
       "previous_position": 2,
       "position_delta": -1,
@@ -77,33 +77,33 @@
       "status": "continuing"
     },
     {
-      "keyword": "start",
+      "keyword": "インプレッサ",
       "list": "feed",
       "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
-      "previous_position": 8,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "インプレッサ",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
-      "previous_position": 10,
+      "previous_position": 9,
       "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "鬼滅の刃",
       "list": "feed",
-      "position": 10,
+      "position": 9,
       "approx_traffic": "500+",
       "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
-      "previous_position": 9,
-      "position_delta": -1,
+      "previous_position": 10,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "start",
+      "list": "feed",
+      "position": 10,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
+      "previous_position": 8,
+      "position_delta": -2,
       "status": "continuing"
     }
   ]
