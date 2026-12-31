@@ -2,14 +2,34 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T22:39:20Z",
-  "previous_observed_at": "2026-12-31T22:24:26Z",
+  "observed_at": "2026-12-31T22:54:37Z",
+  "previous_observed_at": "2026-12-31T22:39:20Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "새해 첫날",
+      "keyword": "スター・ウォーズ",
       "list": "feed",
       "position": 1,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "九州自動車道",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ナスダック100指数",
+      "list": "feed",
+      "position": 3,
       "approx_traffic": "500+",
       "published_at_raw": "Thu, 31 Dec 2026 14:30:00 -0800",
       "previous_position": null,
@@ -17,39 +37,49 @@
       "status": "new"
     },
     {
+      "keyword": "새해 첫날",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:30:00 -0800",
+      "previous_position": 1,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
       "keyword": "マック",
       "list": "feed",
-      "position": 2,
+      "position": 5,
       "approx_traffic": "5000+",
       "published_at_raw": "Thu, 31 Dec 2026 14:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "望月理恵",
       "list": "feed",
-      "position": 3,
+      "position": 6,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 14:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "ナスダック総合指数",
       "list": "feed",
-      "position": 4,
-      "approx_traffic": "200+",
+      "position": 7,
+      "approx_traffic": "500+",
       "published_at_raw": "Thu, 31 Dec 2026 14:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
-      "keyword": "高速道路 渋滞情報",
+      "keyword": "パク・ボゴム",
       "list": "feed",
-      "position": 5,
+      "position": 8,
       "approx_traffic": "100+",
       "published_at_raw": "Thu, 31 Dec 2026 14:20:00 -0800",
       "previous_position": null,
@@ -59,51 +89,21 @@
     {
       "keyword": "向井慧",
       "list": "feed",
-      "position": 6,
+      "position": 9,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 14:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": -5,
+      "previous_position": 6,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "捜査",
       "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 14:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "吉田 拓郎",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "20000+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ユニクロ新年祭",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
-      "previous_position": 4,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "太陽",
-      "list": "feed",
       "position": 10,
       "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
-      "previous_position": 3,
-      "position_delta": -7,
+      "published_at_raw": "Thu, 31 Dec 2026 14:00:00 -0800",
+      "previous_position": 7,
+      "position_delta": -3,
       "status": "continuing"
     }
   ]
