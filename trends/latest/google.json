@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T04:54:13Z",
-  "previous_observed_at": "2026-12-31T04:39:17Z",
+  "observed_at": "2026-12-31T05:14:03Z",
+  "previous_observed_at": "2026-12-31T04:54:13Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "golden sixtones",
+      "keyword": "飲酒運転",
       "list": "feed",
       "position": 1,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Wed, 30 Dec 2026 20:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "上沼恵美子",
+      "list": "feed",
+      "position": 2,
       "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 20:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "全国大学ラグビー フットボール 選手権大会",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 20:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "原田龍二",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 20:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "鹿島学園",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 20:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "本塁打",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 20:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "スタバ",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "2000+",
       "published_at_raw": "Wed, 30 Dec 2026 20:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "那須塩原駅",
+      "keyword": "高校サッカー トーナメント表",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "200+",
+      "position": 8,
+      "approx_traffic": "1000+",
       "published_at_raw": "Wed, 30 Dec 2026 20:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "golden sixtones",
+      "list": "feed",
+      "position": 9,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 20:40:00 -0800",
+      "previous_position": 1,
+      "position_delta": -8,
+      "status": "continuing"
     },
     {
       "keyword": "中村 江里子",
       "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 20:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ムーキー・ベッツ",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 20:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "全国サッカー選手権 2026",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 20:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "梅野源治",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "500+",
-      "published_at_raw": "Wed, 30 Dec 2026 20:30:00 -0800",
-      "previous_position": 1,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "天童よしみ",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "10000+",
-      "published_at_raw": "Wed, 30 Dec 2026 20:30:00 -0800",
-      "previous_position": 2,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "マイルズ・ブリッジズ",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 20:30:00 -0800",
-      "previous_position": 3,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "イモトアヤコ",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 20:30:00 -0800",
-      "previous_position": 4,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "オールスター体育祭",
-      "list": "feed",
       "position": 10,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 20:30:00 -0800",
-      "previous_position": 5,
-      "position_delta": -5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 20:40:00 -0800",
+      "previous_position": 3,
+      "position_delta": -7,
       "status": "continuing"
     }
   ]
