@@ -2,121 +2,121 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T20:25:05Z",
-  "previous_observed_at": "2026-12-31T20:13:34Z",
-  "topic_count": 26,
+  "observed_at": "2026-12-31T20:38:54Z",
+  "previous_observed_at": "2026-12-31T20:25:05Z",
+  "topic_count": 28,
   "topics": [
     {
       "keyword": "メェ",
       "list": "ranking",
       "position": 1,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "礼儀正しく",
-      "list": "ranking",
-      "position": 2,
-      "previous_position": 2,
+      "previous_position": 1,
       "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ことよろです",
       "list": "ranking",
-      "position": 3,
-      "previous_position": 5,
-      "position_delta": 2,
+      "position": 2,
+      "previous_position": 3,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "古びた厭世で悦に浸ってる",
       "list": "ranking",
-      "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
+      "position": 3,
+      "previous_position": 4,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "あけおメェ〜",
       "list": "ranking",
-      "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "「白い恋人達",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 7,
+      "position": 4,
+      "previous_position": 5,
       "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "5時まで",
       "list": "ranking",
-      "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 5,
+      "previous_position": 7,
+      "position_delta": 2,
+      "status": "continuing"
     },
     {
-      "keyword": "BREAKERZ",
+      "keyword": "「白い恋人達",
       "list": "ranking",
-      "position": 8,
+      "position": 6,
       "previous_position": 6,
-      "position_delta": -2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ピーチティーとピーチパイ",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
+      "position": 7,
+      "previous_position": 9,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "真性悪魔",
+      "keyword": "BREAKERZ",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 11,
-      "position_delta": 1,
+      "position": 8,
+      "previous_position": 8,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "田中笑太郎",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 13,
+      "position": 9,
+      "previous_position": 11,
       "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "27秒",
+      "keyword": "めぇ",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 9,
-      "position_delta": -3,
-      "status": "continuing"
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "カステラリーダー",
+      "keyword": "都丸紗也華",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 4,
-      "position_delta": -9,
+      "position": 11,
+      "previous_position": 16,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
       "keyword": "メイク落とし",
       "list": "ranking",
-      "position": 14,
+      "position": 12,
       "previous_position": 14,
-      "position_delta": 0,
+      "position_delta": 2,
       "status": "continuing"
+    },
+    {
+      "keyword": "真性悪魔",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 10,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "両片想い",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "ガールズガールズ",
@@ -127,7 +127,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "都丸紗也華",
+      "keyword": "CDTVライブ!ライブ! 年越し",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -135,39 +135,39 @@
       "status": "new"
     },
     {
-      "keyword": "クリフハンガー",
+      "keyword": "IROHA(ILLIT)",
       "list": "ranking",
       "position": 17,
-      "previous_position": 12,
-      "position_delta": -5,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "LDH選抜",
+      "keyword": "礼儀正しく",
       "list": "ranking",
       "position": 18,
-      "previous_position": 18,
-      "position_delta": 0,
+      "previous_position": 2,
+      "position_delta": -16,
       "status": "continuing"
     },
     {
-      "keyword": "竹内朱莉",
+      "keyword": "柚葉ちゃん",
       "list": "ranking",
       "position": 19,
-      "previous_position": 10,
-      "position_delta": -9,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "化学的去勢治療",
+      "keyword": "がるちゃん",
       "list": "ranking",
       "position": 20,
-      "previous_position": 17,
-      "position_delta": -3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "5時まで",
+      "keyword": "CDTVライブ!ライブ! 年越し",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "都丸紗也華",
+      "keyword": "めぇ",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,36 +183,52 @@
       "status": "new"
     },
     {
-      "keyword": "ことよろです",
+      "keyword": "5時まで",
       "list": "rising",
       "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
+      "previous_position": 1,
+      "position_delta": -2,
       "status": "continuing"
+    },
+    {
+      "keyword": "都丸紗也華",
+      "list": "rising",
+      "position": 4,
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "両片想い",
+      "list": "rising",
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "IROHA(ILLIT)",
+      "list": "rising",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "田中笑太郎",
       "list": "rising",
-      "position": 4,
+      "position": 7,
       "previous_position": 4,
-      "position_delta": 0,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "ガールズガールズ",
+      "keyword": "柚葉ちゃん",
       "list": "rising",
-      "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "メイク落とし",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 7,
-      "position_delta": 1,
-      "status": "continuing"
+      "position": 8,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
