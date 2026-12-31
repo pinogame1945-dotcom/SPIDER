@@ -2,16 +2,26 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T02:39:37Z",
-  "previous_observed_at": "2026-12-31T02:29:58Z",
+  "observed_at": "2026-12-31T02:54:17Z",
+  "previous_observed_at": "2026-12-31T02:39:37Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "上方漫才トラディショナル",
+      "keyword": "カウントダウン",
       "list": "feed",
       "position": 1,
       "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
+      "published_at_raw": "Wed, 30 Dec 2026 18:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "マクド",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 18:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -19,91 +29,81 @@
     {
       "keyword": "総領事",
       "list": "feed",
-      "position": 2,
+      "position": 3,
       "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "上方漫才トラディショナル",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
+      "previous_position": 1,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "アベマ",
       "list": "feed",
-      "position": 3,
+      "position": 5,
       "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "労働災害",
       "list": "feed",
-      "position": 4,
-      "approx_traffic": "100+",
+      "position": 6,
+      "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "シャーロック",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "神村学園 サッカー",
       "list": "feed",
-      "position": 6,
+      "position": 7,
       "approx_traffic": "200+",
       "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 6,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "シャーロック",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
+      "previous_position": 5,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "長谷川唯",
       "list": "feed",
-      "position": 7,
+      "position": 9,
       "approx_traffic": "100+",
       "published_at_raw": "Wed, 30 Dec 2026 18:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 7,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "マック メニュー",
       "list": "feed",
-      "position": 8,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Wed, 30 Dec 2026 18:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "mbc 歌謡大祭典",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 18:20:00 -0800",
-      "previous_position": 1,
-      "position_delta": -8,
-      "status": "continuing"
-    },
-    {
-      "keyword": "実写",
-      "list": "feed",
       "position": 10,
       "approx_traffic": "2000+",
-      "published_at_raw": "Wed, 30 Dec 2026 18:10:00 -0800",
-      "previous_position": 2,
-      "position_delta": -8,
+      "published_at_raw": "Wed, 30 Dec 2026 18:20:00 -0800",
+      "previous_position": 8,
+      "position_delta": -2,
       "status": "continuing"
     }
   ]
