@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T06:54:56Z",
-  "previous_observed_at": "2026-12-31T06:45:56Z",
+  "observed_at": "2026-12-31T07:14:54Z",
+  "previous_observed_at": "2026-12-31T06:54:56Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "ヒロヤ",
+      "keyword": "厄年",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:30:00 -0800",
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "宮島競艇",
-      "list": "feed",
-      "position": 2,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:30:00 -0800",
-      "previous_position": 3,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "議事録",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:20:00 -0800",
-      "previous_position": 4,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "富山第一",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:20:00 -0800",
-      "previous_position": 6,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "大分県",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:20:00 -0800",
-      "previous_position": 7,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "永代供養",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:20:00 -0800",
-      "previous_position": 5,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "多摩川競艇",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:10:00 -0800",
-      "previous_position": 8,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ヒロド歩美",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:10:00 -0800",
-      "previous_position": 9,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "神村学園サッカー",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "100+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:10:00 -0800",
-      "previous_position": 10,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "出川哲朗",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 22:00:00 -0800",
+      "approx_traffic": "1000+",
+      "published_at_raw": "Wed, 30 Dec 2026 23:00:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "nhk one",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 23:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "塙元輝",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 23:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "西日本新聞",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 23:00:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "藤田敦史",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 22:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "星稜高校",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 22:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "戸田競艇",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 22:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "パトリック・ウィズダム",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 22:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "プロスピ",
+      "list": "feed",
+      "position": 9,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 22:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ヒロヤ",
+      "list": "feed",
+      "position": 10,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 22:30:00 -0800",
+      "previous_position": 1,
+      "position_delta": -9,
+      "status": "continuing"
     }
   ]
 }
