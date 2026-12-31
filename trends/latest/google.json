@@ -2,109 +2,109 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T15:25:24Z",
-  "previous_observed_at": "2026-12-31T15:12:56Z",
+  "observed_at": "2026-12-31T15:39:00Z",
+  "previous_observed_at": "2026-12-31T15:25:24Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "はじめ しゃ ちょ ー 宝くじ",
+      "keyword": "2027年 運勢",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "approx_traffic": "2000+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "福袋 2027",
+      "keyword": "江藤愛",
       "list": "feed",
       "position": 2,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "approx_traffic": "5000+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "gmoアリーナさいたま",
+      "keyword": "bet",
       "list": "feed",
       "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "モンスト サーティーン",
+      "keyword": "west",
       "list": "feed",
       "position": 4,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "年越し 花火",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "今日",
-      "list": "feed",
-      "position": 6,
       "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": 4,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "令和",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": 5,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "countdown japan 26/27",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": 3,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "カウントダウン 花火",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "年越し 花火 東京",
+      "keyword": "藤井流星",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "重岡大毅",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "2000+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "占い 2027",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ツインズ",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "twin",
+      "list": "feed",
+      "position": 9,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "meta",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": 7,
-      "position_delta": -3,
-      "status": "continuing"
+      "approx_traffic": "100+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
