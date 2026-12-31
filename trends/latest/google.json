@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T15:54:17Z",
-  "previous_observed_at": "2026-12-31T15:39:00Z",
+  "observed_at": "2026-12-31T16:14:34Z",
+  "previous_observed_at": "2026-12-31T15:54:17Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "芸能人 結婚",
+      "keyword": "new year's day",
       "list": "feed",
       "position": 1,
       "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
+      "published_at_raw": "Thu, 31 Dec 2026 08:00:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "天皇杯 決勝",
+      "keyword": "ジョイマン",
       "list": "feed",
       "position": 2,
       "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
+      "published_at_raw": "Thu, 31 Dec 2026 08:00:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "年明け 花火",
+      "keyword": "start",
       "list": "feed",
       "position": 3,
       "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
+      "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "吉田羊",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "鬼滅の刃",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "インプレッサ",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "マサムネ",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "芸能人 結婚",
+      "list": "feed",
+      "position": 8,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
+      "previous_position": 1,
+      "position_delta": -7,
+      "status": "continuing"
     },
     {
       "keyword": "両国国技館",
       "list": "feed",
-      "position": 4,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "スターウォーズ",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "100+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "退場",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "100+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ドラクエウォーク ガチャ",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "コナミ",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "菜々緒",
-      "list": "feed",
       "position": 9,
-      "approx_traffic": "100+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
+      "previous_position": 4,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
-      "keyword": "2027年 運勢",
+      "keyword": "天皇杯 決勝",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:20:00 -0800",
-      "previous_position": 1,
-      "position_delta": -9,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:40:00 -0800",
+      "previous_position": 2,
+      "position_delta": -8,
       "status": "continuing"
     }
   ]
