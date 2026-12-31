@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T19:24:25Z",
-  "previous_observed_at": "2026-12-31T19:11:10Z",
-  "topic_count": 32,
+  "observed_at": "2026-12-31T19:39:21Z",
+  "previous_observed_at": "2026-12-31T19:24:25Z",
+  "topic_count": 30,
   "topics": [
     {
       "keyword": "謹賀新年ラブリーズン",
@@ -26,60 +26,60 @@
       "keyword": "礼儀正しく",
       "list": "ranking",
       "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "メェ",
       "list": "ranking",
       "position": 4,
-      "previous_position": 7,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "福袋開封",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 3,
-      "position_delta": -2,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "カステラリーダー",
       "list": "ranking",
-      "position": 6,
-      "previous_position": 8,
-      "position_delta": 2,
+      "position": 5,
+      "previous_position": 6,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "古びた厭世で悦に浸ってる",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 12,
-      "position_delta": 5,
+      "position": 6,
+      "previous_position": 7,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "竹内朱莉",
       "list": "ranking",
-      "position": 8,
-      "previous_position": 10,
-      "position_delta": 2,
+      "position": 7,
+      "previous_position": 8,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "朝ガロ運試し",
+      "keyword": "規則正しい生活",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 12,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "京ジェ",
       "list": "ranking",
       "position": 9,
-      "previous_position": 6,
-      "position_delta": -3,
+      "previous_position": 13,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
-      "keyword": "太智",
+      "keyword": "「白い恋人達",
       "list": "ranking",
       "position": 10,
       "previous_position": 11,
@@ -87,47 +87,47 @@
       "status": "continuing"
     },
     {
-      "keyword": "「白い恋人達",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 20,
-      "position_delta": 9,
-      "status": "continuing"
-    },
-    {
-      "keyword": "規則正しい生活",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 16,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "京ジェ",
-      "list": "ranking",
-      "position": 13,
-      "previous_position": 15,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
       "keyword": "食べられちゃった",
       "list": "ranking",
-      "position": 14,
+      "position": 11,
       "previous_position": 14,
-      "position_delta": 0,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
-      "keyword": "夢の続き",
+      "keyword": "27秒",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 19,
+      "position_delta": 7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "あけおメェ〜",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "福袋開封",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 5,
+      "position_delta": -9,
+      "status": "continuing"
+    },
+    {
+      "keyword": "BREAKERZ",
       "list": "ranking",
       "position": 15,
-      "previous_position": 9,
-      "position_delta": -6,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "最高の後輩",
+      "keyword": "ピーチティーとピーチパイ",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -135,47 +135,47 @@
       "status": "new"
     },
     {
-      "keyword": "去年のカウコン",
+      "keyword": "真性悪魔",
       "list": "ranking",
       "position": 17,
+      "previous_position": 20,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "オリジナルフェイク",
+      "list": "ranking",
+      "position": 18,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "最高の後輩",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": 16,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "カウコン 2026",
       "list": "ranking",
-      "position": 18,
-      "previous_position": 13,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "27秒",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "真性悪魔",
-      "list": "ranking",
       "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 18,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "礼儀正しく",
       "list": "rising",
       "position": 1,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "去年のカウコン",
+      "keyword": "あけおメェ〜",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -186,81 +186,65 @@
       "keyword": "最高の後輩",
       "list": "rising",
       "position": 3,
+      "previous_position": 3,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "BREAKERZ",
+      "list": "rising",
+      "position": 4,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "太智",
+      "keyword": "ピーチティーとピーチパイ",
       "list": "rising",
-      "position": 4,
-      "previous_position": 2,
-      "position_delta": -2,
-      "status": "continuing"
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "古びた厭世で悦に浸ってる",
       "list": "rising",
-      "position": 5,
-      "previous_position": 4,
+      "position": 6,
+      "previous_position": 5,
       "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "「白い恋人達",
       "list": "rising",
-      "position": 6,
+      "position": 7,
       "previous_position": 6,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "真性悪魔",
       "list": "rising",
-      "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "謹賀新年ラブリーズン",
-      "list": "rising",
       "position": 8,
-      "previous_position": 5,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "朝ガロ運試し",
-      "list": "rising",
-      "position": 9,
-      "previous_position": 10,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "規則正しい生活",
-      "list": "rising",
-      "position": 10,
-      "previous_position": 8,
-      "position_delta": -2,
+      "previous_position": 7,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "27秒",
       "list": "rising",
-      "position": 11,
+      "position": 9,
+      "previous_position": 11,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "オリジナルフェイク",
+      "list": "rising",
+      "position": 10,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
-    },
-    {
-      "keyword": "食べられちゃった",
-      "list": "rising",
-      "position": 12,
-      "previous_position": 9,
-      "position_delta": -3,
-      "status": "continuing"
     }
   ]
 }

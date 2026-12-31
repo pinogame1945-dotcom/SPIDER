@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T19:24:23Z",
-  "previous_observed_at": "2026-12-31T19:11:08Z",
+  "observed_at": "2026-12-31T19:39:20Z",
+  "previous_observed_at": "2026-12-31T19:24:23Z",
   "topic_count": 10,
   "topics": [
     {
@@ -12,9 +12,9 @@
       "position": 1,
       "approx_traffic": "100+",
       "published_at_raw": "Thu, 31 Dec 2026 11:10:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "西鉄天神大牟田線 人身事故",
@@ -22,8 +22,8 @@
       "position": 2,
       "approx_traffic": "5000+",
       "published_at_raw": "Thu, 31 Dec 2026 11:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": -1,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -32,15 +32,15 @@
       "position": 3,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 10:10:00 -0800",
-      "previous_position": 2,
-      "position_delta": -1,
+      "previous_position": 3,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "vivant 一挙放送",
       "list": "feed",
       "position": 4,
-      "approx_traffic": "1000+",
+      "approx_traffic": "2000+",
       "published_at_raw": "Thu, 31 Dec 2026 08:20:00 -0800",
       "previous_position": 4,
       "position_delta": 0,
