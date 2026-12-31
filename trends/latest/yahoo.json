@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T10:38:50Z",
-  "previous_observed_at": "2026-12-31T10:25:19Z",
-  "topic_count": 29,
+  "observed_at": "2026-12-31T10:54:15Z",
+  "previous_observed_at": "2026-12-31T10:38:50Z",
+  "topic_count": 30,
   "topics": [
     {
       "keyword": "ねりきりくん",
@@ -15,55 +15,55 @@
       "status": "continuing"
     },
     {
-      "keyword": "除夜のケツ",
+      "keyword": "ロンリーチャップリン",
       "list": "ranking",
       "position": 2,
-      "previous_position": 4,
-      "position_delta": 2,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "除夜のケツ",
+      "list": "ranking",
+      "position": 3,
+      "previous_position": 2,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "UMA IN MOMOIRO",
       "list": "ranking",
-      "position": 3,
-      "previous_position": 8,
-      "position_delta": 5,
+      "position": 4,
+      "previous_position": 3,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "i know you",
       "list": "ranking",
-      "position": 4,
-      "previous_position": 6,
-      "position_delta": 2,
+      "position": 5,
+      "previous_position": 4,
+      "position_delta": -1,
       "status": "continuing"
+    },
+    {
+      "keyword": "きゃりーちゃん",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "めめ日常",
       "list": "ranking",
-      "position": 5,
-      "previous_position": 9,
-      "position_delta": 4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "応援のおかげ",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 11,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "笑点",
-      "list": "ranking",
       "position": 7,
-      "previous_position": 13,
-      "position_delta": 6,
+      "previous_position": 5,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "古美門",
+      "keyword": "熊ジェット",
       "list": "ranking",
       "position": 8,
       "previous_position": null,
@@ -71,47 +71,47 @@
       "status": "new"
     },
     {
-      "keyword": "スダリオ",
+      "keyword": "古美門研介",
       "list": "ranking",
       "position": 9,
-      "previous_position": 3,
-      "position_delta": -6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ゆくホロ",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 12,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "今年もすごいぞスペシャル",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 10,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "熊本城",
-      "list": "ranking",
-      "position": 12,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "伊藤つかさ",
+      "keyword": "単独カウコン",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 17,
-      "position_delta": 4,
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "PONPONPON",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "応援のおかげ",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 6,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "しがみつきタイプ",
+      "keyword": "笑点",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 7,
+      "position_delta": -6,
+      "status": "continuing"
+    },
+    {
+      "keyword": "年末ワンエン大放出",
       "list": "ranking",
       "position": 14,
       "previous_position": 15,
@@ -119,7 +119,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "年末ワンエン大放出",
+      "keyword": "北斗學園",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -127,7 +127,7 @@
       "status": "new"
     },
     {
-      "keyword": "ちいかわパーク",
+      "keyword": "堺雅人さん",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -135,23 +135,23 @@
       "status": "new"
     },
     {
-      "keyword": "潤くん髪",
+      "keyword": "ちいかわパーク",
       "list": "ranking",
       "position": 17,
-      "previous_position": 7,
-      "position_delta": -10,
+      "previous_position": 16,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "神奈川公演",
+      "keyword": "ゆくホロ",
       "list": "ranking",
       "position": 18,
-      "previous_position": 18,
-      "position_delta": 0,
+      "previous_position": 10,
+      "position_delta": -8,
       "status": "continuing"
     },
     {
-      "keyword": "台風並み",
+      "keyword": "芦田さん",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,15 +159,15 @@
       "status": "new"
     },
     {
-      "keyword": "グループ活動",
+      "keyword": "しがみつきタイプ",
       "list": "ranking",
       "position": 20,
-      "previous_position": 20,
-      "position_delta": 0,
+      "previous_position": 14,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "古美門",
+      "keyword": "きゃりーちゃん",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "熊本城",
+      "keyword": "PONPONPON",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "年末ワンエン大放出",
+      "keyword": "熊ジェット",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,23 +191,23 @@
       "status": "new"
     },
     {
-      "keyword": "潤くん髪",
+      "keyword": "ロンリーチャップリン",
       "list": "rising",
       "position": 4,
-      "previous_position": 1,
-      "position_delta": -3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "神奈川公演",
+      "keyword": "単独カウコン",
       "list": "rising",
       "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ちいかわパーク",
+      "keyword": "古美門研介",
       "list": "rising",
       "position": 6,
       "previous_position": null,
@@ -215,7 +215,7 @@
       "status": "new"
     },
     {
-      "keyword": "台風並み",
+      "keyword": "堺雅人さん",
       "list": "rising",
       "position": 7,
       "previous_position": null,
@@ -223,20 +223,28 @@
       "status": "new"
     },
     {
-      "keyword": "笑点",
+      "keyword": "芦田さん",
       "list": "rising",
       "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "UMA IN MOMOIRO",
+      "keyword": "北斗學園",
       "list": "rising",
       "position": 9,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
+    },
+    {
+      "keyword": "年末ワンエン大放出",
+      "list": "rising",
+      "position": 10,
+      "previous_position": 3,
+      "position_delta": -7,
+      "status": "continuing"
     }
   ]
 }
