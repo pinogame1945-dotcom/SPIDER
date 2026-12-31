@@ -2,24 +2,24 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T02:18:04Z",
-  "previous_observed_at": "2026-12-31T01:54:02Z",
-  "topic_count": 23,
+  "observed_at": "2026-12-31T02:29:59Z",
+  "previous_observed_at": "2026-12-31T02:18:04Z",
+  "topic_count": 25,
   "topics": [
     {
       "keyword": "散弾銃でシカ",
       "list": "ranking",
       "position": 1,
-      "previous_position": 2,
-      "position_delta": 1,
+      "previous_position": 1,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "東京2歳優駿牝馬",
       "list": "ranking",
       "position": 2,
-      "previous_position": 1,
-      "position_delta": -1,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -34,124 +34,124 @@
       "keyword": "ロゴタイプ",
       "list": "ranking",
       "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
       "keyword": "末澤誠也",
       "list": "ranking",
       "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "大晦日TVスペシャル",
       "list": "ranking",
       "position": 6,
-      "previous_position": 7,
-      "position_delta": 1,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "おはすず",
       "list": "ranking",
       "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "ロード・エルメロイII世の冒険",
       "list": "ranking",
       "position": 8,
-      "previous_position": 4,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "フライング発表",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 9,
+      "previous_position": 8,
       "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "リベラルエリート",
+      "keyword": "OBF",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 12,
-      "position_delta": 2,
-      "status": "continuing"
+      "position": 9,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "湯浅京己",
+      "keyword": "フライング発表",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 8,
-      "position_delta": -3,
+      "position": 10,
+      "previous_position": 9,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "ももクロ紅白",
       "list": "ranking",
-      "position": 12,
-      "previous_position": 13,
+      "position": 11,
+      "previous_position": 12,
       "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "銃刀法違反",
+      "keyword": "リベラルエリート",
+      "list": "ranking",
+      "position": 12,
+      "previous_position": 10,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "湯浅京己",
       "list": "ranking",
       "position": 13,
-      "previous_position": 15,
-      "position_delta": 2,
+      "previous_position": 11,
+      "position_delta": -2,
       "status": "continuing"
+    },
+    {
+      "keyword": "国民の皆様",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "医官",
       "list": "ranking",
-      "position": 14,
-      "previous_position": 16,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "今年も終わりか",
-      "list": "ranking",
       "position": 15,
-      "previous_position": 10,
-      "position_delta": -5,
+      "previous_position": 14,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "大晦日の過ごし方",
       "list": "ranking",
       "position": 16,
-      "previous_position": 17,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "本白根山",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 14,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "おばあちゃんのおもいで",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 18,
+      "previous_position": 16,
       "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "ファストパス",
+      "keyword": "今年も終わりか",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": 15,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "エンドレステイル",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 20,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "アニメ風来坊",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,15 +159,15 @@
       "status": "new"
     },
     {
-      "keyword": "エンドレステイル",
+      "keyword": "ファストパス",
       "list": "ranking",
       "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 19,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "ロゴタイプ",
+      "keyword": "OBF",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,20 +175,36 @@
       "status": "new"
     },
     {
-      "keyword": "医官",
+      "keyword": "国民の皆様",
       "list": "rising",
       "position": 2,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ロゴタイプ",
+      "list": "rising",
+      "position": 3,
       "previous_position": 1,
-      "position_delta": -1,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "医官",
+      "list": "rising",
+      "position": 4,
+      "previous_position": 2,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "エンドレステイル",
       "list": "rising",
-      "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "position": 5,
+      "previous_position": 3,
+      "position_delta": -2,
+      "status": "continuing"
     }
   ]
 }
