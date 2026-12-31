@@ -2,19 +2,19 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T17:54:36Z",
-  "previous_observed_at": "2026-12-31T17:39:50Z",
+  "observed_at": "2026-12-31T18:15:12Z",
+  "previous_observed_at": "2026-12-31T17:54:36Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "モデルプレス",
+      "keyword": "初売りセール",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "200+",
+      "approx_traffic": "100+",
       "published_at_raw": "Thu, 31 Dec 2026 08:30:00 -0800",
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "vivant 一挙放送",
