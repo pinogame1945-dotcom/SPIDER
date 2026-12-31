@@ -2,108 +2,108 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T22:24:26Z",
-  "previous_observed_at": "2026-12-31T22:12:46Z",
+  "observed_at": "2026-12-31T22:39:20Z",
+  "previous_observed_at": "2026-12-31T22:24:26Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "向井慧",
+      "keyword": "새해 첫날",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 14:00:00 -0800",
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "捜査",
-      "list": "feed",
-      "position": 2,
-      "approx_traffic": "100+",
-      "published_at_raw": "Thu, 31 Dec 2026 14:00:00 -0800",
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "太陽",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
-      "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ユニクロ新年祭",
-      "list": "feed",
-      "position": 4,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "窃盗",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "100+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "賀来賢人",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "100+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
-      "previous_position": 6,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "中山金杯予想",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "100+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:40:00 -0800",
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "実写",
+      "keyword": "マック",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "5000+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "望月理恵",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ナスダック総合指数",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "高速道路 渋滞情報",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "100+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:20:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "向井慧",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "捜査",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 14:00:00 -0800",
+      "previous_position": 2,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "吉田 拓郎",
       "list": "feed",
       "position": 8,
-      "approx_traffic": "5000+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:20:00 -0800",
-      "previous_position": 7,
-      "position_delta": -1,
-      "status": "continuing"
+      "approx_traffic": "20000+",
+      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "シントトロイデン",
+      "keyword": "ユニクロ新年祭",
       "list": "feed",
       "position": 9,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:20:00 -0800",
-      "previous_position": 8,
-      "position_delta": -1,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
+      "previous_position": 4,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
-      "keyword": "アナウンサー",
+      "keyword": "太陽",
       "list": "feed",
       "position": 10,
       "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 13:20:00 -0800",
-      "previous_position": 9,
-      "position_delta": -1,
+      "published_at_raw": "Thu, 31 Dec 2026 13:50:00 -0800",
+      "previous_position": 3,
+      "position_delta": -7,
       "status": "continuing"
     }
   ]
