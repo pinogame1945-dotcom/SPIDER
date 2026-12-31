@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T07:38:48Z",
-  "previous_observed_at": "2026-12-31T07:25:36Z",
-  "topic_count": 30,
+  "observed_at": "2026-12-31T07:54:03Z",
+  "previous_observed_at": "2026-12-31T07:38:48Z",
+  "topic_count": 26,
   "topics": [
     {
       "keyword": "STARTO to",
@@ -15,87 +15,87 @@
       "status": "continuing"
     },
     {
-      "keyword": "ドンマイ川端",
+      "keyword": "撤収作業",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
+      "previous_position": 6,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
-      "keyword": "愛のレンタル",
+      "keyword": "ドンマイ川端",
       "list": "ranking",
       "position": 3,
-      "previous_position": 5,
-      "position_delta": 2,
+      "previous_position": 2,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "ジュイス",
+      "keyword": "櫻田山神社",
       "list": "ranking",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
+      "previous_position": 7,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "灰toダイヤモンド",
       "list": "ranking",
       "position": 5,
-      "previous_position": 8,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "撤収作業",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 16,
-      "position_delta": 10,
-      "status": "continuing"
-    },
-    {
-      "keyword": "櫻田山神社",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 7,
+      "previous_position": 5,
       "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ラジオ流行ってない",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 6,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ロキソニン湿布",
-      "list": "ranking",
-      "position": 9,
-      "previous_position": 3,
-      "position_delta": -6,
       "status": "continuing"
     },
     {
       "keyword": "生体情報",
       "list": "ranking",
-      "position": 10,
+      "position": 6,
       "previous_position": 10,
-      "position_delta": 0,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
-      "keyword": "アイドル時代",
+      "keyword": "ジュイス",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 12,
-      "position_delta": 1,
+      "position": 7,
+      "previous_position": 4,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "愛のレンタル",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 3,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
       "keyword": "販売禁止",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": 12,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ヒロヤ",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ラジオ流行ってない",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 8,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "アイドル時代",
       "list": "ranking",
       "position": 12,
       "previous_position": 11,
@@ -103,7 +103,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "あっさりしょこ",
+      "keyword": "Mealgaru",
       "list": "ranking",
       "position": 13,
       "previous_position": 14,
@@ -111,79 +111,79 @@
       "status": "continuing"
     },
     {
-      "keyword": "Mealgaru",
+      "keyword": "ロキソニン湿布",
       "list": "ranking",
       "position": 14,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 9,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
-      "keyword": "ぼよよん行進曲",
+      "keyword": "あっさりしょこ",
       "list": "ranking",
       "position": 15,
-      "previous_position": 17,
-      "position_delta": 2,
+      "previous_position": 13,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "CDTVライブ!ライブ!",
+      "keyword": "大声ダイヤモンド",
       "list": "ranking",
       "position": 16,
-      "previous_position": 15,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "アーセン",
-      "list": "ranking",
-      "position": 17,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
-    },
-    {
-      "keyword": "カウコンボイス",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 9,
-      "position_delta": -9,
-      "status": "continuing"
     },
     {
       "keyword": "エレガント桐生",
       "list": "ranking",
-      "position": 19,
-      "previous_position": 18,
-      "position_delta": -1,
+      "position": 17,
+      "previous_position": 19,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "ちぃたん",
+      "keyword": "わんだーらんど",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "アーセン",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": 17,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ぼよよん行進曲",
       "list": "ranking",
       "position": 20,
-      "previous_position": 20,
-      "position_delta": 0,
+      "previous_position": 15,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
-      "keyword": "櫻田山神社",
+      "keyword": "わんだーらんど",
       "list": "rising",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "撤収作業",
+      "keyword": "大声ダイヤモンド",
       "list": "rising",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "Mealgaru",
+      "keyword": "ヒロヤ",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,59 +191,27 @@
       "status": "new"
     },
     {
-      "keyword": "あっさりしょこ",
+      "keyword": "櫻田山神社",
       "list": "rising",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
+      "previous_position": 1,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "ロキソニン湿布",
+      "keyword": "撤収作業",
       "list": "rising",
       "position": 5,
-      "previous_position": 3,
-      "position_delta": -2,
+      "previous_position": 2,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "灰toダイヤモンド",
+      "keyword": "Mealgaru",
       "list": "rising",
       "position": 6,
-      "previous_position": 5,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "生体情報",
-      "list": "rising",
-      "position": 7,
-      "previous_position": 6,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "アイドル時代",
-      "list": "rising",
-      "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "愛のレンタル",
-      "list": "rising",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ジュイス",
-      "list": "rising",
-      "position": 10,
-      "previous_position": 9,
-      "position_delta": -1,
+      "previous_position": 3,
+      "position_delta": -3,
       "status": "continuing"
     }
   ]
