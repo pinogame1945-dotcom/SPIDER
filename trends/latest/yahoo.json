@@ -2,100 +2,100 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T18:54:28Z",
-  "previous_observed_at": "2026-12-31T18:39:11Z",
-  "topic_count": 33,
+  "observed_at": "2026-12-31T19:11:10Z",
+  "previous_observed_at": "2026-12-31T18:54:28Z",
+  "topic_count": 36,
   "topics": [
-    {
-      "keyword": "リーダー決めじゃんけん",
-      "list": "ranking",
-      "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
     {
       "keyword": "謹賀新年ラブリーズン",
       "list": "ranking",
+      "position": 1,
+      "previous_position": 2,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "リーダー決めじゃんけん",
+      "list": "ranking",
       "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
       "keyword": "福袋開封",
       "list": "ranking",
       "position": 3,
-      "previous_position": 7,
-      "position_delta": 4,
+      "previous_position": 3,
+      "position_delta": 0,
       "status": "continuing"
+    },
+    {
+      "keyword": "紅白感想",
+      "list": "ranking",
+      "position": 4,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "年明けカウントダウン",
       "list": "ranking",
-      "position": 4,
-      "previous_position": 9,
-      "position_delta": 5,
+      "position": 5,
+      "previous_position": 4,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "朝ガロ運試し",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "メェ",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 6,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "カステラリーダー",
       "list": "ranking",
-      "position": 5,
-      "previous_position": 11,
-      "position_delta": 6,
-      "status": "continuing"
-    },
-    {
-      "keyword": "メェ",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 16,
-      "position_delta": 10,
-      "status": "continuing"
-    },
-    {
-      "keyword": "カウコン 2026",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 12,
-      "position_delta": 5,
+      "position": 8,
+      "previous_position": 5,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
       "keyword": "夢の続き",
       "list": "ranking",
-      "position": 8,
-      "previous_position": 17,
-      "position_delta": 9,
-      "status": "continuing"
-    },
-    {
-      "keyword": "東山紀之",
-      "list": "ranking",
       "position": 9,
-      "previous_position": 2,
-      "position_delta": -7,
-      "status": "continuing"
-    },
-    {
-      "keyword": "本年もどうぞよろしくお願いいたします",
-      "list": "ranking",
-      "position": 10,
-      "previous_position": 6,
-      "position_delta": -4,
+      "previous_position": 8,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "竹内朱莉",
       "list": "ranking",
-      "position": 11,
-      "previous_position": 18,
-      "position_delta": 7,
+      "position": 10,
+      "previous_position": 11,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "京ジェ",
+      "keyword": "太智",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "古びた厭世で悦に浸ってる",
       "list": "ranking",
       "position": 12,
       "previous_position": 20,
@@ -103,15 +103,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "今年もよろしくお願いします",
+      "keyword": "カウコン 2026",
       "list": "ranking",
       "position": 13,
-      "previous_position": 4,
-      "position_delta": -9,
+      "previous_position": 7,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "規則正しい生活",
+      "keyword": "食べられちゃった",
       "list": "ranking",
       "position": 14,
       "previous_position": null,
@@ -119,31 +119,31 @@
       "status": "new"
     },
     {
-      "keyword": "東京ドーム レポ",
+      "keyword": "京ジェ",
       "list": "ranking",
       "position": 15,
-      "previous_position": 15,
-      "position_delta": 0,
+      "previous_position": 12,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "ぷにぷに",
+      "keyword": "規則正しい生活",
       "list": "ranking",
       "position": 16,
-      "previous_position": 10,
-      "position_delta": -6,
+      "previous_position": 14,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "今年もよろしくお願いいたします",
+      "keyword": "単独カウコン",
       "list": "ranking",
       "position": 17,
-      "previous_position": 5,
-      "position_delta": -12,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "もう一本グランプリ",
+      "keyword": "好きすぎて列",
       "list": "ranking",
       "position": 18,
       "previous_position": null,
@@ -151,15 +151,15 @@
       "status": "new"
     },
     {
-      "keyword": "今年の運勢",
+      "keyword": "クリフハンガー",
       "list": "ranking",
       "position": 19,
-      "previous_position": 13,
-      "position_delta": -6,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "古びた厭世で悦に浸ってる",
+      "keyword": "「白い恋人達",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "謹賀新年ラブリーズン",
+      "keyword": "紅白感想",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "古びた厭世で悦に浸ってる",
+      "keyword": "太智",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "規則正しい生活",
+      "keyword": "好きすぎて列",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,7 +191,7 @@
       "status": "new"
     },
     {
-      "keyword": "メェ",
+      "keyword": "古びた厭世で悦に浸ってる",
       "list": "rising",
       "position": 4,
       "previous_position": 2,
@@ -199,75 +199,99 @@
       "status": "continuing"
     },
     {
-      "keyword": "もう一本グランプリ",
+      "keyword": "謹賀新年ラブリーズン",
       "list": "rising",
       "position": 5,
+      "previous_position": 1,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "「白い恋人達",
+      "list": "rising",
+      "position": 6,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "夢の続き",
+      "keyword": "クリフハンガー",
       "list": "rising",
-      "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
+      "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "規則正しい生活",
+      "list": "rising",
+      "position": 8,
+      "previous_position": 3,
+      "position_delta": -5,
       "status": "continuing"
     },
     {
-      "keyword": "年明けカウントダウン",
+      "keyword": "食べられちゃった",
       "list": "rising",
-      "position": 7,
-      "previous_position": 3,
+      "position": 9,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "朝ガロ運試し",
+      "list": "rising",
+      "position": 10,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "メェ",
+      "list": "rising",
+      "position": 11,
+      "previous_position": 4,
+      "position_delta": -7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "単独カウコン",
+      "list": "rising",
+      "position": 12,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "竹内朱莉",
+      "list": "rising",
+      "position": 13,
+      "previous_position": 9,
       "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "夢の続き",
+      "list": "rising",
+      "position": 14,
+      "previous_position": 6,
+      "position_delta": -8,
       "status": "continuing"
     },
     {
       "keyword": "京ジェ",
       "list": "rising",
-      "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "竹内朱莉",
-      "list": "rising",
-      "position": 9,
-      "previous_position": 5,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "カウコン 2026",
-      "list": "rising",
-      "position": 10,
-      "previous_position": 6,
-      "position_delta": -4,
-      "status": "continuing"
-    },
-    {
-      "keyword": "カステラリーダー",
-      "list": "rising",
-      "position": 11,
-      "previous_position": 9,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "東京ドーム レポ",
-      "list": "rising",
-      "position": 12,
+      "position": 15,
       "previous_position": 8,
-      "position_delta": -4,
+      "position_delta": -7,
       "status": "continuing"
     },
     {
-      "keyword": "福袋開封",
+      "keyword": "年明けカウントダウン",
       "list": "rising",
-      "position": 13,
-      "previous_position": 11,
-      "position_delta": -2,
+      "position": 16,
+      "previous_position": 7,
+      "position_delta": -9,
       "status": "continuing"
     }
   ]
