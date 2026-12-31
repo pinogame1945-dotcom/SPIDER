@@ -2,16 +2,66 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T09:14:51Z",
-  "previous_observed_at": "2026-12-31T08:54:22Z",
+  "observed_at": "2026-12-31T09:26:31Z",
+  "previous_observed_at": "2026-12-31T09:14:51Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "八村塁",
+      "keyword": "桐谷美玲",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "2000+",
-      "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
+      "approx_traffic": "1000+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "配当",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "1000+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ミュージックバンク",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "100+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "nhkオンデマンド",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "100+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "紅白 アイリット",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "100+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "なにわ男子 ライブ",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "100+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -19,92 +69,42 @@
     {
       "keyword": "前澤友作",
       "list": "feed",
-      "position": 2,
+      "position": 7,
       "approx_traffic": "1000+",
       "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "井上拓真",
-      "list": "feed",
-      "position": 3,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
       "keyword": "純烈 メンバー",
       "list": "feed",
-      "position": 4,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ディオゴ・モレイラ",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "おもしろ荘",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "100+",
-      "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "柳楽優弥",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 00:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "エドポロキング",
-      "list": "feed",
       "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 00:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "approx_traffic": "2000+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
+      "previous_position": 4,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
-      "keyword": "桐谷",
+      "keyword": "八村塁",
       "list": "feed",
       "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 00:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "approx_traffic": "2000+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
+      "previous_position": 1,
+      "position_delta": -8,
+      "status": "continuing"
     },
     {
-      "keyword": "紅白 副音声",
+      "keyword": "井上拓真",
       "list": "feed",
       "position": 10,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 00:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "approx_traffic": "1000+",
+      "published_at_raw": "Thu, 31 Dec 2026 01:00:00 -0800",
+      "previous_position": 3,
+      "position_delta": -7,
+      "status": "continuing"
     }
   ]
 }
