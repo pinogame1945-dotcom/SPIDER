@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T09:38:59Z",
-  "previous_observed_at": "2026-12-31T09:26:32Z",
+  "observed_at": "2026-12-31T09:53:40Z",
+  "previous_observed_at": "2026-12-31T09:38:59Z",
   "topic_count": 30,
   "topics": [
     {
@@ -15,15 +15,15 @@
       "status": "continuing"
     },
     {
-      "keyword": "プレリュード",
+      "keyword": "撤収作業",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
+      "previous_position": 3,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "撤収作業",
+      "keyword": "ねりきりくん",
       "list": "ranking",
       "position": 3,
       "previous_position": 4,
@@ -31,11 +31,11 @@
       "status": "continuing"
     },
     {
-      "keyword": "ねりきりくん",
+      "keyword": "スダリオ",
       "list": "ranking",
       "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
+      "previous_position": 6,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
@@ -47,47 +47,47 @@
       "status": "continuing"
     },
     {
-      "keyword": "スダリオ",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": 11,
-      "position_delta": 5,
-      "status": "continuing"
-    },
-    {
       "keyword": "i know you",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 6,
-      "position_delta": -1,
+      "position": 6,
+      "previous_position": 7,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
       "keyword": "除夜のケツ",
       "list": "ranking",
-      "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
+      "position": 7,
+      "previous_position": 8,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "生体情報",
+      "keyword": "ゆくホロ",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
+      "position": 8,
+      "previous_position": 13,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
       "keyword": "応援のおかげ",
       "list": "ranking",
-      "position": 10,
+      "position": 9,
       "previous_position": 10,
-      "position_delta": 0,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "あおぞら銀行",
+      "keyword": "Sakurashimeji",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 12,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "生体情報",
       "list": "ranking",
       "position": 11,
       "previous_position": 9,
@@ -95,23 +95,23 @@
       "status": "continuing"
     },
     {
-      "keyword": "Sakurashimeji",
+      "keyword": "めめ日常",
       "list": "ranking",
       "position": 12,
-      "previous_position": 12,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ゆくホロ",
+      "keyword": "あおぞら銀行",
       "list": "ranking",
       "position": 13,
-      "previous_position": 16,
-      "position_delta": 3,
+      "previous_position": 11,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "潤くん髪",
+      "keyword": "UMA IN MOMOIRO",
       "list": "ranking",
       "position": 14,
       "previous_position": null,
@@ -119,131 +119,131 @@
       "status": "new"
     },
     {
-      "keyword": "佐々木彩夏",
+      "keyword": "太緒",
       "list": "ranking",
       "position": 15,
-      "previous_position": 14,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "灰toダイヤモンド",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 18,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "政府機関",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": 15,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "櫻田山神社",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 13,
-      "position_delta": -5,
-      "status": "continuing"
-    },
-    {
-      "keyword": "世界でいちばんアイドル",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": 17,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "脱糞テロ",
-      "list": "ranking",
-      "position": 20,
-      "previous_position": 20,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "来年も再来年も",
-      "list": "rising",
-      "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "プレリュード",
-      "list": "rising",
-      "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "撤収作業",
-      "list": "rising",
-      "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "スダリオ",
-      "list": "rising",
-      "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "潤くん髪",
-      "list": "rising",
-      "position": 5,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "脱糞テロ",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 5,
-      "position_delta": -1,
+      "keyword": "伊藤つかさ",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "しがみつきタイプ",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "佐々木彩夏",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 15,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "ゆくホロ",
+      "keyword": "熊本城",
+      "list": "ranking",
+      "position": 19,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "グループ活動",
+      "list": "ranking",
+      "position": 20,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "太緒",
       "list": "rising",
-      "position": 7,
-      "previous_position": 7,
-      "position_delta": 0,
+      "position": 1,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "熊本城",
+      "list": "rising",
+      "position": 2,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "伊藤つかさ",
+      "list": "rising",
+      "position": 3,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "来年も再来年も",
+      "list": "rising",
+      "position": 4,
+      "previous_position": 1,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "政府機関",
+      "keyword": "撤収作業",
       "list": "rising",
-      "position": 8,
-      "previous_position": 6,
+      "position": 5,
+      "previous_position": 3,
       "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "i know you",
+      "keyword": "スダリオ",
       "list": "rising",
-      "position": 9,
-      "previous_position": 8,
-      "position_delta": -1,
+      "position": 6,
+      "previous_position": 4,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "今年もすごいぞスペシャル",
+      "keyword": "めめ日常",
+      "list": "rising",
+      "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "UMA IN MOMOIRO",
+      "list": "rising",
+      "position": 8,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "しがみつきタイプ",
+      "list": "rising",
+      "position": 9,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ゆくホロ",
       "list": "rising",
       "position": 10,
-      "previous_position": 9,
-      "position_delta": -1,
+      "previous_position": 7,
+      "position_delta": -3,
       "status": "continuing"
     }
   ]
