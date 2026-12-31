@@ -2,15 +2,65 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T13:13:12Z",
-  "previous_observed_at": "2026-12-31T12:53:42Z",
+  "observed_at": "2026-12-31T13:25:58Z",
+  "previous_observed_at": "2026-12-31T13:13:12Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "king gnu 紅白",
+      "keyword": "おぎやはぎ",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "2000+",
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "begin",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "おぎやはぎ 小木",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "50000+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "粗品",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "king",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "king gnu",
+      "list": "feed",
+      "position": 6,
+      "approx_traffic": "20000+",
       "published_at_raw": "Thu, 31 Dec 2026 05:00:00 -0800",
       "previous_position": null,
       "position_delta": null,
@@ -19,7 +69,17 @@
     {
       "keyword": "伊勢谷友介 結婚",
       "list": "feed",
-      "position": 2,
+      "position": 7,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 05:00:00 -0800",
+      "previous_position": 2,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ゆず 紅白",
+      "list": "feed",
+      "position": 8,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 05:00:00 -0800",
       "previous_position": null,
@@ -29,81 +89,21 @@
     {
       "keyword": "高木美穂",
       "list": "feed",
-      "position": 3,
+      "position": 9,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 05:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 3,
+      "position_delta": -6,
+      "status": "continuing"
     },
     {
       "keyword": "きら",
       "list": "feed",
-      "position": 4,
+      "position": 10,
       "approx_traffic": "2000+",
       "published_at_raw": "Thu, 31 Dec 2026 04:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "中山秀征",
-      "list": "feed",
-      "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 04:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ad",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 04:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "馬",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 04:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "三山凌輝 不祥事",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 04:50:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ニコニコ生放送",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Thu, 31 Dec 2026 04:40:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "紅白 ado",
-      "list": "feed",
-      "position": 10,
-      "approx_traffic": "500+",
-      "published_at_raw": "Thu, 31 Dec 2026 04:40:00 -0800",
-      "previous_position": 1,
-      "position_delta": -9,
+      "previous_position": 4,
+      "position_delta": -6,
       "status": "continuing"
     }
   ]
