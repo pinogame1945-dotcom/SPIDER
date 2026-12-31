@@ -2,16 +2,36 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T15:12:56Z",
-  "previous_observed_at": "2026-12-31T14:54:31Z",
+  "observed_at": "2026-12-31T15:25:24Z",
+  "previous_observed_at": "2026-12-31T15:12:56Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "年越し 花火",
+      "keyword": "はじめ しゃ ちょ ー 宝くじ",
       "list": "feed",
       "position": 1,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "福袋 2027",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "gmoアリーナさいたま",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:10:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -19,47 +39,57 @@
     {
       "keyword": "モンスト サーティーン",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "1000+",
+      "position": 4,
+      "approx_traffic": "2000+",
       "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
-      "keyword": "countdown japan 26/27",
+      "keyword": "年越し 花火",
       "list": "feed",
-      "position": 3,
-      "approx_traffic": "500+",
+      "position": 5,
+      "approx_traffic": "1000+",
       "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -4,
+      "status": "continuing"
     },
     {
       "keyword": "今日",
       "list": "feed",
-      "position": 4,
+      "position": 6,
       "approx_traffic": "500+",
       "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 4,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "令和",
       "list": "feed",
-      "position": 5,
+      "position": 7,
       "approx_traffic": "500+",
       "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 5,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
-      "keyword": "カウントダウン花火",
+      "keyword": "countdown japan 26/27",
       "list": "feed",
-      "position": 6,
+      "position": 8,
+      "approx_traffic": "500+",
+      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
+      "previous_position": 3,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "カウントダウン 花火",
+      "list": "feed",
+      "position": 9,
       "approx_traffic": "500+",
       "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
       "previous_position": null,
@@ -69,42 +99,12 @@
     {
       "keyword": "年越し 花火 東京",
       "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "あけおめ!",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "日付",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "年末カウントダウン",
-      "list": "feed",
       "position": 10,
       "approx_traffic": "200+",
       "published_at_raw": "Thu, 31 Dec 2026 07:00:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 7,
+      "position_delta": -3,
+      "status": "continuing"
     }
   ]
 }
