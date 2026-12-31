@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T12:40:47Z",
-  "previous_observed_at": "2026-12-31T12:31:35Z",
-  "topic_count": 33,
+  "observed_at": "2026-12-31T12:53:44Z",
+  "previous_observed_at": "2026-12-31T12:40:47Z",
+  "topic_count": 32,
   "topics": [
     {
       "keyword": "コーヒーが飲めません",
@@ -42,41 +42,41 @@
       "keyword": "局の垣根",
       "list": "ranking",
       "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "紅白歌合戦2026",
-      "list": "ranking",
-      "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "堺雅人さん",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 8,
-      "position_delta": 1,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "オードリー",
       "list": "ranking",
-      "position": 8,
-      "previous_position": 5,
-      "position_delta": -3,
+      "position": 6,
+      "previous_position": 8,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "西川さん",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 7,
-      "position_delta": -2,
+      "position": 7,
+      "previous_position": 9,
+      "position_delta": 2,
       "status": "continuing"
+    },
+    {
+      "keyword": "堺雅人さん",
+      "list": "ranking",
+      "position": 8,
+      "previous_position": 7,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "国分太一さん",
+      "list": "ranking",
+      "position": 9,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "朝井リョウ",
@@ -87,39 +87,39 @@
       "status": "continuing"
     },
     {
-      "keyword": "チョッキー",
+      "keyword": "サウスポー",
       "list": "ranking",
       "position": 11,
-      "previous_position": 9,
-      "position_delta": -2,
+      "previous_position": 12,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "サウスポー",
+      "keyword": "マイオンリー",
       "list": "ranking",
       "position": 12,
-      "previous_position": 11,
-      "position_delta": -1,
+      "previous_position": 19,
+      "position_delta": 7,
       "status": "continuing"
     },
     {
       "keyword": "ナガノ先生",
       "list": "ranking",
       "position": 13,
-      "previous_position": 12,
-      "position_delta": -1,
+      "previous_position": 13,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "天下五剣",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 17,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "紅白衣装",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 15,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "古美門研介",
       "list": "ranking",
       "position": 15,
       "previous_position": 14,
@@ -127,31 +127,31 @@
       "status": "continuing"
     },
     {
-      "keyword": "スタダコード",
+      "keyword": "高田みづえさん",
       "list": "ranking",
       "position": 16,
-      "previous_position": 13,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "天下五剣",
-      "list": "ranking",
-      "position": 17,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "My Revolution",
+      "keyword": "チョッキー",
       "list": "ranking",
-      "position": 18,
-      "previous_position": 19,
-      "position_delta": 1,
+      "position": 17,
+      "previous_position": 11,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "マイオンリー",
+      "keyword": "スタダコード",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": 16,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "膝丸",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,15 +159,15 @@
       "status": "new"
     },
     {
-      "keyword": "トップバッター",
+      "keyword": "古美門研介",
       "list": "ranking",
       "position": 20,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 15,
+      "position_delta": -5,
+      "status": "continuing"
     },
     {
-      "keyword": "紅白歌合戦2026",
+      "keyword": "国分太一さん",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "天下五剣",
+      "keyword": "高田みづえさん",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,23 +183,23 @@
       "status": "new"
     },
     {
-      "keyword": "西川さん",
+      "keyword": "天下五剣",
       "list": "rising",
       "position": 3,
-      "previous_position": 1,
-      "position_delta": -2,
+      "previous_position": 2,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "コーヒーが飲めません",
+      "keyword": "マイオンリー",
       "list": "rising",
       "position": 4,
-      "previous_position": 2,
-      "position_delta": -2,
+      "previous_position": 8,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
-      "keyword": "スタダコード",
+      "keyword": "西川さん",
       "list": "rising",
       "position": 5,
       "previous_position": 3,
@@ -207,31 +207,31 @@
       "status": "continuing"
     },
     {
-      "keyword": "ピンクレディ",
+      "keyword": "スタダコード",
       "list": "rising",
       "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
+      "previous_position": 5,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "サウスポー",
+      "keyword": "膝丸",
       "list": "rising",
       "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "マイオンリー",
-      "list": "rising",
-      "position": 8,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "局の垣根",
+      "keyword": "コーヒーが飲めません",
+      "list": "rising",
+      "position": 8,
+      "previous_position": 4,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ピンクレディ",
       "list": "rising",
       "position": 9,
       "previous_position": 6,
@@ -239,7 +239,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "紅白衣装",
+      "keyword": "サウスポー",
       "list": "rising",
       "position": 10,
       "previous_position": 7,
@@ -247,28 +247,20 @@
       "status": "continuing"
     },
     {
-      "keyword": "とくべチュ、して",
+      "keyword": "紅白衣装",
       "list": "rising",
       "position": 11,
-      "previous_position": 9,
-      "position_delta": -2,
+      "previous_position": 10,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "My Revolution",
+      "keyword": "局の垣根",
       "list": "rising",
       "position": 12,
-      "previous_position": 10,
-      "position_delta": -2,
+      "previous_position": 9,
+      "position_delta": -3,
       "status": "continuing"
-    },
-    {
-      "keyword": "トップバッター",
-      "list": "rising",
-      "position": 13,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
     }
   ]
 }
