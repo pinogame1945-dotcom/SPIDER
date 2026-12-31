@@ -2,68 +2,68 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T19:54:29Z",
-  "previous_observed_at": "2026-12-31T19:39:21Z",
+  "observed_at": "2026-12-31T20:13:34Z",
+  "previous_observed_at": "2026-12-31T19:54:29Z",
   "topic_count": 27,
   "topics": [
     {
-      "keyword": "謹賀新年ラブリーズン",
+      "keyword": "あけおメェ〜🐏",
       "list": "ranking",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "礼儀正しく",
       "list": "ranking",
       "position": 2,
-      "previous_position": 3,
-      "position_delta": 1,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "メェ",
+      "keyword": "古びた厭世で悦に浸ってる",
       "list": "ranking",
       "position": 3,
-      "previous_position": 4,
-      "position_delta": 1,
+      "previous_position": 5,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
       "keyword": "カステラリーダー",
       "list": "ranking",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "古びた厭世で悦に浸ってる",
+      "keyword": "ことよろです",
       "list": "ranking",
       "position": 5,
-      "previous_position": 6,
-      "position_delta": 1,
+      "previous_position": 13,
+      "position_delta": 8,
       "status": "continuing"
     },
     {
-      "keyword": "リーダー決めじゃんけん",
+      "keyword": "BREAKERZ",
       "list": "ranking",
       "position": 6,
-      "previous_position": 2,
-      "position_delta": -4,
+      "previous_position": 11,
+      "position_delta": 5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "「白い恋人達",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 10,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "ピーチティーとピーチパイ",
-      "list": "ranking",
-      "position": 7,
-      "previous_position": 16,
-      "position_delta": 9,
-      "status": "continuing"
-    },
-    {
-      "keyword": "竹内朱莉",
       "list": "ranking",
       "position": 8,
       "previous_position": 7,
@@ -71,39 +71,39 @@
       "status": "continuing"
     },
     {
-      "keyword": "あけおメェ〜",
+      "keyword": "27秒",
       "list": "ranking",
       "position": 9,
-      "previous_position": 13,
-      "position_delta": 4,
+      "previous_position": 14,
+      "position_delta": 5,
       "status": "continuing"
     },
     {
-      "keyword": "「白い恋人達",
+      "keyword": "竹内朱莉",
       "list": "ranking",
       "position": 10,
-      "previous_position": 10,
-      "position_delta": 0,
+      "previous_position": 8,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "BREAKERZ",
+      "keyword": "真性悪魔",
       "list": "ranking",
       "position": 11,
-      "previous_position": 15,
-      "position_delta": 4,
+      "previous_position": 19,
+      "position_delta": 8,
       "status": "continuing"
     },
     {
-      "keyword": "食べられちゃった",
+      "keyword": "クリフハンガー",
       "list": "ranking",
       "position": 12,
-      "previous_position": 11,
-      "position_delta": -1,
+      "previous_position": 18,
+      "position_delta": 6,
       "status": "continuing"
     },
     {
-      "keyword": "ことよろです",
+      "keyword": "田中笑太郎",
       "list": "ranking",
       "position": 13,
       "previous_position": null,
@@ -111,55 +111,55 @@
       "status": "new"
     },
     {
-      "keyword": "27秒",
+      "keyword": "メイク落とし",
       "list": "ranking",
       "position": 14,
-      "previous_position": 12,
-      "position_delta": -2,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ガールズガールズ",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": 17,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "めぇ",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "化学的去勢治療",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": 20,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "LDH選抜",
       "list": "ranking",
-      "position": 15,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "京ジェ",
-      "list": "ranking",
-      "position": 16,
-      "previous_position": 9,
-      "position_delta": -7,
+      "position": 18,
+      "previous_position": 15,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "ガールズガールズ",
-      "list": "ranking",
-      "position": 17,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "クリフハンガー",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "真性悪魔",
+      "keyword": "華麗なるリベンジャー",
       "list": "ranking",
       "position": 19,
-      "previous_position": 17,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "化学的去勢治療",
+      "keyword": "オリジナルフェイク",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "ことよろです",
+      "keyword": "あけおメェ〜🐏",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,52 +175,52 @@
       "status": "new"
     },
     {
-      "keyword": "あけおメェ〜",
+      "keyword": "めぇ",
       "list": "rising",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "ことよろです",
+      "list": "rising",
+      "position": 3,
+      "previous_position": 1,
+      "position_delta": -2,
       "status": "continuing"
+    },
+    {
+      "keyword": "田中笑太郎",
+      "list": "rising",
+      "position": 4,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "華麗なるリベンジャー",
+      "list": "rising",
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "ガールズガールズ",
       "list": "rising",
-      "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "礼儀正しく",
-      "list": "rising",
-      "position": 4,
-      "previous_position": 1,
+      "position": 6,
+      "previous_position": 3,
       "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "ピーチティーとピーチパイ",
-      "list": "rising",
-      "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "LDH選抜",
-      "list": "rising",
-      "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "BREAKERZ",
+      "keyword": "メイク落とし",
       "list": "rising",
       "position": 7,
-      "previous_position": 4,
-      "position_delta": -3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     }
   ]
 }
