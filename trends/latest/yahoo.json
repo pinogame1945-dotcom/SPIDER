@@ -2,56 +2,56 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-30T23:54:38Z",
-  "previous_observed_at": "2026-12-30T23:39:28Z",
-  "topic_count": 30,
+  "observed_at": "2026-12-31T00:30:56Z",
+  "previous_observed_at": "2026-12-30T23:54:38Z",
+  "topic_count": 26,
   "topics": [
-    {
-      "keyword": "キエーザ",
-      "list": "ranking",
-      "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "本白根山",
-      "list": "ranking",
-      "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
     {
       "keyword": "違法発砲",
       "list": "ranking",
-      "position": 3,
+      "position": 1,
       "previous_position": 3,
-      "position_delta": 0,
+      "position_delta": 2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "キエーザ",
+      "list": "ranking",
+      "position": 2,
+      "previous_position": 1,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "東京2歳優駿牝馬",
       "list": "ranking",
+      "position": 3,
+      "previous_position": 4,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "本白根山",
+      "list": "ranking",
       "position": 4,
+      "previous_position": 2,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ロード・エルメロイII世の冒険",
+      "list": "ranking",
+      "position": 5,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "木曜日の朝",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "おばあちゃんの思い出",
+      "keyword": "私の打ち方に似たMリーガーは",
       "list": "ranking",
       "position": 6,
-      "previous_position": 6,
-      "position_delta": 0,
+      "previous_position": 9,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
@@ -63,71 +63,71 @@
       "status": "continuing"
     },
     {
-      "keyword": "大みそかだよドラえもん",
+      "keyword": "おばあちゃんの思い出",
       "list": "ranking",
       "position": 8,
-      "previous_position": 9,
-      "position_delta": 1,
+      "previous_position": 6,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "私の打ち方に似たMリーガーは",
+      "keyword": "大みそかだよドラえもん",
       "list": "ranking",
       "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 8,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "木曜日の朝",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 5,
+      "position_delta": -5,
+      "status": "continuing"
+    },
+    {
+      "keyword": "湯浅京己",
+      "list": "ranking",
+      "position": 11,
+      "previous_position": 17,
+      "position_delta": 6,
+      "status": "continuing"
     },
     {
       "keyword": "歌うまおもしろタレント",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 12,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "最後の晦日",
-      "list": "ranking",
-      "position": 11,
-      "previous_position": 13,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ロジャーズ",
-      "list": "ranking",
       "position": 12,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 10,
+      "position_delta": -2,
+      "status": "continuing"
     },
     {
       "keyword": "意向確認",
       "list": "ranking",
       "position": 13,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 13,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "最後の晦日",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 11,
+      "position_delta": -3,
+      "status": "continuing"
     },
     {
       "keyword": "鹿と衝突",
       "list": "ranking",
-      "position": 14,
-      "previous_position": 15,
-      "position_delta": 1,
+      "position": 15,
+      "previous_position": 14,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "大野智",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "今日が最後",
+      "keyword": "あと17時間",
       "list": "ranking",
       "position": 16,
       "previous_position": 18,
@@ -135,7 +135,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "湯浅京己",
+      "keyword": "ヒラリ君",
       "list": "ranking",
       "position": 17,
       "previous_position": null,
@@ -143,15 +143,15 @@
       "status": "new"
     },
     {
-      "keyword": "あと17時間",
+      "keyword": "モーブー",
       "list": "ranking",
       "position": 18,
-      "previous_position": 19,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "フライング発表",
+      "keyword": "朝から石破",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,7 +159,7 @@
       "status": "new"
     },
     {
-      "keyword": "北國新聞",
+      "keyword": "ゆうぞうお兄さん",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "東京2歳優駿牝馬",
+      "keyword": "ゆうぞうお兄さん",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "大野智",
+      "keyword": "ロード・エルメロイII世の冒険",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "意向確認",
+      "keyword": "モーブー",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,57 +191,25 @@
       "status": "new"
     },
     {
-      "keyword": "フライング発表",
+      "keyword": "東京2歳優駿牝馬",
       "list": "rising",
       "position": 4,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "私の打ち方に似たMリーガーは",
-      "list": "rising",
-      "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "おばあちゃんの思い出",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 2,
-      "position_delta": -4,
+      "previous_position": 1,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "湯浅京己",
+      "keyword": "意向確認",
       "list": "rising",
-      "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "鹿と衝突",
-      "list": "rising",
-      "position": 8,
-      "previous_position": 6,
+      "position": 5,
+      "previous_position": 3,
       "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "北國新聞",
+      "keyword": "ヒラリ君",
       "list": "rising",
-      "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "今日が最後",
-      "list": "rising",
-      "position": 10,
+      "position": 6,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
