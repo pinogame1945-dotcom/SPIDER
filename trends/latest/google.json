@@ -2,16 +2,56 @@
   "schema_version": 1,
   "source": "google",
   "source_url": "https://trends.google.com/trending/rss?geo=JP",
-  "observed_at": "2026-12-31T03:39:43Z",
-  "previous_observed_at": "2026-12-31T03:28:13Z",
+  "observed_at": "2026-12-31T03:54:31Z",
+  "previous_observed_at": "2026-12-31T03:39:43Z",
   "topic_count": 10,
   "topics": [
     {
-      "keyword": "中村憲剛",
+      "keyword": "最優秀選手",
       "list": "feed",
       "position": 1,
       "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
+      "published_at_raw": "Wed, 30 Dec 2026 19:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "三田寛子",
+      "list": "feed",
+      "position": 2,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 19:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "スポブル",
+      "list": "feed",
+      "position": 3,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 19:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "伊藤英明",
+      "list": "feed",
+      "position": 4,
+      "approx_traffic": "200+",
+      "published_at_raw": "Wed, 30 Dec 2026 19:40:00 -0800",
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "年越しカウントダウン",
+      "list": "feed",
+      "position": 5,
+      "approx_traffic": "100+",
+      "published_at_raw": "Wed, 30 Dec 2026 19:40:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
@@ -19,92 +59,52 @@
     {
       "keyword": "七之助",
       "list": "feed",
-      "position": 2,
-      "approx_traffic": "200+",
+      "position": 6,
+      "approx_traffic": "500+",
+      "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
+      "previous_position": 2,
+      "position_delta": -4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "高校サッカー 速報",
+      "list": "feed",
+      "position": 7,
+      "approx_traffic": "1000+",
       "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "糸井嘉男",
+      "keyword": "静岡学園 サッカー",
       "list": "feed",
-      "position": 3,
-      "approx_traffic": "200+",
+      "position": 8,
+      "approx_traffic": "1000+",
       "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "いろはの恋は時代をかける",
+      "keyword": "中村憲剛",
       "list": "feed",
-      "position": 4,
-      "approx_traffic": "200+",
+      "position": 9,
+      "approx_traffic": "500+",
       "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": -8,
+      "status": "continuing"
     },
     {
       "keyword": "日大藤沢 サッカー",
       "list": "feed",
-      "position": 5,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "海老蔵",
-      "list": "feed",
-      "position": 6,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "アルゼンチン",
-      "list": "feed",
-      "position": 7,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "如水館",
-      "list": "feed",
-      "position": 8,
-      "approx_traffic": "1000+",
-      "published_at_raw": "Wed, 30 Dec 2026 19:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "鈴木淳之介",
-      "list": "feed",
-      "position": 9,
-      "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 19:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "浅香山部屋",
-      "list": "feed",
       "position": 10,
       "approx_traffic": "200+",
-      "published_at_raw": "Wed, 30 Dec 2026 19:20:00 -0800",
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "published_at_raw": "Wed, 30 Dec 2026 19:30:00 -0800",
+      "previous_position": 5,
+      "position_delta": -5,
+      "status": "continuing"
     }
   ]
 }
