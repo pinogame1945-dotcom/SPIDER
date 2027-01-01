@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2027-01-01T02:54:03Z",
-  "previous_observed_at": "2027-01-01T02:39:24Z",
+  "observed_at": "2027-01-01T03:16:58Z",
+  "previous_observed_at": "2027-01-01T02:54:03Z",
   "topic_count": 24,
   "topics": [
     {
@@ -15,35 +15,35 @@
       "status": "continuing"
     },
     {
-      "keyword": "駐屯地で訓練",
+      "keyword": "刀ミュ",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "あけおメェー",
+      "keyword": "駐屯地で訓練",
       "list": "ranking",
       "position": 3,
-      "previous_position": 5,
-      "position_delta": 2,
+      "previous_position": 2,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "竹﨑由佳",
       "list": "ranking",
       "position": 4,
-      "previous_position": 8,
-      "position_delta": 4,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "はがき120円",
       "list": "ranking",
       "position": 5,
-      "previous_position": 7,
-      "position_delta": 2,
+      "previous_position": 5,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -58,68 +58,68 @@
       "keyword": "新聞広告",
       "list": "ranking",
       "position": 7,
-      "previous_position": 9,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "国内向け",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 13,
-      "position_delta": 5,
+      "previous_position": 7,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "立石俊樹",
       "list": "ranking",
-      "position": 9,
-      "previous_position": 12,
-      "position_delta": 3,
+      "position": 8,
+      "previous_position": 9,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "陸自OB 50人",
+      "keyword": "国内向け",
       "list": "ranking",
-      "position": 10,
-      "previous_position": 10,
-      "position_delta": 0,
+      "position": 9,
+      "previous_position": 8,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "えのじゅん",
       "list": "ranking",
+      "position": 10,
+      "previous_position": 11,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "あけおメェー",
+      "list": "ranking",
       "position": 11,
-      "previous_position": 15,
-      "position_delta": 4,
+      "previous_position": 3,
+      "position_delta": -8,
       "status": "continuing"
     },
     {
       "keyword": "狼は山を向いて倒れる",
       "list": "ranking",
       "position": 12,
-      "previous_position": 16,
-      "position_delta": 4,
+      "previous_position": 12,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "シティーハンター2",
+      "keyword": "陸自OB 50人",
       "list": "ranking",
       "position": 13,
-      "previous_position": 14,
+      "previous_position": 10,
+      "position_delta": -3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "おみくじ",
+      "list": "ranking",
+      "position": 14,
+      "previous_position": 15,
       "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "無添加",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "おみくじ",
+      "keyword": "サーティーン",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -130,28 +130,28 @@
       "keyword": "JOCHUM",
       "list": "ranking",
       "position": 16,
-      "previous_position": 18,
-      "position_delta": 2,
+      "previous_position": 16,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "爆笑ヒットパレード2027",
       "list": "ranking",
       "position": 17,
-      "previous_position": 11,
-      "position_delta": -6,
+      "previous_position": 17,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
-      "keyword": "ソルジャーズ",
+      "keyword": "相棒25",
       "list": "ranking",
       "position": 18,
-      "previous_position": 17,
-      "position_delta": -1,
+      "previous_position": 20,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "今年の運勢",
+      "keyword": "岩手公演",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,39 +159,39 @@
       "status": "new"
     },
     {
-      "keyword": "相棒25",
+      "keyword": "年賀動画",
       "list": "ranking",
       "position": 20,
-      "previous_position": 19,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "年賀動画",
+      "list": "rising",
+      "position": 1,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "相棒25",
       "list": "rising",
-      "position": 1,
+      "position": 2,
       "previous_position": 1,
-      "position_delta": 0,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "おみくじ",
       "list": "rising",
-      "position": 2,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "無添加",
-      "list": "rising",
       "position": 3,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 2,
+      "position_delta": -1,
+      "status": "continuing"
     },
     {
-      "keyword": "今年の運勢",
+      "keyword": "サーティーン",
       "list": "rising",
       "position": 4,
       "previous_position": null,
