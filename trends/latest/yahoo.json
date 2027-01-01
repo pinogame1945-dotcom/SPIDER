@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2027-01-01T01:53:52Z",
-  "previous_observed_at": "2027-01-01T01:41:19Z",
-  "topic_count": 27,
+  "observed_at": "2027-01-01T02:18:26Z",
+  "previous_observed_at": "2027-01-01T01:53:52Z",
+  "topic_count": 24,
   "topics": [
     {
       "keyword": "あいでさくはな",
@@ -18,16 +18,16 @@
       "keyword": "結婚を発表",
       "list": "ranking",
       "position": 2,
-      "previous_position": 3,
-      "position_delta": 1,
+      "previous_position": 2,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
       "keyword": "駐屯地で訓練",
       "list": "ranking",
       "position": 3,
-      "previous_position": 5,
-      "position_delta": 2,
+      "previous_position": 3,
+      "position_delta": 0,
       "status": "continuing"
     },
     {
@@ -39,47 +39,47 @@
       "status": "continuing"
     },
     {
-      "keyword": "シティーハンター2",
+      "keyword": "今年の干支",
       "list": "ranking",
       "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
+      "previous_position": 8,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
-      "keyword": "まいにち舜太",
+      "keyword": "はがき120円",
       "list": "ranking",
       "position": 6,
-      "previous_position": 8,
-      "position_delta": 2,
+      "previous_position": 10,
+      "position_delta": 4,
+      "status": "continuing"
+    },
+    {
+      "keyword": "シティーハンター2",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": 5,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
       "keyword": "国家指導者",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 9,
-      "position_delta": 2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "今年の干支",
-      "list": "ranking",
       "position": 8,
-      "previous_position": 12,
-      "position_delta": 4,
+      "previous_position": 7,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "ソルジャーズ",
+      "keyword": "陸自OB 50人",
       "list": "ranking",
       "position": 9,
-      "previous_position": 7,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "はがき120円",
+      "keyword": "竹﨑由佳",
       "list": "ranking",
       "position": 10,
       "previous_position": null,
@@ -87,31 +87,31 @@
       "status": "new"
     },
     {
-      "keyword": "あと15日",
+      "keyword": "ソルジャーズ",
       "list": "ranking",
       "position": 11,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "爆笑ヒットパレード2027",
-      "list": "ranking",
-      "position": 12,
-      "previous_position": 6,
-      "position_delta": -6,
+      "previous_position": 9,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
-      "keyword": "Lazさん",
+      "keyword": "新聞広告",
       "list": "ranking",
-      "position": 13,
-      "previous_position": 10,
-      "position_delta": -3,
+      "position": 12,
+      "previous_position": 16,
+      "position_delta": 4,
       "status": "continuing"
     },
     {
       "keyword": "立石俊樹",
+      "list": "ranking",
+      "position": 13,
+      "previous_position": 14,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "本年も宜しくお願い致します。",
       "list": "ranking",
       "position": 14,
       "previous_position": 15,
@@ -119,39 +119,39 @@
       "status": "continuing"
     },
     {
-      "keyword": "本年も宜しくお願い致します。",
+      "keyword": "爆笑ヒットパレード2027",
       "list": "ranking",
       "position": 15,
-      "previous_position": 13,
-      "position_delta": -2,
+      "previous_position": 12,
+      "position_delta": -3,
       "status": "continuing"
     },
     {
-      "keyword": "新聞広告",
+      "keyword": "まいにち舜太",
       "list": "ranking",
       "position": 16,
-      "previous_position": 19,
-      "position_delta": 3,
+      "previous_position": 6,
+      "position_delta": -10,
       "status": "continuing"
     },
     {
-      "keyword": "謹んで新年のご挨拶を申し上げます。",
+      "keyword": "Lazさん",
       "list": "ranking",
       "position": 17,
-      "previous_position": 16,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "令和9年1月1日",
-      "list": "ranking",
-      "position": 18,
-      "previous_position": 14,
+      "previous_position": 13,
       "position_delta": -4,
       "status": "continuing"
     },
     {
-      "keyword": "国内向け",
+      "keyword": "狼は山を向いて倒れる",
+      "list": "ranking",
+      "position": 18,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "えのじゅん",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,15 +159,15 @@
       "status": "new"
     },
     {
-      "keyword": "ひのとひつじ",
+      "keyword": "国内向け",
       "list": "ranking",
       "position": 20,
-      "previous_position": 18,
-      "position_delta": -2,
+      "previous_position": 19,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "あと15日",
+      "keyword": "竹﨑由佳",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,19 +175,19 @@
       "status": "new"
     },
     {
-      "keyword": "新聞広告",
+      "keyword": "えのじゅん",
       "list": "rising",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "あいでさくはな",
+      "keyword": "新聞広告",
       "list": "rising",
       "position": 3,
-      "previous_position": 1,
-      "position_delta": -2,
+      "previous_position": 2,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
@@ -197,30 +197,6 @@
       "previous_position": 4,
       "position_delta": 0,
       "status": "continuing"
-    },
-    {
-      "keyword": "立石俊樹",
-      "list": "rising",
-      "position": 5,
-      "previous_position": 5,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "ソルジャーズ",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 3,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "国内向け",
-      "list": "rising",
-      "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
     }
   ]
 }
