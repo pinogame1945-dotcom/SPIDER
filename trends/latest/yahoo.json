@@ -2,60 +2,60 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2027-01-01T01:25:38Z",
-  "previous_observed_at": "2027-01-01T01:14:43Z",
+  "observed_at": "2027-01-01T01:41:19Z",
+  "previous_observed_at": "2027-01-01T01:25:38Z",
   "topic_count": 25,
   "topics": [
     {
-      "keyword": "シティーハンター2",
+      "keyword": "あいでさくはな",
       "list": "ranking",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
+      "previous_position": 2,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "あいでさくはな",
+      "keyword": "シティーハンター2",
       "list": "ranking",
       "position": 2,
+      "previous_position": 1,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "結婚を発表",
+      "list": "ranking",
+      "position": 3,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
-    },
-    {
-      "keyword": "齋藤飛鳥",
-      "list": "ranking",
-      "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
     },
     {
       "keyword": "あけおメェー",
       "list": "ranking",
       "position": 4,
-      "previous_position": 3,
-      "position_delta": -1,
+      "previous_position": 4,
+      "position_delta": 0,
       "status": "continuing"
-    },
-    {
-      "keyword": "ソルジャーズ",
-      "list": "ranking",
-      "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
     },
     {
       "keyword": "駐屯地で訓練",
       "list": "ranking",
-      "position": 6,
-      "previous_position": 4,
-      "position_delta": -2,
+      "position": 5,
+      "previous_position": 6,
+      "position_delta": 1,
       "status": "continuing"
     },
     {
-      "keyword": "まいにち舜太",
+      "keyword": "爆笑ヒットパレード2027",
+      "list": "ranking",
+      "position": 6,
+      "previous_position": 9,
+      "position_delta": 3,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ソルジャーズ",
       "list": "ranking",
       "position": 7,
       "previous_position": 5,
@@ -63,27 +63,27 @@
       "status": "continuing"
     },
     {
-      "keyword": "Lazさん",
+      "keyword": "まいにち舜太",
       "list": "ranking",
       "position": 8,
-      "previous_position": 6,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "爆笑ヒットパレード2027",
-      "list": "ranking",
-      "position": 9,
       "previous_position": 7,
-      "position_delta": -2,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "国家指導者",
       "list": "ranking",
-      "position": 10,
+      "position": 9,
       "previous_position": 10,
-      "position_delta": 0,
+      "position_delta": 1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "Lazさん",
+      "list": "ranking",
+      "position": 10,
+      "previous_position": 8,
+      "position_delta": -2,
       "status": "continuing"
     },
     {
@@ -95,23 +95,23 @@
       "status": "continuing"
     },
     {
-      "keyword": "令和9年1月1日",
+      "keyword": "今年の干支",
       "list": "ranking",
       "position": 12,
-      "previous_position": 9,
-      "position_delta": -3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "飛鳥ちゃん",
+      "keyword": "本年も宜しくお願い致します。",
       "list": "ranking",
       "position": 13,
-      "previous_position": 8,
-      "position_delta": -5,
+      "previous_position": 15,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "結婚しました",
+      "keyword": "令和9年1月1日",
       "list": "ranking",
       "position": 14,
       "previous_position": 12,
@@ -119,63 +119,63 @@
       "status": "continuing"
     },
     {
-      "keyword": "本年も宜しくお願い致します。",
+      "keyword": "立石俊樹",
       "list": "ranking",
       "position": 15,
-      "previous_position": 13,
-      "position_delta": -2,
+      "previous_position": 18,
+      "position_delta": 3,
       "status": "continuing"
     },
     {
       "keyword": "謹んで新年のご挨拶を申し上げます。",
       "list": "ranking",
       "position": 16,
-      "previous_position": 14,
-      "position_delta": -2,
+      "previous_position": 16,
+      "position_delta": 0,
+      "status": "continuing"
+    },
+    {
+      "keyword": "飛鳥ちゃん",
+      "list": "ranking",
+      "position": 17,
+      "previous_position": 13,
+      "position_delta": -4,
       "status": "continuing"
     },
     {
       "keyword": "ひのとひつじ",
       "list": "ranking",
-      "position": 17,
-      "previous_position": 16,
+      "position": 18,
+      "previous_position": 17,
       "position_delta": -1,
       "status": "continuing"
     },
     {
-      "keyword": "立石俊樹",
+      "keyword": "新聞広告",
       "list": "ranking",
-      "position": 18,
+      "position": 19,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "太田蒼生",
-      "list": "ranking",
-      "position": 19,
-      "previous_position": 18,
-      "position_delta": -1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "星占い",
+      "keyword": "結婚しました",
       "list": "ranking",
       "position": 20,
-      "previous_position": 17,
-      "position_delta": -3,
+      "previous_position": 14,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
       "keyword": "あいでさくはな",
       "list": "rising",
       "position": 1,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
+      "previous_position": 1,
+      "position_delta": 0,
+      "status": "continuing"
     },
     {
-      "keyword": "ソルジャーズ",
+      "keyword": "新聞広告",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,27 +183,27 @@
       "status": "new"
     },
     {
-      "keyword": "立石俊樹",
+      "keyword": "ソルジャーズ",
       "list": "rising",
       "position": 3,
+      "previous_position": 2,
+      "position_delta": -1,
+      "status": "continuing"
+    },
+    {
+      "keyword": "今年の干支",
+      "list": "rising",
+      "position": 4,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "まいにち舜太",
-      "list": "rising",
-      "position": 4,
-      "previous_position": 1,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "星占い",
+      "keyword": "立石俊樹",
       "list": "rising",
       "position": 5,
-      "previous_position": 2,
-      "position_delta": -3,
+      "previous_position": 3,
+      "position_delta": -2,
       "status": "continuing"
     }
   ]
