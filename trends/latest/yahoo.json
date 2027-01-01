@@ -2,9 +2,9 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2026-12-31T23:53:52Z",
-  "previous_observed_at": "2026-12-31T23:39:11Z",
-  "topic_count": 24,
+  "observed_at": "2027-01-01T00:34:57Z",
+  "previous_observed_at": "2026-12-31T23:53:52Z",
+  "topic_count": 27,
   "topics": [
     {
       "keyword": "齋藤飛鳥",
@@ -31,47 +31,47 @@
       "status": "continuing"
     },
     {
-      "keyword": "爆笑ヒットパレード2027",
+      "keyword": "あけおメェー",
       "list": "ranking",
       "position": 4,
-      "previous_position": 4,
-      "position_delta": 0,
+      "previous_position": 17,
+      "position_delta": 13,
       "status": "continuing"
     },
     {
-      "keyword": "新年の運試し",
+      "keyword": "爆笑ヒットパレード2027",
       "list": "ranking",
       "position": 5,
-      "previous_position": 12,
-      "position_delta": 7,
+      "previous_position": 4,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "LAZさん",
       "list": "ranking",
       "position": 6,
-      "previous_position": 5,
-      "position_delta": -1,
+      "previous_position": 6,
+      "position_delta": 0,
       "status": "continuing"
+    },
+    {
+      "keyword": "グループ化",
+      "list": "ranking",
+      "position": 7,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "令和9年1月1日",
       "list": "ranking",
-      "position": 7,
-      "previous_position": 9,
-      "position_delta": 2,
+      "position": 8,
+      "previous_position": 7,
+      "position_delta": -1,
       "status": "continuing"
     },
     {
       "keyword": "日向もか",
-      "list": "ranking",
-      "position": 8,
-      "previous_position": 6,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "昇る太陽",
       "list": "ranking",
       "position": 9,
       "previous_position": 8,
@@ -79,7 +79,7 @@
       "status": "continuing"
     },
     {
-      "keyword": "50人グループ化",
+      "keyword": "結婚しました",
       "list": "ranking",
       "position": 10,
       "previous_position": 11,
@@ -87,63 +87,63 @@
       "status": "continuing"
     },
     {
-      "keyword": "結婚しました",
+      "keyword": "羊のぬいぐるみ",
       "list": "ranking",
       "position": 11,
-      "previous_position": 18,
-      "position_delta": 7,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "あけおメェ",
+      "keyword": "本年も宜しくお願い致します。",
       "list": "ranking",
       "position": 12,
-      "previous_position": 13,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "愛と言う名のGloryDay",
+      "keyword": "太田蒼生",
       "list": "ranking",
       "position": 13,
-      "previous_position": 20,
-      "position_delta": 7,
-      "status": "continuing"
-    },
-    {
-      "keyword": "43周年",
-      "list": "ranking",
-      "position": 14,
-      "previous_position": 17,
-      "position_delta": 3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "BREAK THE WALL",
-      "list": "ranking",
-      "position": 15,
-      "previous_position": 14,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
       "keyword": "かが屋・加賀翔",
       "list": "ranking",
-      "position": 16,
-      "previous_position": 19,
-      "position_delta": 3,
+      "position": 14,
+      "previous_position": 16,
+      "position_delta": 2,
       "status": "continuing"
     },
     {
-      "keyword": "あけおメェー",
+      "keyword": "おづみん",
+      "list": "ranking",
+      "position": 15,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "昇る太陽",
+      "list": "ranking",
+      "position": 16,
+      "previous_position": 9,
+      "position_delta": -7,
+      "status": "continuing"
+    },
+    {
+      "keyword": "ひのとひつじ",
       "list": "ranking",
       "position": 17,
-      "previous_position": 15,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "みこちと初日の出",
+      "keyword": "郵便料金値上げ",
       "list": "ranking",
       "position": 18,
       "previous_position": null,
@@ -151,31 +151,31 @@
       "status": "new"
     },
     {
-      "keyword": "福めぐりニッポン",
+      "keyword": "愛と言う名のGloryDay",
       "list": "ranking",
       "position": 19,
-      "previous_position": 16,
-      "position_delta": -3,
+      "previous_position": 13,
+      "position_delta": -6,
       "status": "continuing"
     },
     {
-      "keyword": "変わらぬお付き合いのほど",
+      "keyword": "みこちと初日の出",
       "list": "ranking",
       "position": 20,
+      "previous_position": 18,
+      "position_delta": -2,
+      "status": "continuing"
+    },
+    {
+      "keyword": "グループ化",
+      "list": "rising",
+      "position": 1,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
     },
     {
-      "keyword": "新年の運試し",
-      "list": "rising",
-      "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
-    },
-    {
-      "keyword": "みこちと初日の出",
+      "keyword": "羊のぬいぐるみ",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,19 +183,43 @@
       "status": "new"
     },
     {
-      "keyword": "爆笑ヒットパレード2027",
+      "keyword": "本年も宜しくお願い致します。",
       "list": "rising",
       "position": 3,
-      "previous_position": 2,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "43周年",
+      "keyword": "郵便料金値上げ",
       "list": "rising",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "おづみん",
+      "list": "rising",
+      "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "太田蒼生",
+      "list": "rising",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "みこちと初日の出",
+      "list": "rising",
+      "position": 7,
+      "previous_position": 2,
+      "position_delta": -5,
       "status": "continuing"
     }
   ]
