@@ -2,116 +2,116 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2027-01-01T03:40:31Z",
-  "previous_observed_at": "2027-01-01T03:30:53Z",
-  "topic_count": 29,
+  "observed_at": "2027-01-01T11:53:46Z",
+  "previous_observed_at": "2027-01-01T03:40:31Z",
+  "topic_count": 23,
   "topics": [
     {
-      "keyword": "あいでさくはな",
+      "keyword": "オコエ瑠偉",
       "list": "ranking",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "刀ミュ",
+      "keyword": "キリショー",
       "list": "ranking",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "今年の干支",
+      "keyword": "GACKT様",
       "list": "ranking",
       "position": 3,
-      "previous_position": 3,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "竹﨑由佳",
+      "keyword": "司会の人",
       "list": "ranking",
       "position": 4,
-      "previous_position": 5,
-      "position_delta": 1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "駐屯地で訓練",
+      "keyword": "弦楽オーケストラ",
       "list": "ranking",
       "position": 5,
-      "previous_position": 4,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "はがき120円",
+      "keyword": "ハラハラちゃぼす",
       "list": "ranking",
       "position": 6,
-      "previous_position": 6,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "吉兆全開",
+      "keyword": "YSR",
       "list": "ranking",
       "position": 7,
-      "previous_position": 10,
-      "position_delta": 3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "国家指導者",
+      "keyword": "最強漢小島健伝説",
       "list": "ranking",
       "position": 8,
-      "previous_position": 7,
-      "position_delta": -1,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "新聞広告",
+      "keyword": "熊肉",
       "list": "ranking",
       "position": 9,
-      "previous_position": 9,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "Lynn",
+      "keyword": "Bかな",
       "list": "ranking",
       "position": 10,
-      "previous_position": 18,
-      "position_delta": 8,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "齋藤飛鳥",
+      "keyword": "浜田シェフ",
       "list": "ranking",
       "position": 11,
-      "previous_position": 8,
-      "position_delta": -3,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "年賀動画",
+      "keyword": "バタバタ買い物バケーション",
       "list": "ranking",
       "position": 12,
-      "previous_position": 14,
-      "position_delta": 2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "えのじゅん",
+      "keyword": "セーヌ川",
       "list": "ranking",
       "position": 13,
-      "previous_position": 11,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "ハローマック",
+      "keyword": "池田エライザ",
       "list": "ranking",
       "position": 14,
       "previous_position": null,
@@ -119,7 +119,7 @@
       "status": "new"
     },
     {
-      "keyword": "アーモンドアイ",
+      "keyword": "ハモリ我慢",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -127,39 +127,39 @@
       "status": "new"
     },
     {
-      "keyword": "新年祝賀の儀",
+      "keyword": "無職転生",
       "list": "ranking",
       "position": 16,
-      "previous_position": 20,
-      "position_delta": 4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "今年の運勢",
+      "keyword": "Bだと",
       "list": "ranking",
       "position": 17,
-      "previous_position": 13,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "サーティーン",
+      "keyword": "Bの方が",
       "list": "ranking",
       "position": 18,
-      "previous_position": 16,
-      "position_delta": -2,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "狼は山を向いて倒れる",
+      "keyword": "どろんこクイズ",
       "list": "ranking",
       "position": 19,
-      "previous_position": 15,
-      "position_delta": -4,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "東宝芸能",
+      "keyword": "世界レベル",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,76 +167,28 @@
       "status": "new"
     },
     {
-      "keyword": "今年の干支",
+      "keyword": "熊肉",
       "list": "rising",
       "position": 1,
-      "previous_position": 1,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "国家指導者",
+      "keyword": "無職転生",
       "list": "rising",
       "position": 2,
-      "previous_position": 2,
-      "position_delta": 0,
-      "status": "continuing"
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
     },
     {
-      "keyword": "Lynn",
+      "keyword": "池田エライザ",
       "list": "rising",
       "position": 3,
-      "previous_position": 4,
-      "position_delta": 1,
-      "status": "continuing"
-    },
-    {
-      "keyword": "アーモンドアイ",
-      "list": "rising",
-      "position": 4,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
-    },
-    {
-      "keyword": "ハローマック",
-      "list": "rising",
-      "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "吉兆全開",
-      "list": "rising",
-      "position": 6,
-      "previous_position": 3,
-      "position_delta": -3,
-      "status": "continuing"
-    },
-    {
-      "keyword": "年賀動画",
-      "list": "rising",
-      "position": 7,
-      "previous_position": 5,
-      "position_delta": -2,
-      "status": "continuing"
-    },
-    {
-      "keyword": "東宝芸能",
-      "list": "rising",
-      "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "新年祝賀の儀",
-      "list": "rising",
-      "position": 9,
-      "previous_position": 6,
-      "position_delta": -3,
-      "status": "continuing"
     }
   ]
 }
