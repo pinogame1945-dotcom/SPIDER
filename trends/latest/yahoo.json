@@ -2,12 +2,12 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2027-01-01T19:44:08Z",
-  "previous_observed_at": "2027-01-01T11:53:46Z",
-  "topic_count": 32,
+  "observed_at": "2027-01-02T00:56:56Z",
+  "previous_observed_at": "2027-01-01T19:44:08Z",
+  "topic_count": 25,
   "topics": [
     {
-      "keyword": "位置偽装",
+      "keyword": "アメリカとイスラエル",
       "list": "ranking",
       "position": 1,
       "previous_position": null,
@@ -15,7 +15,7 @@
       "status": "new"
     },
     {
-      "keyword": "朝まで帰れま10",
+      "keyword": "米国とイスラエル",
       "list": "ranking",
       "position": 2,
       "previous_position": null,
@@ -23,7 +23,7 @@
       "status": "new"
     },
     {
-      "keyword": "フロイニ",
+      "keyword": "キップケメイ",
       "list": "ranking",
       "position": 3,
       "previous_position": null,
@@ -31,7 +31,7 @@
       "status": "new"
     },
     {
-      "keyword": "ゆしゅ",
+      "keyword": "サッポロビール",
       "list": "ranking",
       "position": 4,
       "previous_position": null,
@@ -39,7 +39,7 @@
       "status": "new"
     },
     {
-      "keyword": "レベル0",
+      "keyword": "椙山くん",
       "list": "ranking",
       "position": 5,
       "previous_position": null,
@@ -47,7 +47,7 @@
       "status": "new"
     },
     {
-      "keyword": "リメンバーミー",
+      "keyword": "超スローペース",
       "list": "ranking",
       "position": 6,
       "previous_position": null,
@@ -55,7 +55,7 @@
       "status": "new"
     },
     {
-      "keyword": "八村倫太郎",
+      "keyword": "鶴見中継所",
       "list": "ranking",
       "position": 7,
       "previous_position": null,
@@ -63,7 +63,7 @@
       "status": "new"
     },
     {
-      "keyword": "除雪車の音",
+      "keyword": "早稲田大",
       "list": "ranking",
       "position": 8,
       "previous_position": null,
@@ -71,7 +71,7 @@
       "status": "new"
     },
     {
-      "keyword": "九条先生",
+      "keyword": "第103回東京箱根間往復大学駅伝競走",
       "list": "ranking",
       "position": 9,
       "previous_position": null,
@@ -79,7 +79,7 @@
       "status": "new"
     },
     {
-      "keyword": "みじゅたい",
+      "keyword": "川崎競馬場",
       "list": "ranking",
       "position": 10,
       "previous_position": null,
@@ -87,7 +87,7 @@
       "status": "new"
     },
     {
-      "keyword": "倫太郎さん",
+      "keyword": "布団の中から出たくない",
       "list": "ranking",
       "position": 11,
       "previous_position": null,
@@ -95,7 +95,7 @@
       "status": "new"
     },
     {
-      "keyword": "冠城亘",
+      "keyword": "マシュハド",
       "list": "ranking",
       "position": 12,
       "previous_position": null,
@@ -103,7 +103,7 @@
       "status": "new"
     },
     {
-      "keyword": "ニセモノ人間",
+      "keyword": "仕事猫",
       "list": "ranking",
       "position": 13,
       "previous_position": null,
@@ -111,7 +111,7 @@
       "status": "new"
     },
     {
-      "keyword": "心の叫び",
+      "keyword": "イラン再攻撃",
       "list": "ranking",
       "position": 14,
       "previous_position": null,
@@ -119,7 +119,7 @@
       "status": "new"
     },
     {
-      "keyword": "変な時間に",
+      "keyword": "イランが報復",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -127,7 +127,7 @@
       "status": "new"
     },
     {
-      "keyword": "震源の深さ",
+      "keyword": "往路エントリー",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -135,7 +135,7 @@
       "status": "new"
     },
     {
-      "keyword": "ゴッサム",
+      "keyword": "柴田大地",
       "list": "ranking",
       "position": 17,
       "previous_position": null,
@@ -143,7 +143,7 @@
       "status": "new"
     },
     {
-      "keyword": "子供なんだ",
+      "keyword": "松井くん",
       "list": "ranking",
       "position": 18,
       "previous_position": null,
@@ -151,7 +151,7 @@
       "status": "new"
     },
     {
-      "keyword": "中国旅行",
+      "keyword": "第103回箱根駅伝",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,7 +159,7 @@
       "status": "new"
     },
     {
-      "keyword": "新美味しんぼ",
+      "keyword": "ダテニム",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "除雪車の音",
+      "keyword": "マシュハド",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "心の叫び",
+      "keyword": "仕事猫",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "新美味しんぼ",
+      "keyword": "イランが報復",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,7 +191,7 @@
       "status": "new"
     },
     {
-      "keyword": "冠城亘",
+      "keyword": "第103回箱根駅伝",
       "list": "rising",
       "position": 4,
       "previous_position": null,
@@ -199,65 +199,9 @@
       "status": "new"
     },
     {
-      "keyword": "子供なんだ",
+      "keyword": "キップケメイ",
       "list": "rising",
       "position": 5,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "変な時間に",
-      "list": "rising",
-      "position": 6,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "震源の深さ",
-      "list": "rising",
-      "position": 7,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "中国旅行",
-      "list": "rising",
-      "position": 8,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "みじゅたい",
-      "list": "rising",
-      "position": 9,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "ゴッサム",
-      "list": "rising",
-      "position": 10,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "倫太郎さん",
-      "list": "rising",
-      "position": 11,
-      "previous_position": null,
-      "position_delta": null,
-      "status": "new"
-    },
-    {
-      "keyword": "リメンバーミー",
-      "list": "rising",
-      "position": 12,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
