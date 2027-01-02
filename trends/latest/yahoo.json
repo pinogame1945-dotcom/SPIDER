@@ -2,12 +2,12 @@
   "schema_version": 1,
   "source": "yahoo",
   "source_url": "https://search.yahoo.co.jp/realtime",
-  "observed_at": "2027-01-02T00:56:56Z",
-  "previous_observed_at": "2027-01-01T19:44:08Z",
-  "topic_count": 25,
+  "observed_at": "2027-01-02T07:39:54Z",
+  "previous_observed_at": "2027-01-02T00:56:56Z",
+  "topic_count": 27,
   "topics": [
     {
-      "keyword": "アメリカとイスラエル",
+      "keyword": "腹減った",
       "list": "ranking",
       "position": 1,
       "previous_position": null,
@@ -15,7 +15,7 @@
       "status": "new"
     },
     {
-      "keyword": "米国とイスラエル",
+      "keyword": "リボルバー・リリー",
       "list": "ranking",
       "position": 2,
       "previous_position": null,
@@ -23,7 +23,7 @@
       "status": "new"
     },
     {
-      "keyword": "キップケメイ",
+      "keyword": "ペルシャ湾",
       "list": "ranking",
       "position": 3,
       "previous_position": null,
@@ -31,7 +31,7 @@
       "status": "new"
     },
     {
-      "keyword": "サッポロビール",
+      "keyword": "綾瀬はるかさん",
       "list": "ranking",
       "position": 4,
       "previous_position": null,
@@ -39,7 +39,7 @@
       "status": "new"
     },
     {
-      "keyword": "椙山くん",
+      "keyword": "阿部勇樹",
       "list": "ranking",
       "position": 5,
       "previous_position": null,
@@ -47,7 +47,7 @@
       "status": "new"
     },
     {
-      "keyword": "超スローペース",
+      "keyword": "往路優勝",
       "list": "ranking",
       "position": 6,
       "previous_position": null,
@@ -55,7 +55,7 @@
       "status": "new"
     },
     {
-      "keyword": "鶴見中継所",
+      "keyword": "大規模爆風爆弾",
       "list": "ranking",
       "position": 7,
       "previous_position": null,
@@ -63,7 +63,7 @@
       "status": "new"
     },
     {
-      "keyword": "早稲田大",
+      "keyword": "さんまのまんま",
       "list": "ranking",
       "position": 8,
       "previous_position": null,
@@ -71,7 +71,7 @@
       "status": "new"
     },
     {
-      "keyword": "第103回東京箱根間往復大学駅伝競走",
+      "keyword": "林柚杏",
       "list": "ranking",
       "position": 9,
       "previous_position": null,
@@ -79,7 +79,7 @@
       "status": "new"
     },
     {
-      "keyword": "川崎競馬場",
+      "keyword": "田中あいみ",
       "list": "ranking",
       "position": 10,
       "previous_position": null,
@@ -87,7 +87,7 @@
       "status": "new"
     },
     {
-      "keyword": "布団の中から出たくない",
+      "keyword": "うちの若井フィギュア",
       "list": "ranking",
       "position": 11,
       "previous_position": null,
@@ -95,7 +95,7 @@
       "status": "new"
     },
     {
-      "keyword": "マシュハド",
+      "keyword": "らぶおじさん",
       "list": "ranking",
       "position": 12,
       "previous_position": null,
@@ -103,7 +103,7 @@
       "status": "new"
     },
     {
-      "keyword": "仕事猫",
+      "keyword": "報復攻撃",
       "list": "ranking",
       "position": 13,
       "previous_position": null,
@@ -111,7 +111,7 @@
       "status": "new"
     },
     {
-      "keyword": "イラン再攻撃",
+      "keyword": "一生結婚しない",
       "list": "ranking",
       "position": 14,
       "previous_position": null,
@@ -119,7 +119,7 @@
       "status": "new"
     },
     {
-      "keyword": "イランが報復",
+      "keyword": "イラン最高指導者死亡",
       "list": "ranking",
       "position": 15,
       "previous_position": null,
@@ -127,7 +127,7 @@
       "status": "new"
     },
     {
-      "keyword": "往路エントリー",
+      "keyword": "アナタもこっち側",
       "list": "ranking",
       "position": 16,
       "previous_position": null,
@@ -135,7 +135,7 @@
       "status": "new"
     },
     {
-      "keyword": "柴田大地",
+      "keyword": "順天堂大学",
       "list": "ranking",
       "position": 17,
       "previous_position": null,
@@ -143,7 +143,7 @@
       "status": "new"
     },
     {
-      "keyword": "松井くん",
+      "keyword": "焼きまんじゅう",
       "list": "ranking",
       "position": 18,
       "previous_position": null,
@@ -151,7 +151,7 @@
       "status": "new"
     },
     {
-      "keyword": "第103回箱根駅伝",
+      "keyword": "本当のファン",
       "list": "ranking",
       "position": 19,
       "previous_position": null,
@@ -159,7 +159,7 @@
       "status": "new"
     },
     {
-      "keyword": "ダテニム",
+      "keyword": "国道156号",
       "list": "ranking",
       "position": 20,
       "previous_position": null,
@@ -167,7 +167,7 @@
       "status": "new"
     },
     {
-      "keyword": "マシュハド",
+      "keyword": "うちの若井フィギュア",
       "list": "rising",
       "position": 1,
       "previous_position": null,
@@ -175,7 +175,7 @@
       "status": "new"
     },
     {
-      "keyword": "仕事猫",
+      "keyword": "国道156号",
       "list": "rising",
       "position": 2,
       "previous_position": null,
@@ -183,7 +183,7 @@
       "status": "new"
     },
     {
-      "keyword": "イランが報復",
+      "keyword": "田中あいみ",
       "list": "rising",
       "position": 3,
       "previous_position": null,
@@ -191,7 +191,7 @@
       "status": "new"
     },
     {
-      "keyword": "第103回箱根駅伝",
+      "keyword": "アナタもこっち側",
       "list": "rising",
       "position": 4,
       "previous_position": null,
@@ -199,9 +199,25 @@
       "status": "new"
     },
     {
-      "keyword": "キップケメイ",
+      "keyword": "さんまのまんま",
       "list": "rising",
       "position": 5,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "本当のファン",
+      "list": "rising",
+      "position": 6,
+      "previous_position": null,
+      "position_delta": null,
+      "status": "new"
+    },
+    {
+      "keyword": "林柚杏",
+      "list": "rising",
+      "position": 7,
       "previous_position": null,
       "position_delta": null,
       "status": "new"
